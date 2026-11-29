@@ -415,3 +415,31 @@ print(number_tuple)
 The tuple() function takes the items from the list and creates a new tuple containing those items.
 The new tuple is immutable."""
 
+"""22. Nested Tuples:
+
+A nested tuple is a tuple that contains one or more tuples as its items.
+In simple words, a tuple inside another tuple is called a nested tuple."""
+
+##   Example 1: Creating a Nested Tuple
+
+# Creating a nested tuple
+students = (
+    ("Mark", 22),
+    ("Lee", 21),
+    ("Tashi", 23)
+)
+
+print(students)
+
+## output:
+
+(('Mark', 22), ('Lee', 21), ('Tashi', 23))
+
+"""Explanation:
+
+Here, students is the main tuple, and each student's information is stored in a separate inner tuple.
+"""
+
+
+
+
