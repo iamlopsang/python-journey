@@ -529,3 +529,18 @@ for item in student:
 # <class 'float'>
 # <class 'bool'>
 
+## Example 3: A Tuple Containing a List
+
+# Creating a tuple containing a list
+data = ("Python", 3, [10, 20, 30])
+
+print(data)
+
+## output:
+
+('Python', 3, [10, 20, 30])
+
+"""A tuple can contain a list, dictionary, or another tuple.
+
+Remember: the tuple itself is immutable, but if it contains a mutable object 
+like a list, the list's contents can still be changed."""
