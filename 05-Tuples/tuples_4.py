@@ -515,6 +515,13 @@ print(student)
 
 ('Lin', 22, 3.27, True)
 
+##   Example 2: Checking the Data Type of Each Item
+
+student = ("Lopsang", 22, 3.27, True)
+
+for item in student:
+    print(type(item))
+
 ## output:
 
 # <class 'str'>
