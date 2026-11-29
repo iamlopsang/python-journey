@@ -497,3 +497,28 @@ for name, age in students:
 # Mark 22
 # Lee 21
 # Tashi 23
+
+"""23. Tuples with Different Data Types:
+
+     A tuple can contain items of different data types in the same collection, such as strings, integers, floats,
+     Booleans, and even other collections.
+     Python tuples do not require all items to have the same data type."""
+
+## Example 1: Creating a Tuple with Different Data Types
+
+# Creating a tuple with different data types
+student = ("Lin", 22, 3.27, True)
+
+print(student)
+
+## output:
+
+('Lin', 22, 3.27, True)
+
+## output:
+
+# <class 'str'>
+# <class 'int'>
+# <class 'float'>
+# <class 'bool'>
+
