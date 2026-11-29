@@ -391,5 +391,27 @@ print(fruit_list)
 
 #    The original tuple remains unchanged.
 
+"""2. Converting a List into a Tuple
+     
+     Syntax:
+          tuple(list_name)"""
 
+##   Example:
+
+# Creating a list
+numbers = [10, 20, 30, 40]
+
+# Converting list into a tuple
+number_tuple = tuple(numbers)
+
+print(number_tuple)
+
+## output:
+
+(10, 20, 30, 40)
+
+"""Explanation:
+
+The tuple() function takes the items from the list and creates a new tuple containing those items.
+The new tuple is immutable."""
 
