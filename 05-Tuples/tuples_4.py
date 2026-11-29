@@ -469,3 +469,31 @@ print(students[0][1])
 - students[0][0] accesses the first item of that inner tuple.
 - students[0][1] accesses the second item of that inner tuple.
 You can think of it as accessing the outer tuple first, then the inner tuple."""
+
+##   Example 3: Looping Through a Nested Tuple
+
+students = (
+    ("Mark", 22),
+    ("Lee", 21),
+    ("Tashi", 23)
+)
+
+for student in students:
+    print(student)
+
+## output:
+
+('Mark', 22)
+('Lee', 21)
+('Tashi', 23)
+
+## You can also unpack each inner tuple while looping:
+
+for name, age in students:
+    print(name, age)
+
+## output:
+
+# Mark 22
+# Lee 21
+# Tashi 23
