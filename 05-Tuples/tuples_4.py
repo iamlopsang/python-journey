@@ -440,6 +440,32 @@ print(students)
 Here, students is the main tuple, and each student's information is stored in a separate inner tuple.
 """
 
+##   Example 2: Accessing Items in a Nested Tuple
 
+students = (
+    ("Mark", 22),
+    ("Lee", 21),
+    ("Tashi", 23)
+)
 
+# Accessing the first inner tuple
+print(students[0])
 
+# Accessing the name of the first student
+print(students[0][0])
+
+# Accessing the age of the first student
+print(students[0][1])
+
+## output:
+
+# ('Mark', 22)
+# Mark
+# 22
+
+"""Explanation:
+
+- students[0] accesses the first inner tuple.
+- students[0][0] accesses the first item of that inner tuple.
+- students[0][1] accesses the second item of that inner tuple.
+You can think of it as accessing the outer tuple first, then the inner tuple."""
