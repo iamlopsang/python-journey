@@ -344,3 +344,52 @@ print(result)
 """Explanation:
 
 Here, index(20, 2) starts searching from index 2. It finds 20 at index 3."""
+
+"""21. Converting Between Lists and Tuples:
+
+     Python allows you to convert a list into a tuple and a tuple into a list using built-in functions.
+     - list() converts an iterable into a list.
+     - tuple() converts an iterable into a tuple.
+     This is useful when you need to modify tuple items, because tuples are immutable but lists are mutable.
+     
+     1. Converting a Tuple into a List
+          
+          Syntax:
+               list(tuple_name)"""
+
+##  Example:
+
+# Creating a tuple
+fruits = ("apple", "banana", "mango")
+
+# Converting tuple into a list
+fruit_list = list(fruits)
+
+print(fruit_list)
+
+## output:
+
+# ['apple', 'banana', 'mango']
+
+"""Explanation:
+
+     The list() function takes the items from the tuple and creates a new list containing those items.
+          you can modify the list:"""
+
+fruits = ("apple", "banana", "mango")
+
+fruit_list = list(fruits)
+
+# Changing an item
+fruit_list[0] = "orange"
+
+print(fruit_list)
+
+## output:
+
+#    ['orange', 'banana', 'mango']
+
+#    The original tuple remains unchanged.
+
+
+
