@@ -550,3 +550,19 @@ like a list, the list's contents can still be changed."""
      Tuple comparison means comparing two tuples using comparison operators such as ==, !=, <, >, <=, and >=.
      Python compares tuples item by item, from left to right.
      It stops at the first pair of items that are different."""
+
+##   Example 1: Comparing Two Tuples with ==
+
+# Creating two tuples
+tuple1 = (10, 20, 30)
+tuple2 = (10, 20, 30)
+
+# Comparing tuples
+print(tuple1 == tuple2)
+
+## output
+
+True
+
+"""Explanation:
+     Both tuples contain the same items in the same order, so the result is True."""
