@@ -604,3 +604,16 @@ When all items in the shorter tuple match the beginning of the longer tuple, the
 
 ##   Example 4: Comparing Tuples with !=
 
+tuple1 = ("apple", "banana")
+tuple2 = ("apple", "mango")
+
+print(tuple1 != tuple2)
+
+## output:
+
+True
+
+"""Explanation:
+
+     The tuples are different because their second items are not the same.
+"""
