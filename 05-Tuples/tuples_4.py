@@ -617,3 +617,34 @@ True
 
      The tuples are different because their second items are not the same.
 """
+
+"""25. Using Tuples in Functions (Basic):
+
+     A tuple can be passed to a function as an argument or returned from a function.
+     This is useful when you want a function to work with multiple values or return multiple results together.
+
+     25.1 Passing a Tuple to a Function:
+
+     You can pass a tuple to a function just like any other variable."""
+
+##   Example:
+
+# Creating a tuple
+numbers = (10, 20, 30)
+
+# Defining a function
+def display_numbers(values):
+    print(values)
+
+# Calling the function
+display_numbers(numbers)
+
+##   output:
+
+(10, 20, 30)
+
+"""Explanation:
+
+     -numbers contains a tuple.
+     -The tuple is passed to the function as values.
+     -The function prints the tuple."""
