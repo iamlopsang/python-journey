@@ -566,3 +566,24 @@ True
 
 """Explanation:
      Both tuples contain the same items in the same order, so the result is True."""
+
+##   Example 2: Comparing Tuples with <
+
+tuple1 = (10, 20, 30)
+tuple2 = (10, 25, 30)
+
+print(tuple1 < tuple2)
+
+##   output:
+
+True
+
+"""Explanation:
+
+     Python compares the items:
+     - 10 and 10 are equal, so it moves to the next pair.
+     - 20 and 25 are different.
+     - Since 20 < 25, the first tuple is considered smaller.
+     Python does not need to compare 30.
+"""
+
