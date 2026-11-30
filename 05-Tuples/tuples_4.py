@@ -544,3 +544,9 @@ print(data)
 
 Remember: the tuple itself is immutable, but if it contains a mutable object 
 like a list, the list's contents can still be changed."""
+
+"""24. Tuple Comparison:
+
+     Tuple comparison means comparing two tuples using comparison operators such as ==, !=, <, >, <=, and >=.
+     Python compares tuples item by item, from left to right.
+     It stops at the first pair of items that are different."""
