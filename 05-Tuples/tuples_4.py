@@ -587,3 +587,20 @@ True
      Python does not need to compare 30.
 """
 
+##   Example 3: Comparing Tuples with Different Lengths
+
+tuple1 = (10, 20)
+tuple2 = (10, 20, 30)
+
+print(tuple1 < tuple2)
+
+## output:
+
+True
+
+"""Explanation:
+
+When all items in the shorter tuple match the beginning of the longer tuple, the shorter tuple is considered smaller."""
+
+##   Example 4: Comparing Tuples with !=
+
