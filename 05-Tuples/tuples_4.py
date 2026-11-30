@@ -649,7 +649,7 @@ display_numbers(numbers)
      -The tuple is passed to the function as values.
      -The function prints the tuple."""
 
-"""25.2 2. Returning a Tuple from a Function:
+"""25.2 Returning a Tuple from a Function:
 
 A function can return multiple values separated by commas. Python automatically packs those values into a tuple."""
 
@@ -679,3 +679,28 @@ The statement:
      return name, age, gpa
      
      => returns the three values as a tuple."""
+
+"""25.3 Unpacking a Tuple Returned by a Function:
+
+You can directly unpack the returned tuple into multiple variables."""
+
+def get_student():
+    return "Jack", 22, 3.27
+
+# Unpacking returned values
+name, age, gpa = get_student()
+
+print(name)
+print(age)
+print(gpa)
+
+## output:
+
+# Jack
+# 22
+# 3.27
+
+"""Explanation:
+
+Python returns a tuple, and tuple unpacking assigns each item to its corresponding variable.
+"""
