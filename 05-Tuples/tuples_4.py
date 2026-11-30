@@ -648,3 +648,34 @@ display_numbers(numbers)
      -numbers contains a tuple.
      -The tuple is passed to the function as values.
      -The function prints the tuple."""
+
+"""25.2 2. Returning a Tuple from a Function:
+
+A function can return multiple values separated by commas. Python automatically packs those values into a tuple."""
+
+##   Example:
+
+# Defining a function
+def get_student():
+    name = "John"
+    age = 22
+    gpa = 3.27
+
+    return name, age, gpa
+
+# Calling the function
+student = get_student()
+
+print(student)
+
+## output:
+
+('John', 22, 3.27)
+
+"""Explanation:
+
+The statement:
+
+     return name, age, gpa
+     
+     => returns the three values as a tuple."""
