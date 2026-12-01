@@ -169,9 +169,29 @@ This is a common workaround when you need to modify a tuple."""
 
 # 9. Create a tuple of six numbers. Remove the third item without modifying the original tuple.
 
-# numbers = (1,2,3,4,5,6)
-# numbers.remove(3)
-# print(numbers)
+# Creating a tuple of numbers
+numbers = (1, 2, 3, 4, 5, 6)
+
+# Creating a new tuple without the third item
+result = numbers[:2] + numbers[3:]
+
+# Displaying the new tuple
+print(result)
+
+# Displaying the original tuple
+print(numbers)
+
+# output:
+# (1, 2, 4, 5, 6)
+# (1, 2, 3, 4, 5, 6)
+
+"""Explanation:
+
+The third item is 3, and its index is 2.
+- numbers[:2] gets the items before index 2: (1, 2)
+- numbers[3:] gets the items after index 2: (4, 5, 6)
+- + joins both parts into a new tuple.
+The original tuple remains unchanged, which is exactly what the question asked."""
 
 # 10. Create a tuple containing five numbers. Check whether 25 exists using the in operator. Also check whether 100 is absent using not in.
 
