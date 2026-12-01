@@ -124,8 +124,24 @@ The original tuples remain unchanged."""
 
 # 7. Create a tuple of three items and repeat it four times using the * operator.
 
-# number = (1,2,3)*3
-# print(number)
+# 7. Create a tuple of three items and repeat it four times.
+
+# Creating a tuple of three numbers
+number = (1, 2, 3)
+
+# Repeating the tuple four times
+result = number * 4
+
+# Displaying the repeated tuple
+print(result)
+
+# output:
+# (1, 2, 3, 1, 2, 3, 1, 2, 3, 1, 2, 3)
+
+"""Explanation:
+
+The * operator repeats the entire tuple the specified number of times.
+It does not multiply each individual item. For example, (1, 2, 3) * 4 repeats the sequence four times."""
 
 # 8. Create a tuple of five numbers. Convert it into a list, change the second item, and convert it back into a tuple.
 
