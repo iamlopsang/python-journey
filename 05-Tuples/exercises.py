@@ -195,7 +195,22 @@ The original tuple remains unchanged, which is exactly what the question asked."
 
 # 10. Create a tuple containing five numbers. Check whether 25 exists using the in operator. Also check whether 100 is absent using not in.
 
-# numbers = (1,2,3,4,5,6)
+# 10. Check whether 25 exists and whether 100 is absent in a tuple.
 
-# print(25 in numbers)
-# print(100 not in numbers)
+# Creating a tuple of five numbers
+numbers = (1, 2, 3, 4, 5)
+
+# Checking whether 25 exists
+print(25 in numbers)
+
+# Checking whether 100 is absent
+print(100 not in numbers)
+
+# output:
+# False
+# True
+
+"""Explanation:
+- 25 in numbers returns False because 25 is not in the tuple.
+- 100 not in numbers returns True because 100 is absent.
+Both in and not in return Boolean values: True or False."""
