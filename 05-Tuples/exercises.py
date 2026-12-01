@@ -102,8 +102,6 @@ The index() method returns the index position of the first matching item.
 
 # 6. Create two tuples of numbers and join them using the + operator.
 
-# 6. Create two tuples of numbers and combine them into a new tuple.
-
 # Creating two tuples of numbers
 number1 = (1, 2, 3, 4, 5)
 number2 = (10, 20, 30)
@@ -124,8 +122,6 @@ The original tuples remain unchanged."""
 
 # 7. Create a tuple of three items and repeat it four times using the * operator.
 
-# 7. Create a tuple of three items and repeat it four times.
-
 # Creating a tuple of three numbers
 number = (1, 2, 3)
 
@@ -145,11 +141,31 @@ It does not multiply each individual item. For example, (1, 2, 3) * 4 repeats th
 
 # 8. Create a tuple of five numbers. Convert it into a list, change the second item, and convert it back into a tuple.
 
-# number = (1,2,3,4,5)
-# number = list(number)
-# number[1]=7
-# number = tuple(number)
-# print(number)
+# Creating a tuple of numbers
+number = (1, 2, 3, 4, 5)
+
+# Converting the tuple into a list
+number = list(number)
+
+# Changing the second item
+number[1] = 7
+
+# Converting the list back into a tuple
+number = tuple(number)
+
+# Displaying the updated tuple
+print(number)
+
+# output:
+# (1, 7, 3, 4, 5)
+
+"""Tuples are immutable, so you cannot directly change their items.
+
+You correctly used this process:
+1. Convert the tuple into a list using list().
+2. Change the second item using index 1.
+3. Convert the list back into a tuple using tuple().
+This is a common workaround when you need to modify a tuple."""
 
 # 9. Create a tuple of six numbers. Remove the third item without modifying the original tuple.
 
