@@ -99,13 +99,28 @@ The index() method returns the index position of the first matching item.
 "Pema" is the second item, but its index is 1 because indexing starts from 0."""
 
 # Part 2: Tuple Operations
+
 # 6. Create two tuples of numbers and join them using the + operator.
 
-# number1 = (1,2,3,4,5)
-# number2 = (10, 20, 30)
+# 6. Create two tuples of numbers and combine them into a new tuple.
 
-# number = number1 + number2
-# print(number) 
+# Creating two tuples of numbers
+number1 = (1, 2, 3, 4, 5)
+number2 = (10, 20, 30)
+
+# Combining both tuples into a new tuple
+number = number1 + number2
+
+# Displaying the combined tuple
+print(number)
+
+# output:
+# (1, 2, 3, 4, 5, 10, 20, 30)
+
+"""Explanation:
+
+The + operator joins the items of number1 and number2 in order and creates a new tuple.
+The original tuples remain unchanged."""
 
 # 7. Create a tuple of three items and repeat it four times using the * operator.
 
