@@ -1,0 +1,78 @@
+    ## TUPLE EXERCISES  ##
+
+# Part 1: Basic Tuple Practice
+# 1. Create a tuple containing five fruits and print the first and last items.
+
+# Creating a tuple of fruits
+fruits = ("apple", "banana", "cherry", "mango", "melon")
+
+# Displaying the first item
+print(fruits[0])
+
+# Displaying the last item using negative indexing
+print(fruits[-1])
+
+# output:
+# apple
+# melon
+
+"""Explanation:
+- fruits[0] accesses the first item because positive indexing starts from 0.
+- fruits[-1] accesses the last item because negative indexing starts from the end of the tuple."""
+
+# 2. Create a tuple of 8 numbers. Print the items at index 2, index 5, and the last index using negative indexing.
+
+# numbers = (1,2,3,4,5,6,7,8)
+# print(numbers[-2])
+# print(numbers[-5])
+# print(numbers[-8])
+
+# 3. Create a tuple of 10 numbers. Use slicing to display the items from index 2 to index 7.
+
+# numbers = (1,2,3,4,5,6,7,8,9,10)
+# print(numbers[2:8])
+
+# 4. Create a tuple containing the numbers (10, 20, 30, 20, 40, 20, 50). Count how many times 20 appears.
+
+# numbers = (10, 20, 30, 20, 40, 20, 50)
+# print(numbers.count(20))
+
+# 5. Create a tuple of five names. Find the index of "Pema" using the index() method.
+
+# names = ('Mark', 'Pema', 'Johnny', 'Henry', 'Ram')
+# print(names.index('Pema'))
+
+# Part 2: Tuple Operations
+# 6. Create two tuples of numbers and join them using the + operator.
+
+# number1 = (1,2,3,4,5)
+# number2 = (10, 20, 30)
+
+# number = number1 + number2
+# print(number) 
+
+# 7. Create a tuple of three items and repeat it four times using the * operator.
+
+# number = (1,2,3)*3
+# print(number)
+
+# 8. Create a tuple of five numbers. Convert it into a list, change the second item, and convert it back into a tuple.
+
+# number = (1,2,3,4,5)
+# number = list(number)
+# number[1]=7
+# number = tuple(number)
+# print(number)
+
+# 9. Create a tuple of six numbers. Remove the third item without modifying the original tuple.
+
+# numbers = (1,2,3,4,5,6)
+# numbers.remove(3)
+# print(numbers)
+
+# 10. Create a tuple containing five numbers. Check whether 25 exists using the in operator. Also check whether 100 is absent using not in.
+
+# numbers = (1,2,3,4,5,6)
+
+# print(25 in numbers)
+# print(100 not in numbers)
