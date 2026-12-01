@@ -49,8 +49,22 @@ Remember, numbers[-2] is the second-last item, numbers[-5] is the fifth-last ite
 
 # 3. Create a tuple of 10 numbers. Use slicing to display the items from index 2 to index 7.
 
-# numbers = (1,2,3,4,5,6,7,8,9,10)
-# print(numbers[2:8])
+# Creating a tuple of numbers
+numbers = (1, 2, 3, 4, 5, 6, 7, 8, 9, 10)
+
+# Slicing from index 2 up to index 7
+print(numbers[2:8])
+
+# output:
+# (3, 4, 5, 6, 7, 8)
+
+"""Explanation:
+
+In numbers[2:8]:
+- 2 is the starting index and is included.
+- 8 is the ending index and is excluded.
+So Python returns items from index 2 through index 7."""
+
 
 # 4. Create a tuple containing the numbers (10, 20, 30, 20, 40, 20, 50). Count how many times 20 appears.
 
