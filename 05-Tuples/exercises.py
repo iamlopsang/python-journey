@@ -22,10 +22,30 @@ print(fruits[-1])
 
 # 2. Create a tuple of 8 numbers. Print the items at index 2, index 5, and the last index using negative indexing.
 
-# numbers = (1,2,3,4,5,6,7,8)
-# print(numbers[-2])
-# print(numbers[-5])
-# print(numbers[-8])
+# Creating a tuple of numbers
+numbers = (1, 2, 3, 4, 5, 6, 7, 8)
+
+# Displaying the item at index 2
+print(numbers[2])
+
+# Displaying the item at index 5
+print(numbers[5])
+
+# Displaying the last item using negative indexing
+print(numbers[-1])
+
+# output:
+# 3
+# 6
+# 8
+
+"""Explanation:
+Index	Item
+numbers[2]	3
+numbers[5]	6
+numbers[-1]	8
+
+Remember, numbers[-2] is the second-last item, numbers[-5] is the fifth-last item, and numbers[-8] is the first item."""
 
 # 3. Create a tuple of 10 numbers. Use slicing to display the items from index 2 to index 7.
 
