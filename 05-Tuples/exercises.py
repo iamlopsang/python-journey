@@ -84,8 +84,19 @@ Here, 20 appears three times, so numbers.count(20) returns 3."""
 
 # 5. Create a tuple of five names. Find the index of "Pema" using the index() method.
 
-# names = ('Mark', 'Pema', 'Johnny', 'Henry', 'Ram')
-# print(names.index('Pema'))
+# Creating a tuple of names
+names = ("Mark", "Pema", "Johnny", "Henry", "Ram")
+
+# Finding the index of Pema
+print(names.index("Pema"))
+
+# output:
+# 1
+
+"""Explanation:
+
+The index() method returns the index position of the first matching item.
+"Pema" is the second item, but its index is 1 because indexing starts from 0."""
 
 # Part 2: Tuple Operations
 # 6. Create two tuples of numbers and join them using the + operator.
