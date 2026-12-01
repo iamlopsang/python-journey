@@ -68,8 +68,19 @@ So Python returns items from index 2 through index 7."""
 
 # 4. Create a tuple containing the numbers (10, 20, 30, 20, 40, 20, 50). Count how many times 20 appears.
 
-# numbers = (10, 20, 30, 20, 40, 20, 50)
-# print(numbers.count(20))
+# Creating a tuple of numbers
+numbers = (10, 20, 30, 20, 40, 20, 50)
+
+# Counting the occurrences of 20
+print(numbers.count(20))
+
+# output:
+# 3
+
+"""xplanation:
+
+The count() method checks the tuple and returns how many times the specified item appears.
+Here, 20 appears three times, so numbers.count(20) returns 3."""
 
 # 5. Create a tuple of five names. Find the index of "Pema" using the index() method.
 
