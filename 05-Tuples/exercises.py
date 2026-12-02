@@ -367,7 +367,26 @@ Python stops at the first pair of different items."""
 
 # 17. Create a function that accepts a tuple of numbers and returns the sum of all numbers.
 
+# Creating a tuple of numbers
+numbers = (10, 20, 30, 40, 50)
 
+# Defining a function to calculate the sum
+def calculate_sum(numbers):
+    total = 0
+
+    for number in numbers:
+        total += number
+
+    return total
+
+# Calling the function
+result = calculate_sum(numbers)
+
+# Displaying the result
+print(result)
+
+# output:
+# 150
 
 
 # 18. Create a function that accepts a tuple of numbers and returns the smallest and largest numbers as a tuple.
