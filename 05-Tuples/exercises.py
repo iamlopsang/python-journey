@@ -320,9 +320,27 @@ Your variable piece is perfectly valid. You could also call it quantity to make 
 
 # 15. Create a tuple containing a string, integer, float, Boolean, and list. Print the data type of each item using a loop.
 
-# info=('ram', 21, 3.57, True, ['sita', 24])
+# Creating a tuple with different data types
+info = ("ram", 21, 3.57, True, ["sita", 24])
 
-# print(type(info))
+# Looping through each item in the tuple
+for item in info:
+    print(type(item))
+
+# output:
+# <class 'str'>
+# <class 'int'>
+# <class 'float'>
+# <class 'bool'>
+# <class 'list'>
+
+"""Explanation:
+
+for item in info: takes one item from the tuple at a time.
+
+type(item) checks the data type of the current item.
+
+For example, "ram" is a string, 21 is an integer, and [ "sita", 24 ] is a list."""
 
 # Part 4: Logic and Functions
 # 16. Create two tuples of numbers. Compare them using == and <. Print the results.
