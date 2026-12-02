@@ -245,12 +245,27 @@ name, age, GPA = student assigns each tuple item to a variable according to its 
 # 12. Create a tuple of seven numbers. Use starred unpacking to store the first item in one variable, the last item in another variable, and
 #  the remaining items in a list.
 
-# numbers = (1, 2, 3, 4, 5, 6, 7)
-# first, *rem, last = numbers
+# Creating a tuple of seven numbers
+numbers = (1, 2, 3, 4, 5, 6, 7)
 
-# print(first)
-# print(rem)
-# print(last)
+# Unpacking the tuple
+first, *rem, last = numbers
+
+# Displaying the unpacked variables
+print(first)
+print(rem)
+print(last)
+
+# output:
+# 1
+# [2, 3, 4, 5, 6]
+# 7
+
+""" Explanation:
+- first receives the first item.
+- *rem collects the remaining middle items into a list.
+- last receives the last item.
+Remember that the starred variable collects items into a list, not a tuple."""
 
 # 13. Create a nested tuple containing three students. Each inner tuple should contain a student's name and age. Print the name of the second student.
 
