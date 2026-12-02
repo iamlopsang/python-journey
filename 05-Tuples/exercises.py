@@ -425,6 +425,35 @@ print(result)
 - return smallest, largest returns both values together as a tuple."""
 
 # 19. Create a function that accepts a tuple of student marks and returns the average mark.
+
+# 19. Create a function that accepts a tuple of marks
+# and returns the average mark.
+
+# Creating a tuple of student marks
+marks = (78, 85, 90, 88, 92)
+
+# Defining a function to calculate the average
+def calculate_average(marks):
+    total = sum(marks)
+    average = total / len(marks)
+
+    return average
+
+# Calling the function
+result = calculate_average(marks)
+
+# Displaying the average
+print(result)
+
+# output:
+# 86.6
+
+"""Explanation:
+- sum(marks) adds all the marks in the tuple.
+- len(marks) counts how many marks are in the tuple.
+- total / len(marks) calculates the average.
+- return average sends the calculated average back."""
+
 # Part 5: Real-World Interview Question
 # Interview-style problem
 # Student Record Management
