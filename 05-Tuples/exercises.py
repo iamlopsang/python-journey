@@ -454,16 +454,119 @@ print(result)
 - total / len(marks) calculates the average.
 - return average sends the calculated average back."""
 
-# Part 5: Real-World Interview Question
-# Interview-style problem
+    # Part 5: Real-World Interview Question
+
+# Interview-style problem:
 # Student Record Management
 # You are given the following tuple containing student records:
-# students = (    ("Lopsang", 78, 85, 90),    ("Pema", 88, 92, 79),    ("Tashi", 65, 70, 72),    ("Sonam", 95, 89, 94))
-
-
+# students = (    
+# ("Mark", 78, 85, 90), 
+# ("Pema", 88, 92, 79),  
+# ("Tashi", 65, 70, 72),    
+# ("Sonam", 95, 89, 94))
 
 # Each inner tuple contains:
 # - Student name
 # - Marks in subject 1
 # - Marks in subject 2
 # - Marks in subject 3
+
+# Student Record Management
+
+# Creating a tuple of student records
+students = (
+    ("Lopsang", 78, 85, 90),
+    ("Pema", 88, 92, 79),
+    ("Tashi", 65, 70, 72),
+    ("Sonam", 95, 89, 94)
+)
+
+# Displaying each student's information
+for name, mark1, mark2, mark3 in students:
+    total = mark1 + mark2 + mark3
+    average = total / 3
+
+    print("Name:", name)
+    print("Marks:", mark1, mark2, mark3)
+    print("Total:", total)
+    print("Average:", average)
+    print()
+
+# Finding the highest and lowest scoring students
+highest_student = students[0]
+lowest_student = students[0]
+
+for student in students:
+    total = sum(student[1:])
+
+    if total > sum(highest_student[1:]):
+        highest_student = student
+
+    if total < sum(lowest_student[1:]):
+        lowest_student = student
+
+# Displaying highest and lowest scoring students
+print("Highest:", highest_student[0], sum(highest_student[1:]))
+print("Lowest:", lowest_student[0], sum(lowest_student[1:]))
+
+# Displaying students with average marks >= 80
+for name, mark1, mark2, mark3 in students:
+    average = (mark1 + mark2 + mark3) / 3
+
+    if average >= 80:
+        print(name, average)
+
+# Function returning highest student's name and total
+def highest_scoring_student(students):
+    highest_student = students[0]
+
+    for student in students:
+        total = sum(student[1:])
+        highest_total = sum(highest_student[1:])
+
+        if total > highest_total:
+            highest_student = student
+
+    return highest_student[0], sum(highest_student[1:])
+
+# Calling the function
+result = highest_scoring_student(students)
+
+print("Highest student record:", result)
+
+# output:
+# Name: Lopsang
+# Marks: 78 85 90
+# Total: 253
+# Average: 84.33333333333333
+#
+# Name: Pema
+# Marks: 88 92 79
+# Total: 259
+# Average: 86.33333333333333
+#
+# Name: Tashi
+# Marks: 65 70 72
+# Total: 207
+# Average: 69.0
+#
+# Name: Sonam
+# Marks: 95 89 94
+# Total: 278
+# Average: 92.66666666666667
+#
+# Highest: Sonam 278
+# Lowest: Tashi 207
+# Lopsang 84.33333333333333
+# Pema 86.33333333333333
+# Sonam 92.66666666666667
+# Highest student record: ('Sonam', 278)
+
+"""
+Explanation:
+
+   - Store student names and marks in nested tuples.
+   - Use a for loop and unpacking to calculate each student's total and average.
+   - Use sum(student[1:]) to calculate totals, then compare to find the highest and lowest.
+   - Use if average >= 80 to find students with an average of 80 or above.
+   - Create a function that loops through students, finds the highest total, and returns the student's name and total."""
