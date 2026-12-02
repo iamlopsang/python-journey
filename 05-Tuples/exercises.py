@@ -214,3 +214,99 @@ print(100 not in numbers)
 - 25 in numbers returns False because 25 is not in the tuple.
 - 100 not in numbers returns True because 100 is absent.
 Both in and not in return Boolean values: True or False."""
+
+        # Part 3: Unpacking and Nested Tuples
+
+# 11. Create a tuple containing your name, age, and GPA. Unpack the tuple into three variables and print each variable.
+
+# Creating a tuple of student information
+student = ("Ram", 23, 3.45)
+
+# Unpacking tuple items into variables
+name, age, GPA = student
+
+# Displaying each variable
+print(name)
+print(age)
+print(GPA)
+
+# output:
+# Ram
+# 23
+# 3.45
+
+"""Explanation:
+
+name, age, GPA = student assigns each tuple item to a variable according to its position.
+- "Ram" is assigned to name.
+- 23 is assigned to age.
+- 3.45 is assigned to GPA."""
+
+# 12. Create a tuple of seven numbers. Use starred unpacking to store the first item in one variable, the last item in another variable, and
+#  the remaining items in a list.
+
+# numbers = (1, 2, 3, 4, 5, 6, 7)
+# first, *rem, last = numbers
+
+# print(first)
+# print(rem)
+# print(last)
+
+# 13. Create a nested tuple containing three students. Each inner tuple should contain a student's name and age. Print the name of the second student.
+
+# students=(
+# ('Ram',23),
+# ('Sita',25),
+# ('Hari', 27)
+# )
+
+# print(students[1][0])
+
+# 14. Create a nested tuple containing three products. Each product should have a product name, price, and quantity. Use a loop to print each
+#  product's information.
+
+# products = (
+#     ("Laptop", 85000, 5),
+#     ("Mouse", 1200, 10),
+#     ("Keyboard", 2500, 7)
+# )
+
+#  for name, price, piece in products:
+# 	print(name, price, piece)
+
+# 15. Create a tuple containing a string, integer, float, Boolean, and list. Print the data type of each item using a loop.
+
+# info=('ram', 21, 3.57, True, ['sita', 24])
+
+# print(type(info))
+
+# Part 4: Logic and Functions
+# 16. Create two tuples of numbers. Compare them using == and <. Print the results.
+
+# number1= (34, 56)
+# number2 = (57, 66)
+
+# print(number1 == number2)
+# print(number1 < number2)
+
+# 17. Create a function that accepts a tuple of numbers and returns the sum of all numbers.
+
+
+
+
+# 18. Create a function that accepts a tuple of numbers and returns the smallest and largest numbers as a tuple.
+
+# 19. Create a function that accepts a tuple of student marks and returns the average mark.
+# Part 5: Real-World Interview Question
+# Interview-style problem
+# Student Record Management
+# You are given the following tuple containing student records:
+# students = (    ("Lopsang", 78, 85, 90),    ("Pema", 88, 92, 79),    ("Tashi", 65, 70, 72),    ("Sonam", 95, 89, 94))
+
+
+
+# Each inner tuple contains:
+# - Student name
+# - Marks in subject 1
+# - Marks in subject 2
+# - Marks in subject 3
