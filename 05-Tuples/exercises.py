@@ -388,8 +388,41 @@ print(result)
 # output:
 # 150
 
+"""Explanation:
+- def calculate_sum(numbers): defines a function named calculate_sum. It receives a tuple through the parameter numbers.
+- total = 0 creates a variable to store the sum. We start from 0 because we haven't added anything yet.
+- for number in numbers: loops through each number in the tuple.
+- total += number adds the current number to total.
+- return total sends the final sum back to the place where the function was called."""
 
 # 18. Create a function that accepts a tuple of numbers and returns the smallest and largest numbers as a tuple.
+
+# 18. Create a function that returns the smallest
+# and largest numbers as a tuple.
+
+# Creating a tuple of numbers
+numbers = (45, 12, 89, 34, 67)
+
+# Defining a function
+def find_min_max(numbers):
+    smallest = min(numbers)
+    largest = max(numbers)
+
+    return smallest, largest
+
+# Calling the function
+result = find_min_max(numbers)
+
+# Displaying the result
+print(result)
+
+# output:
+# (12, 89)
+
+"""Explanation:
+- min(numbers) finds the smallest value in the tuple.
+- max(numbers) finds the largest value in the tuple.
+- return smallest, largest returns both values together as a tuple."""
 
 # 19. Create a function that accepts a tuple of student marks and returns the average mark.
 # Part 5: Real-World Interview Question
