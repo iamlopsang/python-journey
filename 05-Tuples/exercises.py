@@ -267,15 +267,29 @@ print(last)
 - last receives the last item.
 Remember that the starred variable collects items into a list, not a tuple."""
 
-# 13. Create a nested tuple containing three students. Each inner tuple should contain a student's name and age. Print the name of the second student.
+# 13. Create a nested tuple containing three students. Each inner tuple should contain a student's name and age.
+#  Print the name of the second student.
 
-# students=(
-# ('Ram',23),
-# ('Sita',25),
-# ('Hari', 27)
-# )
+# Creating a nested tuple
+students = (
+    ("Ram", 23),
+    ("Sita", 25),
+    ("Hari", 27)
+)
 
-# print(students[1][0])
+# Accessing the second student's name
+print(students[1][0])
+
+# output:
+# Sita
+
+"""Explanation:
+
+students[1] accesses the second inner tuple:
+
+("Sita", 25)
+
+Then [0] accesses the first item inside that tuple, which is "Sita"."""
 
 # 14. Create a nested tuple containing three products. Each product should have a product name, price, and quantity. Use a loop to print each
 #  product's information.
