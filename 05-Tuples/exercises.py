@@ -294,14 +294,29 @@ Then [0] accesses the first item inside that tuple, which is "Sita"."""
 # 14. Create a nested tuple containing three products. Each product should have a product name, price, and quantity. Use a loop to print each
 #  product's information.
 
-# products = (
-#     ("Laptop", 85000, 5),
-#     ("Mouse", 1200, 10),
-#     ("Keyboard", 2500, 7)
-# )
+# Creating a nested tuple of products
+products = (
+    ("Laptop", 85000, 5),
+    ("Mouse", 1200, 10),
+    ("Keyboard", 2500, 7)
+)
 
-#  for name, price, piece in products:
-# 	print(name, price, piece)
+# Looping through each product and unpacking its information
+for name, price, piece in products:
+    print(name, price, piece)
+
+# output:
+# Laptop 85000 5
+# Mouse 1200 10
+# Keyboard 2500 7
+
+"""Explanation:
+
+Each inner tuple contains three items. During every loop iteration, Python unpacks those items into:
+- name — product name
+- price — product price
+- piece — quantity
+Your variable piece is perfectly valid. You could also call it quantity to make its meaning clearer."""
 
 # 15. Create a tuple containing a string, integer, float, Boolean, and list. Print the data type of each item using a loop.
 
