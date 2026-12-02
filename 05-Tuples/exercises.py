@@ -342,14 +342,28 @@ type(item) checks the data type of the current item.
 
 For example, "ram" is a string, 21 is an integer, and [ "sita", 24 ] is a list."""
 
-# Part 4: Logic and Functions
+    # Part 4: Logic and Functions
+
 # 16. Create two tuples of numbers. Compare them using == and <. Print the results.
 
-# number1= (34, 56)
-# number2 = (57, 66)
+# Creating two tuples
+number1 = (34, 56)
+number2 = (57, 66)
 
-# print(number1 == number2)
-# print(number1 < number2)
+# Comparing whether the tuples are equal
+print(number1 == number2)
+
+# Comparing whether number1 is smaller than number2
+print(number1 < number2)
+
+# output:
+# False
+# True
+
+"""Explanation:
+- number1 == number2 returns False because the tuples are different.
+- number1 < number2 returns True because Python compares the first items: 34 < 57.
+Python stops at the first pair of different items."""
 
 # 17. Create a function that accepts a tuple of numbers and returns the sum of all numbers.
 
