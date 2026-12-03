@@ -6,7 +6,7 @@ Python Chapter 05 — Tuples
 
 ##  Topics Covered:
 
-    1. Creating Tuples (tuples.py)
+    1. Creating Tuples (tuples.py):
 
     > Understanding tuples and their characteristics,
     > Creating tuples using parentheses (),
@@ -18,14 +18,14 @@ Python Chapter 05 — Tuples
     > Understanding ordered, immutable, and duplicate elements,
     > Creating tuples using the tuple() constructor.
 
-    2. Accessing Tuple Items and Indexing
+    2. Accessing Tuple Items and Indexing:
 
     > Understanding tuple indexing,
     > Accessing elements using positive indexing,
     > Accessing elements using negative indexing,
     > Retrieving items from different positions in a tuple.
 
-    3. Tuple Slicing
+    3. Tuple Slicing:
 
     > Extracting a range of elements using slicing,
     > Using the start:end slicing syntax,
@@ -35,23 +35,36 @@ Python Chapter 05 — Tuples
     > Using negative indexing in slices,
     > Reversing a tuple using slicing.
 
-    4. Checking Items in a Tuple
+    4. Checking Items in a Tuple:
 
     > Checking whether an item exists using the in operator,
     > Checking whether an item does not exist using not in,
     > Using membership checks in if statements,
     > Understanding the Boolean results of membership checks.
 
-    5. Finding Tuple Length
+    5. Finding Tuple Length:
 
     > Finding the number of elements using len(),
     > Checking the length of empty and non-empty tuples,
     > Understanding how duplicate elements contribute to tuple length.
 
-    6. Looping Through a Tuple
+    6. Looping Through a Tuple:
 
     > Iterating through tuple elements using a for loop,
     > Accessing tuple elements using a while loop and indexing,
     > Looping through indexes using range() and len(),
     > Displaying individual tuple elements,
     > Performing operations on tuple elements inside loops.
+
+    7. Tuple Immutability:
+
+    > Understanding why tuple elements cannot be changed directly,
+    > Understanding the difference between mutable and immutable data types,
+    > Exploring what happens when attempting to modify tuple elements.
+
+    8. Changing Tuple Items:
+
+    > Understanding why tuples cannot be modified directly,
+    > Converting a tuple into a list to change elements,
+    > Converting a modified list back into a tuple,
+    > Creating a new tuple using concatenation.
