@@ -68,3 +68,16 @@ Python Chapter 05 — Tuples
     > Converting a tuple into a list to change elements,
     > Converting a modified list back into a tuple,
     > Creating a new tuple using concatenation.
+
+    9. Adding Items to a Tuple:
+
+    > Understanding why tuples do not support direct item addition,
+    > Adding elements using tuple concatenation,
+    > Creating a new tuple with additional elements.
+
+    10. Removing Items from a Tuple:
+
+    > Understanding why tuples do not support direct item removal,
+    > Converting tuples into lists to remove elements,
+    > Removing elements using list methods,
+    > Creating a new tuple using slicing and concatenation.
