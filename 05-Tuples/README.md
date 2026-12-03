@@ -24,3 +24,20 @@ Python Chapter 05 — Tuples
     > Accessing elements using positive indexing,
     > Accessing elements using negative indexing,
     > Retrieving items from different positions in a tuple.
+
+    3. Tuple Slicing
+
+    > Extracting a range of elements using slicing,
+    > Using the start:end slicing syntax,
+    > Specifying a step value using start:end:step,
+    > Slicing from the beginning of a tuple,
+    > Slicing to the end of a tuple,
+    > Using negative indexing in slices,
+    > Reversing a tuple using slicing.
+
+    4. Checking Items in a Tuple
+
+    > Checking whether an item exists using the in operator,
+    > Checking whether an item does not exist using not in,
+    > Using membership checks in if statements,
+    > Understanding the Boolean results of membership checks.
