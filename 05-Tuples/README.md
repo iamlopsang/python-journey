@@ -41,3 +41,17 @@ Python Chapter 05 — Tuples
     > Checking whether an item does not exist using not in,
     > Using membership checks in if statements,
     > Understanding the Boolean results of membership checks.
+
+    5. Finding Tuple Length
+
+    > Finding the number of elements using len(),
+    > Checking the length of empty and non-empty tuples,
+    > Understanding how duplicate elements contribute to tuple length.
+
+    6. Looping Through a Tuple
+
+    > Iterating through tuple elements using a for loop,
+    > Accessing tuple elements using a while loop and indexing,
+    > Looping through indexes using range() and len(),
+    > Displaying individual tuple elements,
+    > Performing operations on tuple elements inside loops.
