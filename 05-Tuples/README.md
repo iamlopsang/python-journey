@@ -107,3 +107,15 @@ Python Chapter 05 — Tuples
     > Repeating tuple elements using the * operator,
     > Creating repeated tuples,
     > Understanding how tuple multiplication works.
+
+    15. Tuple Methods:
+
+    > count() — returns the number of times a specified value appears in a tuple,
+    > index() — returns the index of the first occurrence of a specified value.
+
+    16. Converting Between Lists and Tuples
+
+    > Converting a list into a tuple using tuple(),
+    > Converting a tuple into a list using list(),
+    > Modifying tuple elements through list conversion,
+    > Understanding the difference between lists and tuples.
