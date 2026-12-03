@@ -95,3 +95,15 @@ Python Chapter 05 — Tuples
     > Collecting multiple elements into a list using *,
     > Unpacking the first and last elements,
     > Using starred unpacking to collect remaining elements.
+
+    13. Joining Tuples:
+
+    > Combining two or more tuples using the + operator,
+    > Joining tuples containing different data types,
+    > Understanding that joining tuples creates a new tuple.
+
+    14. Multiplying Tuples:
+
+    > Repeating tuple elements using the * operator,
+    > Creating repeated tuples,
+    > Understanding how tuple multiplication works.
