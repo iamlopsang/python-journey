@@ -81,3 +81,17 @@ Python Chapter 05 — Tuples
     > Converting tuples into lists to remove elements,
     > Removing elements using list methods,
     > Creating a new tuple using slicing and concatenation.
+
+    11. Tuple Unpacking:
+
+    > Understanding tuple unpacking,
+    > Assigning tuple elements to separate variables,
+    > Unpacking tuples into multiple variables,
+    > Understanding the number of variables required for unpacking.
+
+    12. Asterisk (*) in Tuple Unpacking:
+
+    > Understanding the use of the asterisk (*) operator in unpacking,
+    > Collecting multiple elements into a list using *,
+    > Unpacking the first and last elements,
+    > Using starred unpacking to collect remaining elements.
