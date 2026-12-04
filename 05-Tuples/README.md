@@ -119,3 +119,18 @@ Python Chapter 05 — Tuples
     > Converting a tuple into a list using list(),
     > Modifying tuple elements through list conversion,
     > Understanding the difference between lists and tuples.
+
+    17. Nested Tuples:
+
+    > Understanding tuples inside other tuples,
+    > Creating nested tuples,
+    > Accessing inner tuples using indexing,
+    > Accessing individual elements inside nested tuples using multiple indexes,
+    > Looping through nested tuples.
+
+    18. Tuples with Different Data Types:
+
+    > Creating tuples containing strings, integers, floats, and Boolean values,
+    > Storing different data types in a single tuple,
+    > Accessing and displaying different data types,
+    > Checking element data types using type().
