@@ -9,3 +9,15 @@
     - No duplicates: Sets automatically remove duplicate values. """
 
 ##  Example:
+
+# Creating a set
+fruits = {"apple", "banana", "orange"}
+
+# Displaying the set
+print(fruits)
+
+## output:
+
+{'apple', 'banana', 'orange'}
+
+"""The order of elements may vary because sets are unordered."""
