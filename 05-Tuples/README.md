@@ -150,3 +150,22 @@ Python Chapter 05 — Tuples
     > Returning results as tuples,
     > Performing calculations using tuples,
     > Finding minimum, maximum, sum, and average values.
+
+##  Exercises (exercises.py):
+
+    > Practising tuple creation and working with different data types,
+    > Accessing elements using positive and negative indexing,
+    > Extracting elements using tuple slicing,
+    > Checking whether items exist in a tuple,
+    > Finding tuple length using len(),
+    > Looping through tuples using for and while loops,
+    > Understanding tuple immutability,
+    > Adding and removing elements through conversion and concatenation,
+    > Unpacking tuples using normal and starred unpacking,
+    > Joining and multiplying tuples,
+    > Using count() and index() methods,
+    > Converting between lists and tuples,
+    > Working with nested tuples,
+    > Comparing tuples,
+    > Passing tuples to functions and returning tuple results,
+    > Solving a Student Record Management problem using nested tuples and functions.
