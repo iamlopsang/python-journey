@@ -170,7 +170,7 @@ Python Chapter 05 — Tuples
     > Passing tuples to functions and returning tuple results,
     > Solving a Student Record Management problem using nested tuples and functions.
 
-##  What I Learned ?:
+##  What I Have Learned ?:
 
     > Creating tuples and understanding their characteristics, including ordering, immutability, and duplicate elements.
     > Accessing, extracting, and checking tuple elements using indexing, slicing, and membership operators.
@@ -182,3 +182,19 @@ Python Chapter 05 — Tuples
     > Converting between lists and tuples.
     > Understanding nested tuples and storing different data types.
     > Comparing tuples and using them in functions to perform calculations and return multiple values.
+
+##  Purpose:
+
+    To develop a strong foundation in Python tuple operations by understanding tuple characteristics, practising built-in methods, and applying different techniques to access, organize, and work with collections of data.
+
+##  Folder Structure:
+
+    05-tuples/
+    │
+    ├── README.md
+    ├── tuples.py
+    ├── tuple_1.py
+    ├── tuple_2.py
+    ├── tuple_3.py
+    ├── tuple_4.py
+    └── exercises.py
