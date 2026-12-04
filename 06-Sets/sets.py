@@ -66,3 +66,19 @@ print(type(my_set))
 ## output:
 <class 'dict'>
 """
+
+"""3. Creating Sets with Different Data Types:
+
+A set can contain different data types, such as strings, integers, floats, and Boolean values."""
+
+##  Example:
+
+# Creating a set with different data types
+my_set = {"Lopsang", 23, 3.27, True}
+
+# Displaying the set
+print(my_set)
+
+## output:
+
+# The set contains all four values, but their display order may vary.
