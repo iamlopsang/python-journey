@@ -134,3 +134,19 @@ Python Chapter 05 — Tuples
     > Storing different data types in a single tuple,
     > Accessing and displaying different data types,
     > Checking element data types using type().
+
+    19. Comparing Tuples:
+
+    > Comparing tuples using the == operator,
+    > Comparing tuples using the < and > operators,
+    > Understanding how Python compares tuple elements,
+    > Comparing tuples containing multiple elements.
+
+    20. Using Tuples in Functions:
+
+    > Passing tuples as arguments to functions,
+    > Accessing tuple elements inside functions,
+    > Returning multiple values from functions,
+    > Returning results as tuples,
+    > Performing calculations using tuples,
+    > Finding minimum, maximum, sum, and average values.
