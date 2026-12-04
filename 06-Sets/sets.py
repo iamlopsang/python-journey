@@ -21,3 +21,48 @@ print(fruits)
 {'apple', 'banana', 'orange'}
 
 """The order of elements may vary because sets are unordered."""
+
+"""1. Creating Sets Using Curly Brackets {}:
+
+Sets are created by placing elements inside curly brackets {} separated by commas."""
+
+# Creating a set of numbers
+numbers = {10, 20, 30, 40, 50}
+
+# Displaying the set
+print(numbers)
+
+## output:
+
+{10, 20, 30, 40, 50}
+
+"""2. Creating an Empty Set:
+
+To create an empty set, use the set() constructor."""
+
+# Creating an empty set
+my_set = set()
+
+# Displaying the set
+print(my_set)
+
+# Checking its data type
+print(type(my_set))
+
+## output:
+
+# set()
+# <class 'set'>
+
+"""Note:
+Using {} creates an empty dictionary, not an empty set.
+
+##  Example:
+
+my_set = {}
+
+print(type(my_set))
+
+## output:
+<class 'dict'>
+"""
