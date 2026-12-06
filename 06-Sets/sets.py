@@ -83,7 +83,7 @@ print(my_set)
 
 # The set contains all four values, but their display order may vary.
 
-"""Creating Sets Using the set() Constructor:
+"""4. Creating Sets Using the set() Constructor:
 
 The set() constructor converts an iterable, such as a list, tuple, or string, into a set."""
 
@@ -103,5 +103,22 @@ print(my_set)
 {10, 20, 30, 40}
 
 """Note: Notice that duplicate values are automatically removed."""
+
+##  Example 2: Converting a String into a Set
+
+# Creating a string
+name = "banana"
+
+# Converting the string into a set
+my_set = set(name)
+
+# Displaying the set
+print(my_set)
+
+## output:
+
+#   The set contains the unique characters b, a, and n (in no guaranteed order).
+
+
 
 
