@@ -215,4 +215,38 @@ print("mango" not in fruits)
 - "mango" not in fruits checks whether mango is absent.
 - Both conditions return Boolean values (True or False)."""
 
+"""3. Checking Items in Sets:
+
+Python provides membership operators to check whether an element exists in a set.
+
+There are two membership operators:
+1. in
+2. not in"""
+
+"""a. 1. in Operator:
+
+The in operator checks whether an element exists in a set.
+
+It returns:
+- True if the element exists.
+- False if the element does not exist."""
+
+##  Example:
+
+# Creating a set
+fruits = {"apple", "banana", "orange"}
+
+# Checking whether an item exists
+print("apple" in fruits)
+print("mango" in fruits)
+
+## output:
+
+True
+False
+
+"""Explanation:
+- "apple" in fruits returns True because apple exists.
+- "mango" in fruits returns False because mango does not exist."""
+
 
