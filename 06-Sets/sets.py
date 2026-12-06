@@ -119,6 +119,24 @@ print(my_set)
 
 #   The set contains the unique characters b, a, and n (in no guaranteed order).
 
+"""5. Understanding Duplicate Elements:
+
+Sets do not allow duplicate values. If you provide the same value multiple times, Python keeps only one occurrence."""
+
+##  Example:
+
+# Creating a set with duplicate values
+numbers = {10, 20, 20, 30, 30, 40, 40}
+
+# Displaying the set
+print(numbers)
+
+## output:
+
+{10, 20, 30, 40}
+
+"""Even though we provided seven values, the set contains only four unique values."""
+
 
 
 
