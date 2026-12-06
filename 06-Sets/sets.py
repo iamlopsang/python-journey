@@ -1,6 +1,6 @@
 """ Python Chapter 06 — Sets
 
-##  What is a Set?
+##  1. What is a Set?
     A set is a built-in Python data type used to store multiple items in a single variable.
 
     Sets have three main characteristics:
@@ -22,7 +22,7 @@ print(fruits)
 
 """The order of elements may vary because sets are unordered."""
 
-"""1. Creating Sets Using Curly Brackets {}:
+"""a. Creating Sets Using Curly Brackets {}:
 
 Sets are created by placing elements inside curly brackets {} separated by commas."""
 
@@ -36,7 +36,7 @@ print(numbers)
 
 {10, 20, 30, 40, 50}
 
-"""2. Creating an Empty Set:
+"""b. Creating an Empty Set:
 
 To create an empty set, use the set() constructor."""
 
@@ -67,7 +67,7 @@ print(type(my_set))
 <class 'dict'>
 """
 
-"""3. Creating Sets with Different Data Types:
+"""c. Creating Sets with Different Data Types:
 
 A set can contain different data types, such as strings, integers, floats, and Boolean values."""
 
@@ -83,7 +83,7 @@ print(my_set)
 
 # The set contains all four values, but their display order may vary.
 
-"""4. Creating Sets Using the set() Constructor:
+"""d. Creating Sets Using the set() Constructor:
 
 The set() constructor converts an iterable, such as a list, tuple, or string, into a set."""
 
@@ -119,7 +119,7 @@ print(my_set)
 
 #   The set contains the unique characters b, a, and n (in no guaranteed order).
 
-"""5. Understanding Duplicate Elements:
+"""e. Understanding Duplicate Elements:
 
 Sets do not allow duplicate values. If you provide the same value multiple times, Python keeps only one occurrence."""
 
@@ -137,6 +137,33 @@ print(numbers)
 
 """Even though we provided seven values, the set contains only four unique values."""
 
+
+"""2. Accessing Set Items:
+
+In Python, sets are unordered, meaning they do not have fixed positions or indexes. 
+Therefore, you cannot access set elements using positive or negative indexing."""
+
+"""a. Accessing Items Using Indexing:
+
+Sets do not support indexing like lists and tuples."""
+
+## Example:
+
+# Creating a set
+fruits = {"apple", "banana", "orange"}
+
+# Trying to access an item
+print(fruits[0])
+
+## output:
+
+# TypeError: 'set' object is not subscriptable
+
+"""Explanation:
+
+- fruits[0] tries to access the first element.
+- Sets do not support indexing.
+- Therefore, Python raises a TypeError."""
 
 
 
