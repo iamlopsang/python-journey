@@ -275,29 +275,29 @@ False
 - "mango" not in fruits returns True because mango is absent.
 - "apple" not in fruits returns False because apple exists."""
 
-# """c. Using Membership Operators with If-Else:
+"""c. Using Membership Operators with If-Else:
 
-# You can use in and not in inside conditional statements to perform actions based on whether an item exists."""
+You can use in and not in inside conditional statements to perform actions based on whether an item exists."""
 
-# ##  Example:
+##  Example:
 
-# # Creating a set
-# students = {"Ram", "Sita", "Hari"}
+# Creating a set
+students = {"Ram", "Sita", "Hari"}
 
-# # Checking whether a student exists
-# if "Ram" in students:
-#     print("Student found")
-# else:
-#     print("Student not found")
+# Checking whether a student exists
+if "Ram" in students:
+    print("Student found")
+else:
+    print("Student not found")
 
-# ##  output:
+##  output:
 
-# #   Student found
+#   Student found
 
-# """Explanation:
-# - Python checks whether "Ram" exists in students.
-# - Since it exists, the condition is True.
-# - Therefore, the if block executes."""
+"""Explanation:
+- Python checks whether "Ram" exists in students.
+- Since it exists, the condition is True.
+- Therefore, the if block executes."""
 
 
 
