@@ -165,5 +165,25 @@ print(fruits[0])
 - Sets do not support indexing.
 - Therefore, Python raises a TypeError."""
 
+"""b. Accessing Items Using a For Loop:
+
+You can use a for loop to access and display individual elements of a set."""
+
+##  Example:
+
+# Creating a set
+fruits = {"apple", "banana", "orange"}
+
+# Accessing items using a for loop
+for fruit in fruits:
+    print(fruit)
+
+## output:
+
+# apple
+# banana
+# orange
+
+
 
 
