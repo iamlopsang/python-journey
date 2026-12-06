@@ -184,6 +184,35 @@ for fruit in fruits:
 # banana
 # orange
 
+"""Explanation:
+- The for loop visits each element in the set.
+- The variable fruit stores one element at a time.
+- print(fruit) displays the current element.
+- Every element is visited once."""
 
+"""c. Checking Set Items Using Membership Operators:
+
+You can check whether an element exists in a set using in and not in."""
+
+##  Example:
+
+# Creating a set
+fruits = {"apple", "banana", "orange"}
+
+# Checking whether an item exists
+print("apple" in fruits)
+
+# Checking whether an item does not exist
+print("mango" not in fruits)
+
+## output:
+
+# True
+# True
+
+"""Explanation:
+- "apple" in fruits checks whether apple exists.
+- "mango" not in fruits checks whether mango is absent.
+- Both conditions return Boolean values (True or False)."""
 
 
