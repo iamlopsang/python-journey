@@ -249,4 +249,57 @@ False
 - "apple" in fruits returns True because apple exists.
 - "mango" in fruits returns False because mango does not exist."""
 
+"""b. not in Operator:
+
+The not in operator checks whether an element does not exist in a set.
+
+It returns:
+- True if the element is absent.
+- False if the element exists."""
+
+##  Example:
+
+# Creating a set
+fruits = {"apple", "banana", "orange"}
+
+# Checking whether an item is absent
+print("mango" not in fruits)
+print("apple" not in fruits)
+
+## output:
+
+True
+False
+
+"""Explanation:
+- "mango" not in fruits returns True because mango is absent.
+- "apple" not in fruits returns False because apple exists."""
+
+# """c. Using Membership Operators with If-Else:
+
+# You can use in and not in inside conditional statements to perform actions based on whether an item exists."""
+
+# ##  Example:
+
+# # Creating a set
+# students = {"Ram", "Sita", "Hari"}
+
+# # Checking whether a student exists
+# if "Ram" in students:
+#     print("Student found")
+# else:
+#     print("Student not found")
+
+# ##  output:
+
+# #   Student found
+
+# """Explanation:
+# - Python checks whether "Ram" exists in students.
+# - Since it exists, the condition is True.
+# - Therefore, the if block executes."""
+
+
+
+
 
