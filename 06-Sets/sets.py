@@ -336,6 +336,36 @@ print(fruits)
 Note: order can be vary.
 """
 
+"""b. update() Method:
+
+    The update() method adds multiple elements to a set from another iterable, such as a list, tuple, or another set.
+
+    Syntax:
+        set_name.update(iterable)"""
+
+##  Example 1: Adding Items from a List:
+
+# Creating a set
+fruits = {"apple", "banana"}
+
+# Creating a list
+new_fruits = ["mango", "orange", "grapes"]
+
+# Adding multiple items
+fruits.update(new_fruits)
+
+# Displaying the updated set
+print(fruits)
+
+## output:
+
+{'apple', 'banana', 'mango', 'orange', 'grapes'}
+
+"""Explanation:
+- new_fruits is a list containing three elements.
+- update() adds all elements from that list to fruits.
+- Duplicate elements are automatically ignored."""
+
 
 
 
