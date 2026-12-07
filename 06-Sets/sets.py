@@ -367,5 +367,27 @@ print(fruits)
 - Duplicate elements are automatically ignored."""
 
 
+##  Example 2:Adding Items from Another Set
+
+# Creating two sets
+set1 = {10, 20, 30}
+set2 = {30, 40, 50}
+
+# Adding elements from set2 to set1
+set1.update(set2)
+
+# Displaying the updated set
+print(set1)
+
+## output:
+
+{10, 20, 30, 40, 50}
+
+"""Explanation:
+- update() adds all elements from set2 into set1.
+- The duplicate value 30 appears only once.
+- set1 is modified, while set2 remains unchanged."""
+
+
 
 
