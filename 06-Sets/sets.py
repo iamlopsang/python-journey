@@ -490,6 +490,34 @@ print("Remaining:", fruits)
 - The remaining elements stay in the original set.
 - Calling pop() on an empty set raises a KeyError."""
 
+"""d. clear() Method:
+
+    The clear() method removes all elements from a set.
+    The set itself remains, but it becomes empty.
+
+    Syntax:
+        set_name.clear()"""
+
+## Example:
+
+# Creating a set
+fruits = {"apple", "banana", "orange"}
+
+# Removing all elements
+fruits.clear()
+
+# Displaying the set
+print(fruits)
+
+## output:
+
+set()
+
+"""Explanation:
+- clear() removes every element.
+- The variable fruits still exists.
+- An empty set is displayed as set()."""
+
 
 
 
