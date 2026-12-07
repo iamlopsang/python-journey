@@ -399,6 +399,32 @@ print(set1)
     4. clear()
     5. del"""
 
+"""a. remove() Method:
+
+    The remove() method removes a specific element from a set.
+
+    Syntax:
+        set_name.remove(element)"""
+
+## Example:
+
+# Creating a set
+fruits = {"apple", "banana", "orange"}
+
+# Removing an item
+fruits.remove("banana")
+
+# Displaying the updated set
+print(fruits)
+
+## output:
+
+{'apple', 'orange'}
+
+"""Explanation:
+- remove("banana") removes banana from the set.
+- The original set is modified.
+- If the specified element does not exist, Python raises a KeyError."""
 
 
 
