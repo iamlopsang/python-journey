@@ -426,6 +426,37 @@ print(fruits)
 - The original set is modified.
 - If the specified element does not exist, Python raises a KeyError."""
 
+"""b. discard() Method:
+
+    The discard() method also removes a specific element from a set.
+    However, unlike remove(), it does not raise an error if the element does not exist.
+
+    Syntax:
+        set_name.discard(element)"""
+
+## Example:
+
+# Creating a set
+fruits = {"apple", "banana", "orange"}
+
+# Removing an existing item
+fruits.discard("banana")
+
+# Removing a non-existing item
+fruits.discard("mango")
+
+# Displaying the updated set
+print(fruits)
+
+## output:
+
+{'apple', 'orange'}
+
+"""Explanation:
+- discard("banana") removes banana.
+- discard("mango") does nothing because mango does not exist.
+- No error occurs."""
+
 
 
 
