@@ -457,6 +457,40 @@ print(fruits)
 - discard("mango") does nothing because mango does not exist.
 - No error occurs."""
 
+"""c. pop() Method:
+
+    The pop() method removes and returns an arbitrary element from a set.
+    Because sets are unordered, you cannot choose which element gets removed.
+
+    Syntax:
+        set_name.pop()"""
+
+##  Example:
+
+# Creating a set
+fruits = {"apple", "banana", "orange"}
+
+# Removing an element
+removed_item = fruits.pop()
+
+# Displaying the removed item
+print("Removed:", removed_item)
+
+# Displaying the updated set
+print("Remaining:", fruits)
+
+## output:
+
+# Removed: apple
+# Remaining: {'banana', 'orange'}
+
+"""Explanation:
+- pop() removes an arbitrary element.
+- The removed element is stored in removed_item.
+- The remaining elements stay in the original set.
+- Calling pop() on an empty set raises a KeyError."""
+
+
 
 
 
