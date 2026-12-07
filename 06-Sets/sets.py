@@ -388,6 +388,18 @@ print(set1)
 - The duplicate value 30 appears only once.
 - set1 is modified, while set2 remains unchanged."""
 
+"""5. Removing Set Items:
+
+    Python provides different methods and keywords to remove elements from a set.
+
+    The main ones are:
+    1. remove()
+    2. discard()
+    3. pop()
+    4. clear()
+    5. del"""
+
+
 
 
 
