@@ -518,6 +518,33 @@ set()
 - The variable fruits still exists.
 - An empty set is displayed as set()."""
 
+"""e. del Keyword:
+
+    The del keyword deletes the entire set variable.
+
+    Syntax:
+        del set_name"""
+
+## Example:
+
+# Creating a set
+fruits = {"apple", "banana", "orange"}
+
+# Deleting the set
+del fruits
+
+# Trying to display the set
+print(fruits)
+
+## output:
+
+# NameError: name 'fruits' is not defined
+
+"""Explanation:
+- del fruits deletes the variable fruits.
+- The variable no longer exists.
+- Trying to access it raises a NameError."""
+
 
 
 
