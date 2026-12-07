@@ -299,6 +299,42 @@ else:
 - Since it exists, the condition is True.
 - Therefore, the if block executes."""
 
+"""4. Adding Set Items:
+
+    Python provides two main methods to add elements to an existing set:
+    1. add()
+    2. update()
+    """
+
+"""a. add() Method:
+
+    The add() method adds one new element to a set.
+    
+        Syntax:
+            set_name.add(element)"""
+
+## Example:
+
+# Creating a set
+fruits = {"apple", "banana", "orange"}
+
+# Adding a new item
+fruits.add("mango")
+
+# Displaying the updated set
+print(fruits)
+
+## output:
+
+{'apple', 'banana', 'orange', 'mango'}
+
+"""Explanation:
+- fruits.add("mango") adds mango to the set.
+- The original set is modified.
+- If the element already exists, Python does not add a duplicate.
+
+Note: order can be vary.
+"""
 
 
 
