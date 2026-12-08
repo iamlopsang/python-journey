@@ -650,6 +650,35 @@ while i < len(number_list):
     2. update() method
     3. | operator"""
 
+"""a. union() Method:
+
+    The union() method combines elements from two or more sets and returns a new set containing all unique elements.
+
+    Syntax:
+        set1.union(set2)"""
+
+##  Example1:
+
+# Creating two sets
+set1 = {"apple", "banana", "orange"}
+set2 = {"mango", "banana", "grapes"}
+
+# Joining two sets
+result = set1.union(set2)
+
+# Displaying the result
+print(result)
+
+## output:
+
+{'apple', 'banana', 'orange', 'mango', 'grapes'}
+
+"""Explanation:
+- union() combines elements from both sets.
+- The duplicate element "banana" appears only once.
+- The result is stored in a new variable called result.
+- The original sets remain unchanged."""
+
 
 
 
