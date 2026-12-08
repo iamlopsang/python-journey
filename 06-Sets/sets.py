@@ -679,6 +679,22 @@ print(result)
 - The result is stored in a new variable called result.
 - The original sets remain unchanged."""
 
+##  Example 2:
+
+# Creating three sets
+set1 = {10, 20, 30}
+set2 = {30, 40, 50}
+set3 = {50, 60, 70}
+
+# Joining three sets
+result = set1.union(set2, set3)
+
+print(result)
+
+## output:
+
+{10, 20, 30, 40, 50, 60, 70}
+
 
 
 
