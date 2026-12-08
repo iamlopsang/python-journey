@@ -695,6 +695,36 @@ print(result)
 
 {10, 20, 30, 40, 50, 60, 70}
 
+"""b. update() Method:
+
+    The update() method adds all unique elements from another set or iterable into the existing set.
+    Unlike union(), it modifies the original set and does not return a new set.
+
+    Syntax:
+        set1.update(set2)"""
+
+## Example:
+
+# Creating two sets
+set1 = {"apple", "banana"}
+set2 = {"orange", "mango"}
+
+# Updating set1 with set2
+set1.update(set2)
+
+# Displaying the updated set
+print(set1)
+
+## output:
+
+{'apple', 'banana', 'orange', 'mango'}
+
+"""Explanation:
+- update() adds all elements from set2 into set1.
+- The original set1 is modified.
+- Duplicate elements are automatically ignored.
+- set2 remains unchanged."""
+
 
 
 
