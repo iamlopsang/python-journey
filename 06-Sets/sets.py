@@ -640,6 +640,16 @@ while i < len(number_list):
 - number_list[i] accesses the current element.
 - i += 1 moves to the next position."""
 
+"""Note: Converting a set into a list does not guarantee a particular order."""
+
+"""6. Joining Sets:
+
+    In Python, you can join two or more sets to create a single set.
+    Python provides three common ways to join sets:
+    1. union() method
+    2. update() method
+    3. | operator"""
+
 
 
 
