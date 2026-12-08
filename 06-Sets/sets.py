@@ -545,6 +545,20 @@ print(fruits)
 - The variable no longer exists.
 - Trying to access it raises a NameError."""
 
+"""Looping Through Sets:
+
+    In Python, you can use loops to access and process each element in a set.
+    Since sets are unordered, their elements do not have fixed positions. 
+    A for loop is commonly used to iterate through them.
+    1. Using a for Loop
+    A for loop visits each element in a set one at a time.
+
+    Syntax:
+        for variable in set_name:
+            # Code to execute"""
+
+
+
 
 
 
