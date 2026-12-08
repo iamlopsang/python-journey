@@ -550,7 +550,8 @@ print(fruits)
     In Python, you can use loops to access and process each element in a set.
     Since sets are unordered, their elements do not have fixed positions. 
     A for loop is commonly used to iterate through them.
-    1. Using a for Loop
+
+    a. Using a for Loop:
     A for loop visits each element in a set one at a time.
 
     Syntax:
@@ -577,6 +578,34 @@ for fruit in fruits:
 - fruit stores one element at a time.
 - print(fruit) displays the current element.
 - The loop continues until all elements have been visited."""
+
+"""b. Using a for Loop with an if Statement:
+
+    You can combine loops and conditional statements to check each element and perform a specific action."""
+
+##  Example:
+
+# Creating a set
+numbers = {10, 15, 20, 25, 30}
+
+# Checking even numbers
+for num in numbers:
+    if num % 2 == 0:
+        print(num)
+
+## output:
+
+10
+20
+30
+
+"""Explanation:
+- The loop visits every number in the set.
+- num % 2 == 0 checks whether the number is even.
+- If the condition is True, Python prints that number.
+- Odd numbers are skipped."""
+
+
 
 
 
