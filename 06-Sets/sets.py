@@ -725,6 +725,34 @@ print(set1)
 - Duplicate elements are automatically ignored.
 - set2 remains unchanged."""
 
+"""c. 3. | Union Operator:
+
+    Python also provides the | operator to join sets.
+    It works like the union() method.
+
+    Syntax:
+        result = set1 | set2"""
+
+## Example:
+
+# Creating two sets
+set1 = {1, 2, 3, 4}
+set2 = {3, 4, 5, 6}
+
+# Joining sets using | operator
+result = set1 | set2
+
+print(result)
+
+## output:
+
+{1, 2, 3, 4, 5, 6}
+
+"""Explanation:
+- | combines elements from both sets.
+- Duplicate elements are included only once.
+- A new set is created.
+- The original sets remain unchanged."""
 
 
 
