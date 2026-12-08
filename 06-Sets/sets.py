@@ -605,7 +605,40 @@ for num in numbers:
 - If the condition is True, Python prints that number.
 - Odd numbers are skipped."""
 
+"""c. Using a while Loop with Sets:
 
+    A while loop can also process set elements, but because sets do not support indexing, you need another way to access them.
+    One approach is to convert the set into a list first."""
+
+##  Example:
+
+# Creating a set
+numbers = {10, 20, 30, 40}
+
+# Converting the set into a list
+number_list = list(numbers)
+
+# Starting index
+i = 0
+
+# Looping through the list
+while i < len(number_list):
+    print(number_list[i])
+    i += 1
+
+## output:
+
+10
+20
+30
+40
+
+"""Explanation:
+- list(numbers) converts the set into a list.
+- i = 0 starts the index at the first position.
+- while i < len(number_list) continues while valid elements remain.
+- number_list[i] accesses the current element.
+- i += 1 moves to the next position."""
 
 
 
