@@ -557,6 +557,28 @@ print(fruits)
         for variable in set_name:
             # Code to execute"""
 
+##  Example:
+
+# Creating a set
+fruits = {"apple", "banana", "orange"}
+
+# Looping through the set
+for fruit in fruits:
+    print(fruit)
+
+## output:
+
+# apple
+# banana
+# orange
+
+"""Explanation:
+- for fruit in fruits starts iterating through the set.
+- fruit stores one element at a time.
+- print(fruit) displays the current element.
+- The loop continues until all elements have been visited."""
+
+
 
 
 
