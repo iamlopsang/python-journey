@@ -129,3 +129,36 @@ print(result)
 - 30 and 40 are excluded because they exist in both sets.
 - The original sets remain unchanged."""
 
+"""b. - Difference Operator:
+
+    Python also provides the - operator to perform set difference.
+    It works exactly like the difference() method.
+
+    Syntax:
+        result = set1 - set2"""
+
+##  Example:
+
+# Creating two sets
+set1 = {"apple", "banana", "orange"}
+set2 = {"banana", "mango"}
+
+# Finding the difference
+result = set1 - set2
+
+# Displaying the result
+print(result)
+
+## output:
+
+{'apple', 'orange'}
+
+"""Explanation:
+- "apple" and "orange" exist in set1 but not in set2.
+- "banana" is excluded because it exists in both sets.
+- "mango" is not included because it belongs only to set2."""
+
+
+
+
+
