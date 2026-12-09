@@ -99,3 +99,33 @@ print(result)
     Python provides two ways to perform set difference:
     1. difference() method
     2. - operator"""
+
+"""a. difference() Method:
+
+    The difference() method returns a new set containing elements that exist in the first set but not in the second set.
+
+    Syntax:
+        set1.difference(set2)"""
+
+##  Example:
+
+# Creating two sets
+set1 = {10, 20, 30, 40}
+set2 = {30, 40, 50, 60}
+
+# Finding the difference
+result = set1.difference(set2)
+
+# Displaying the result
+print(result)
+
+##  output:
+
+{10, 20}
+
+"""Explanation:
+- difference() compares set1 with set2.
+- 10 and 20 exist in set1 but not in set2.
+- 30 and 40 are excluded because they exist in both sets.
+- The original sets remain unchanged."""
+
