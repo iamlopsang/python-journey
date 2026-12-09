@@ -91,3 +91,11 @@ print(result)
 - Python compares all three sets.
 - 20 and 30 exist in every set.
 - Only elements common to all three sets are returned."""
+
+"""8. Set Difference:
+
+    In Python, set difference means finding elements that exist in one set but not in another set.
+
+    Python provides two ways to perform set difference:
+    1. difference() method
+    2. - operator"""
