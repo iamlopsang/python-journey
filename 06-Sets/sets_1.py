@@ -158,6 +158,32 @@ print(result)
 - "banana" is excluded because it exists in both sets.
 - "mango" is not included because it belongs only to set2."""
 
+"""c. Difference Between A - B and B - A:
+
+    Important: Set difference is directional. Changing the order of sets can change the result.
+"""
+##  Example:
+
+# Creating two sets
+A = {10, 20, 30, 40}
+B = {30, 40, 50, 60}
+
+# Finding A - B
+print(A - B)
+
+# Finding B - A
+print(B - A)
+
+## output:
+
+{10, 20}
+{50, 60}
+
+"""Explanation:
+- A - B returns elements that exist in A but not in B.
+- B - A returns elements that exist in B but not in A.
+- The common elements (30 and 40) are excluded from both results."""
+
 
 
 
