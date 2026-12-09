@@ -64,3 +64,30 @@ print(result)
 - "banana" and "orange" exist in both sets.
 - Only those common elements are returned.
 - The original sets remain unchanged."""
+
+"""c. Intersection of Multiple Sets:
+
+    You can also find common elements among three or more sets using intersection().
+"""
+
+##  Example:
+
+# Creating three sets
+set1 = {10, 20, 30, 40}
+set2 = {20, 30, 50, 60}
+set3 = {20, 30, 70, 80}
+
+# Finding common elements
+result = set1.intersection(set2, set3)
+
+# Displaying the result
+print(result)
+
+## output:
+
+{20, 30}
+
+"""Explanation:
+- Python compares all three sets.
+- 20 and 30 exist in every set.
+- Only elements common to all three sets are returned."""
