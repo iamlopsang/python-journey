@@ -184,6 +184,31 @@ print(B - A)
 - B - A returns elements that exist in B but not in A.
 - The common elements (30 and 40) are excluded from both results."""
 
+"""d. Difference with Multiple Sets:
+
+    The difference() method can compare one set against multiple other sets."""
+
+## Example:
+
+# Creating three sets
+A = {10, 20, 30, 40, 50}
+B = {20, 30}
+C = {40, 50}
+
+# Finding the difference
+result = A.difference(B, C)
+
+print(result)
+
+## output:
+
+{10}
+
+"""Explanation:
+- Python removes elements from A that appear in either B or C.
+- 20, 30, 40, and 50 are removed.
+- Only 10 remains."""
+
 
 
 
