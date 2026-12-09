@@ -35,3 +35,32 @@ print(result)
 - Only common elements are included in the result.
 - The original sets remain unchanged."""
 
+"""b. & Intersection Operator:
+
+    Python also provides the & operator to find common elements between sets.
+    It works exactly like the intersection() method.
+
+        Syntax:
+            result = set1 & set2"""
+
+##  Example:
+
+# Creating two sets
+set1 = {"apple", "banana", "orange"}
+set2 = {"banana", "orange", "mango"}
+
+# Finding common elements
+result = set1 & set2
+
+# Displaying the result
+print(result)
+
+## output:
+
+{'banana', 'orange'}
+
+"""Explanation:
+- & compares both sets.
+- "banana" and "orange" exist in both sets.
+- Only those common elements are returned.
+- The original sets remain unchanged."""
