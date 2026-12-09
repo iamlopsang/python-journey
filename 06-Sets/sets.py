@@ -725,7 +725,7 @@ print(set1)
 - Duplicate elements are automatically ignored.
 - set2 remains unchanged."""
 
-"""c. 3. | Union Operator:
+"""c. | Union Operator:
 
     Python also provides the | operator to join sets.
     It works like the union() method.
