@@ -248,7 +248,35 @@ print(result)
 - 30 and 40 are excluded because they exist in both sets.
 - The original sets remain unchanged."""
 
+"""b. ^ Symmetric Difference Operator:
 
+    Python also provides the ^ operator to perform symmetric difference.
+    It works like the symmetric_difference() method.
+
+    Syntax:
+        result = set1 ^ set2"""
+
+## Example:
+
+# Creating two sets
+set1 = {"apple", "banana", "orange"}
+set2 = {"banana", "mango", "grapes"}
+
+# Finding symmetric difference
+result = set1 ^ set2
+
+# Displaying the result
+print(result)
+
+## output:
+
+{'apple', 'orange', 'mango', 'grapes'}
+
+"""Explanation:
+- "apple" and "orange" exist only in set1.
+- "mango" and "grapes" exist only in set2.
+- "banana" is excluded because it exists in both sets.
+- The original sets remain unchanged."""
 
 
 
