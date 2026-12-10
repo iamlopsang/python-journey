@@ -311,7 +311,45 @@ print(A ^ B)
     2. issuperset()
     3. isdisjoint()"""
 
+"""a. issubset() Method:
 
+    The issubset() method checks whether all elements of one set exist in another set.
+    A set is called a subset if all its elements are also present in another set.
+
+    Syntax:
+        set1.issubset(set2)"""
+
+##  Example:
+
+# Creating two sets
+set1 = {10, 20}
+set2 = {10, 20, 30, 40}
+
+# Checking whether set1 is a subset of set2
+print(set1.issubset(set2))
+
+## output:
+
+True
+
+"""Explanation:
+- set1 contains 10 and 20.
+- Both elements also exist in set2.
+- Therefore, set1 is a subset of set2.
+- The method returns True."""
+
+## Another example:
+
+set1 = {10, 20, 50}
+set2 = {10, 20, 30, 40}
+
+print(set1.issubset(set2))
+
+## output:
+
+False
+
+#   Here, 50 does not exist in set2, so set1 is not a subset of set2.
 
 
 
