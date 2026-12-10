@@ -431,5 +431,11 @@ False
 
 #   Here, both sets contain 30, so they are not disjoint.
 
+"""d. Difference Between the Three Methods:
 
+    Method	        |   What it checks
+    ------------------------------------------------------------------------
+    issubset()	    |   Whether all elements exist in another set.
+    issuperset()	|   Whether a set contains all elements of another set.
+    isdisjoint()	|   Whether two sets have no common elements."""
 
