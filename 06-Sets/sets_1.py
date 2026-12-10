@@ -218,7 +218,37 @@ print(result)
     Python provides two ways to perform symmetric difference:
     1. symmetric_difference() method
     2. ^ operator"""
-    
+
+"""a. symmetric_difference() Method:
+
+    The symmetric_difference() method returns a new set containing elements that are present in either set, but not in both.
+
+    Syntax:
+        set1.symmetric_difference(set2)"""
+
+## Example:
+
+# Creating two sets
+set1 = {10, 20, 30, 40}
+set2 = {30, 40, 50, 60}
+
+# Finding symmetric difference
+result = set1.symmetric_difference(set2)
+
+# Displaying the result
+print(result)
+
+## output:
+
+{10, 20, 50, 60}
+
+"""Explanation:
+- 10 and 20 exist only in set1.
+- 50 and 60 exist only in set2.
+- 30 and 40 are excluded because they exist in both sets.
+- The original sets remain unchanged."""
+
+
 
 
 
