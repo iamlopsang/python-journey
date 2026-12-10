@@ -209,6 +209,17 @@ print(result)
 - 20, 30, 40, and 50 are removed.
 - Only 10 remains."""
 
+"""
+    9. Symmetric Difference:
+
+    In Python, symmetric difference returns elements that exist in either of two sets, but not in both.
+    In simple words, it returns all unique elements and excludes common elements.
+
+    Python provides two ways to perform symmetric difference:
+    1. symmetric_difference() method
+    2. ^ operator"""
+    
+
 
 
 
