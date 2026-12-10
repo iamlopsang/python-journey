@@ -391,7 +391,30 @@ False
 
 #   Here, 50 does not exist in set1, so it is not a superset of set2.
 
+"""c. isdisjoint() Method:
 
+    The isdisjoint() method checks whether two sets have no common elements.
+    - Returns True if the sets have no common elements.
+    - Returns False if they share at least one element.
+    Syntax:
+        set1.isdisjoint(set2)"""
 
+## Example:
 
+# Creating two sets
+set1 = {10, 20, 30}
+set2 = {40, 50, 60}
+
+# Checking whether sets have no common elements
+print(set1.isdisjoint(set2))
+
+## output:
+
+True
+
+"""Explanation:
+- set1 contains 10, 20, and 30.
+- set2 contains 40, 50, and 60.
+- There are no common elements.
+- Therefore, the method returns True."""
 
