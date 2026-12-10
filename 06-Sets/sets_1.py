@@ -418,3 +418,18 @@ True
 - There are no common elements.
 - Therefore, the method returns True."""
 
+## Another example:
+
+set1 = {10, 20, 30}
+set2 = {30, 40, 50}
+
+print(set1.isdisjoint(set2))
+
+## output:
+
+False
+
+#   Here, both sets contain 30, so they are not disjoint.
+
+
+
