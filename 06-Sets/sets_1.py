@@ -302,5 +302,16 @@ print(A ^ B)
 {10}
 {10, 40}
 
+"""10. Set Relationships:
+
+    In Python, set relationship methods are used to check the relationship between two sets.
+
+    Python provides three important methods:
+    1. issubset()
+    2. issuperset()
+    3. isdisjoint()"""
+
+
+
 
 
