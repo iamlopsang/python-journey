@@ -286,7 +286,21 @@ print(result)
     Uses difference() or -.	                        |   Uses symmetric_difference() or ^.
     Direction matters.	                            |   The order of the two sets does not affect the result."""
 
+##  Example:
 
+A = {10, 20, 30}
+B = {20, 30, 40}
+
+# Set difference
+print(A - B)
+
+# Symmetric difference
+print(A ^ B)
+
+## output:
+
+{10}
+{10, 40}
 
 
 
