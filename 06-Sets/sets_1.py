@@ -351,5 +351,47 @@ False
 
 #   Here, 50 does not exist in set2, so set1 is not a subset of set2.
 
+"""b. issuperset() Method:
+
+    The issuperset() method checks whether a set contains all the elements of another set.
+    A set is called a superset if it contains every element of another set.
+
+    Syntax:
+        set1.issuperset(set2)"""
+
+##  Example:
+
+# Creating two sets
+set1 = {10, 20, 30, 40}
+set2 = {10, 20}
+
+# Checking whether set1 is a superset of set2
+print(set1.issuperset(set2))
+
+## output:
+
+True
+
+"""Explanation:
+- set2 contains 10 and 20.
+- Both elements exist in set1.
+- Therefore, set1 is a superset of set2.
+- The method returns True."""
+
+## Another example:
+
+set1 = {10, 20, 30}
+set2 = {10, 20, 50}
+
+print(set1.issuperset(set2))
+
+## output:
+
+False
+
+#   Here, 50 does not exist in set1, so it is not a superset of set2.
+
+
+
 
 
