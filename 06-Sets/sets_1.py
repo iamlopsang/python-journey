@@ -278,6 +278,14 @@ print(result)
 - "banana" is excluded because it exists in both sets.
 - The original sets remain unchanged."""
 
+"""c. Difference Between Set Difference and Symmetric Difference:
+
+    Set Difference	                                |   Symmetric Difference
+    --------------------------------------------------------------------------------------------------------
+    Finds elements in one set but not the other.	|   Finds elements in either set but not both.
+    Uses difference() or -.	                        |   Uses symmetric_difference() or ^.
+    Direction matters.	                            |   The order of the two sets does not affect the result."""
+
 
 
 
