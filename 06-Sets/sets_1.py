@@ -473,3 +473,34 @@ print("Copied:", new_fruits)
 - All elements from fruits are copied into new_fruits.
 - Both sets contain the same elements.
 - However, they are separate set objects."""
+
+"""b. Modifying the Copied Set:
+
+    When you modify the copied set, the original set remains unchanged."""
+
+##  Example:
+
+# Creating an original set
+numbers = {10, 20, 30, 40}
+
+# Creating a copy
+new_numbers = numbers.copy()
+
+# Modifying the copied set
+new_numbers.add(50)
+new_numbers.remove(10)
+
+# Displaying both sets
+print("Original:", numbers)
+print("Copied:", new_numbers)
+
+##  output:
+
+# Original: {10, 20, 30, 40}
+# Copied: {20, 30, 40, 50}
+
+"""Explanation:
+- numbers.copy() creates an independent copy.
+- new_numbers.add(50) adds 50 to the copied set.
+- new_numbers.remove(10) removes 10 from the copied set.
+- The original numbers set remains unchanged."""
