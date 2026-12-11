@@ -535,3 +535,28 @@ print("New:", new_numbers)
 - new_numbers = numbers does not create a copy.
 - Both variables refer to the same set.
 - Adding 40 through new_numbers also changes what you see through numbers."""
+
+##  Example 2: Using copy()
+
+# Creating an original set
+numbers = {10, 20, 30}
+
+# Creating an independent copy
+new_numbers = numbers.copy()
+
+# Modifying the copied set
+new_numbers.add(40)
+
+# Displaying both variables
+print("Original:", numbers)
+print("New:", new_numbers)
+
+## output
+
+# Original: {10, 20, 30}
+# New: {10, 20, 30, 40}
+
+"""Explanation:
+- copy() creates a separate set object.
+- Adding 40 affects only new_numbers.
+- The original numbers set remains unchanged."""
