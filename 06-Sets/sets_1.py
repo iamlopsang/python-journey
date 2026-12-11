@@ -573,3 +573,28 @@ print("New:", new_numbers)
 
     In Python, a frozenset is an immutable version of a set.
     It stores multiple unique elements, just like a regular set, but its elements cannot be added or removed after creation."""
+
+"""a. Creating a Frozenset:
+
+    You can create a frozenset using the frozenset() constructor.
+
+    Syntax:
+        frozenset(iterable)"""
+
+##  Example 1:
+
+# Creating a frozenset
+numbers = frozenset({10, 20, 30, 40})
+
+# Displaying the frozenset
+print(numbers)
+
+##  output:
+
+frozenset({40, 10, 20, 30})
+
+"""Explanation:
+- frozenset() creates an immutable set.
+- The elements are unique, so duplicates are automatically removed.
+- The resulting frozenset cannot be modified.
+You can also create a frozenset from a list or tuple"""
