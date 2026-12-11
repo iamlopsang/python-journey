@@ -598,3 +598,18 @@ frozenset({40, 10, 20, 30})
 - The elements are unique, so duplicates are automatically removed.
 - The resulting frozenset cannot be modified.
 You can also create a frozenset from a list or tuple"""
+
+##  Example 2: 
+
+# Creating a list
+fruits = ["apple", "banana", "orange"]
+
+# Converting the list into a frozenset
+frozen_fruits = frozenset(fruits)
+
+# Displaying the result
+print(frozen_fruits)
+
+##  output:
+
+frozenset({'apple', 'banana', 'orange'})
