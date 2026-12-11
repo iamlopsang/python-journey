@@ -504,3 +504,34 @@ print("Copied:", new_numbers)
 - new_numbers.add(50) adds 50 to the copied set.
 - new_numbers.remove(10) removes 10 from the copied set.
 - The original numbers set remains unchanged."""
+
+"""c. Difference Between Copying and Assigning a Set:
+
+    This is an important concept.
+    When you assign one set variable to another, Python does not create a new set. Both variables refer
+    to the same set object."""
+
+##  Example: Using Assignment
+
+# Creating an original set
+numbers = {10, 20, 30}
+
+# Assigning the original set
+new_numbers = numbers
+
+# Modifying the new variable
+new_numbers.add(40)
+
+# Displaying both variables
+print("Original:", numbers)
+print("New:", new_numbers)
+
+##  output:
+
+# Original: {10, 20, 30, 40}
+# New: {10, 20, 30, 40}
+
+"""Explanation:
+- new_numbers = numbers does not create a copy.
+- Both variables refer to the same set.
+- Adding 40 through new_numbers also changes what you see through numbers."""
