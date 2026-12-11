@@ -439,3 +439,8 @@ False
     issuperset()	|   Whether a set contains all elements of another set.
     isdisjoint()	|   Whether two sets have no common elements."""
 
+"""11. Copying Sets:
+
+    In Python, you can create a copy of an existing set using the copy() method.
+    Copying a set allows you to create another set with the same elements without directly modifying the original set."""
+
