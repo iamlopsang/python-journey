@@ -613,3 +613,15 @@ print(frozen_fruits)
 ##  output:
 
 frozenset({'apple', 'banana', 'orange'})
+
+"""b. Immutability of Frozensets:
+
+    Unlike regular sets, frozensets cannot be modified after creation.
+
+    You cannot use methods such as:
+    - add()
+    - update()
+    - remove()
+    - discard()
+    - pop()
+    - clear()"""
