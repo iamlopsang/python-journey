@@ -560,3 +560,11 @@ print("New:", new_numbers)
 - copy() creates a separate set object.
 - Adding 40 affects only new_numbers.
 - The original numbers set remains unchanged."""
+
+"""d. Difference Between Assignment and copy():
+
+    Assignment (=)	                            |   Copy (copy())
+    ------------------------------------------------------------------------------------------
+    Does not create a new set.	                |   Creates a new set.
+    Both variables refer to the same object.	|   Each variable has a separate set object.
+    Changes affect both variables.	            |   Changes to one set do not affect the other."""
