@@ -568,3 +568,8 @@ print("New:", new_numbers)
     Does not create a new set.	                |   Creates a new set.
     Both variables refer to the same object.	|   Each variable has a separate set object.
     Changes affect both variables.	            |   Changes to one set do not affect the other."""
+
+"""12.  Frozensets:
+
+    In Python, a frozenset is an immutable version of a set.
+    It stores multiple unique elements, just like a regular set, but its elements cannot be added or removed after creation."""
