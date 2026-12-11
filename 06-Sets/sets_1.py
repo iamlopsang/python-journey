@@ -444,3 +444,32 @@ False
     In Python, you can create a copy of an existing set using the copy() method.
     Copying a set allows you to create another set with the same elements without directly modifying the original set."""
 
+"""a. copy() Method:
+
+    The copy() method creates a new set containing all the elements of the original set.
+
+    Syntax:
+        new_set = original_set.copy()"""
+
+## Example:
+
+# Creating an original set
+fruits = {"apple", "banana", "orange"}
+
+# Creating a copy
+new_fruits = fruits.copy()
+
+# Displaying both sets
+print("Original:", fruits)
+print("Copied:", new_fruits)
+
+## output:
+
+# Original: {'apple', 'banana', 'orange'}
+# Copied: {'apple', 'banana', 'orange'}
+
+"""Explanation:
+- fruits.copy() creates a new set.
+- All elements from fruits are copied into new_fruits.
+- Both sets contain the same elements.
+- However, they are separate set objects."""
