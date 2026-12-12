@@ -757,6 +757,31 @@ print(new_numbers)
 - {num for num in numbers} creates a new set.
 - Duplicate values, if present, are automatically removed."""
 
+"""b. Set Comprehension with an Expression:
+
+    You can perform calculations or transformations on each element while creating a set.
+"""
+
+##  Example:
+
+# Creating a list
+numbers = [1, 2, 3, 4, 5]
+
+# Squaring each number
+squares = {num ** 2 for num in numbers}
+
+# Displaying the set
+print(squares)
+
+##  output:
+
+{1, 4, 9, 16, 25}
+
+"""Explanation:
+- num ** 2 calculates the square of each number.
+- The for loop processes every element.
+- The calculated values are stored in a new set."""
+
 
 
 
