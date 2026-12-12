@@ -642,3 +642,42 @@ numbers.add(40)
 - numbers is a frozenset.
 - add() is not available for frozensets.
 - Python raises an AttributeError because frozensets are immutable."""
+
+"""c. Operations Supported by Frozensets:
+
+    Although frozensets cannot be modified, you can perform several set operations on them.
+
+    These include:
+    - union()
+    - intersection()
+    - difference()
+    - symmetric_difference()
+    - issubset()
+    - issuperset()
+    - isdisjoint()"""
+
+##  Example:
+
+# Creating two frozensets
+set1 = frozenset({10, 20, 30})
+set2 = frozenset({20, 30, 40})
+
+# Performing set operations
+print(set1.union(set2))
+print(set1.intersection(set2))
+print(set1.difference(set2))
+print(set1.symmetric_difference(set2))
+
+##  output:
+
+frozenset({40, 10, 20, 30})
+frozenset({20, 30})
+frozenset({10})
+frozenset({40, 10})
+
+"""Explanation:
+- union() combines elements from both frozensets.
+- intersection() finds common elements.
+- difference() finds elements present in the first frozenset but not the second.
+- symmetric_difference() finds elements that are not common to both.
+These operations return new sets or frozensets without changing the original objects."""
