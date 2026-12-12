@@ -725,5 +725,18 @@ print(courses[subjects])
     In Python, set comprehension is a shorter way to create a new set using an existing iterable, such as a list, tuple, or range.
     It allows you to create sets using a single line of code instead of writing a complete for loop.
 
-    a. Basic Set Comprehension"""
+    a. Basic Set Comprehension
+    
+        Syntax:
+            {expression for item in iterable}
+
+            Where:
+                - expression — the value added to the new set.
+                - item — represents each element.
+                - iterable — the collection being looped through.
+    """
+
+## Example:
+
+
 
