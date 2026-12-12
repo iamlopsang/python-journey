@@ -625,3 +625,20 @@ frozenset({'apple', 'banana', 'orange'})
     - discard()
     - pop()
     - clear()"""
+
+##  Example:
+
+# Creating a frozenset
+numbers = frozenset({10, 20, 30})
+
+# Trying to add an element
+numbers.add(40)
+
+##  output:
+
+#   AttributeError: 'frozenset' object has no attribute 'add'
+
+"""Explanation:
+- numbers is a frozenset.
+- add() is not available for frozensets.
+- Python raises an AttributeError because frozensets are immutable."""
