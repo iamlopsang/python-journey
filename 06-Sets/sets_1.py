@@ -738,5 +738,26 @@ print(courses[subjects])
 
 ## Example:
 
+# Creating a list
+numbers = [10, 20, 30, 40]
+
+# Creating a set using comprehension
+new_numbers = {num for num in numbers}
+
+# Displaying the set
+print(new_numbers)
+
+## output:
+
+{40, 10, 20, 30}
+
+"""Explanation:
+- for num in numbers loops through each element in the list.
+- num represents one element at a time.
+- {num for num in numbers} creates a new set.
+- Duplicate values, if present, are automatically removed."""
+
+
+
 
 
