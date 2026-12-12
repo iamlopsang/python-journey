@@ -719,3 +719,11 @@ print(courses[subjects])
 - It is used as a dictionary key.
 - "Data Analytics" is the value associated with that key.
 - A regular set cannot be used in the same way because it is mutable and unhashable."""
+
+"""13. Set Comprehensions:
+
+    In Python, set comprehension is a shorter way to create a new set using an existing iterable, such as a list, tuple, or range.
+    It allows you to create sets using a single line of code instead of writing a complete for loop.
+
+    a. Basic Set Comprehension"""
+
