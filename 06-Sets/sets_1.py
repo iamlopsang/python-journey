@@ -696,3 +696,26 @@ Cannot be an element of another set.	|   Can be an element of another set."""
 
     Regular sets are mutable, so they cannot be used as dictionary keys.
     Frozensets are immutable and hashable, so they can be used as dictionary keys."""
+
+##  Example:
+
+# Creating a frozenset
+subjects = frozenset({"Python", "SQL"})
+
+# Using frozenset as a dictionary key
+courses = {
+    subjects: "Data Analytics"
+}
+
+# Accessing the dictionary value
+print(courses[subjects])
+
+## output:
+
+#   Data Analytics
+
+"""Explanation:
+- subjects is a frozenset containing two subjects.
+- It is used as a dictionary key.
+- "Data Analytics" is the value associated with that key.
+- A regular set cannot be used in the same way because it is mutable and unhashable."""
