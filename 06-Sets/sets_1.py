@@ -691,3 +691,8 @@ Elements can be added or removed.	    |   Elements cannot be added or removed.
 Uses {} or set().	                    |   Uses frozenset().
 Cannot be used as a dictionary key.	    |   Can be used as a dictionary key.
 Cannot be an element of another set.	|   Can be an element of another set."""
+
+"""e.   Using Frozensets as Dictionary Keys:
+
+    Regular sets are mutable, so they cannot be used as dictionary keys.
+    Frozensets are immutable and hashable, so they can be used as dictionary keys."""
