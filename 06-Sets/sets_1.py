@@ -681,3 +681,13 @@ frozenset({40, 10})
 - difference() finds elements present in the first frozenset but not the second.
 - symmetric_difference() finds elements that are not common to both.
 These operations return new sets or frozensets without changing the original objects."""
+
+"""d. Difference Between Set and Frozenset:
+
+Set	                                    |   Frozenset
+---------------------------------------------------------------------------------
+Mutable.	                            |   Immutable.
+Elements can be added or removed.	    |   Elements cannot be added or removed.
+Uses {} or set().	                    |   Uses frozenset().
+Cannot be used as a dictionary key.	    |   Can be used as a dictionary key.
+Cannot be an element of another set.	|   Can be an element of another set."""
