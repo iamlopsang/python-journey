@@ -782,6 +782,34 @@ print(squares)
 - The for loop processes every element.
 - The calculated values are stored in a new set."""
 
+"""c. Set Comprehension with an If Condition:
+
+    You can use an if condition to filter elements while creating a set.
+
+    Syntax:
+        {expression for item in iterable if condition}"""
+
+##  Example:
+
+# Creating a list
+numbers = [10, 15, 20, 25, 30, 35]
+
+# Selecting even numbers
+even_numbers = {num for num in numbers if num % 2 == 0}
+
+# Displaying the set
+print(even_numbers)
+
+##  output:
+
+{10, 20, 30}
+
+"""Explanation:
+- for num in numbers loops through each number.
+- num % 2 == 0 checks whether the number is even.
+- Only numbers satisfying the condition are added to the set.
+- Odd numbers are excluded."""
+
 
 
 
