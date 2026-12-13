@@ -914,7 +914,31 @@ print(unique_numbers)
 
 """Note: Converting a list into a set does not preserve the original order."""
 
+"""2. Finding Common Interests Between People
+Sets can help identify common interests between two or more people.
 
+"""
+
+##  Example:
+
+# Creating sets of interests
+person1 = {"Python", "Gaming", "Music", "Reading"}
+person2 = {"Music", "Reading", "Travel", "Photography"}
+
+# Finding common interests
+common_interests = person1.intersection(person2)
+
+# Displaying the result
+print(common_interests)
+
+##  output:
+
+{'Music', 'Reading'}
+
+"""Explanation:
+- person1 and person2 contain different interests.
+- intersection() finds elements that exist in both sets.
+- Music and Reading are their common interests."""
 
 
 
