@@ -914,9 +914,9 @@ print(unique_numbers)
 
 """Note: Converting a list into a set does not preserve the original order."""
 
-"""2. Finding Common Interests Between People
-Sets can help identify common interests between two or more people.
+"""b. Finding Common Interests Between People:
 
+    Sets can help identify common interests between two or more people.
 """
 
 ##  Example:
@@ -939,6 +939,41 @@ print(common_interests)
 - person1 and person2 contain different interests.
 - intersection() finds elements that exist in both sets.
 - Music and Reading are their common interests."""
+
+"""c. Comparing Course Enrollments:
+
+    Sets can help identify students who are enrolled in different courses."""
+
+##  Example:
+
+# Creating sets of students
+python_students = {"Ram", "Sita", "Hari", "Gita"}
+sql_students = {"Sita", "Hari", "Ravi", "Mina"}
+
+# Finding students enrolled in both courses
+both_courses = python_students & sql_students
+
+# Finding students enrolled only in Python
+python_only = python_students - sql_students
+
+# Finding students enrolled only in SQL
+sql_only = sql_students - python_students
+
+# Displaying the results
+print("Both courses:", both_courses)
+print("Python only:", python_only)
+print("SQL only:", sql_only)
+
+##  output:
+
+# Both courses: {'Sita', 'Hari'}
+# Python only: {'Ram', 'Gita'}
+# SQL only: {'Ravi', 'Mina'}
+
+"""Explanation:
+- & finds students enrolled in both courses.
+- - finds students enrolled in one course but not the other.
+- These operations make comparing course enrollments easier."""
 
 
 
