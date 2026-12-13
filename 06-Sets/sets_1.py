@@ -902,6 +902,20 @@ print(unique_numbers)
 - Duplicate values are automatically removed.
 - Only unique numbers remain."""
 
+##  If you need the result as a list again:
+
+unique_numbers = list(set(numbers))
+
+print(unique_numbers)
+
+## output:
+
+[10, 20, 30, 40, 50]
+
+"""Note: Converting a list into a set does not preserve the original order."""
+
+
+
 
 
 
