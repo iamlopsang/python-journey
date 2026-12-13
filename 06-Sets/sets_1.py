@@ -872,6 +872,10 @@ print(squares)
 - Set comprehension performs the same operation in a single expression.
 - Both produce the same result."""
 
+"""14. Practical Applications of Python Sets:
+
+    Python sets are useful in real-world programming when you need to store unique elements, remove duplicates, 
+    find common items, or compare collections of data."""
 
 
 
