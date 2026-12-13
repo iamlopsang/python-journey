@@ -875,7 +875,34 @@ print(squares)
 """14. Practical Applications of Python Sets:
 
     Python sets are useful in real-world programming when you need to store unique elements, remove duplicates, 
-    find common items, or compare collections of data."""
+    find common items, or compare collections of data.
+    
+    a. Removing Duplicate Values from a List:
+
+    Sets automatically remove duplicate elements. You can use this feature to remove duplicates from a list."""
+
+##  Example:
+
+# Creating a list with duplicate values
+numbers = [10, 20, 30, 20, 40, 10, 50]
+
+# Removing duplicates using set
+unique_numbers = set(numbers)
+
+# Displaying the result
+print(unique_numbers)
+
+## output:
+
+{10, 20, 30, 40, 50}
+
+"""Explanation:
+- The original list contains duplicate numbers.
+- set(numbers) converts the list into a set.
+- Duplicate values are automatically removed.
+- Only unique numbers remain."""
+
+
 
 
 
