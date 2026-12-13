@@ -975,6 +975,33 @@ print("SQL only:", sql_only)
 - - finds students enrolled in one course but not the other.
 - These operations make comparing course enrollments easier."""
 
+"""d. Checking Unique Items in a Collection:
+
+    Sets are useful when you want to identify how many different items exist in a collection."""
+
+## Example:
+
+# Creating a list of purchased products
+products = ["Laptop", "Mouse", "Keyboard", "Mouse", "Laptop", "Monitor"]
+
+# Finding unique products
+unique_products = set(products)
+
+# Counting unique products
+print("Unique products:", unique_products)
+print("Total unique products:", len(unique_products))
+
+## output:
+
+# Unique products: {'Laptop', 'Mouse', 'Keyboard', 'Monitor'}
+# Total unique products: 4
+
+"""Explanation:
+- set(products) removes repeated product names.
+- len(unique_products) counts the remaining unique elements.
+- There are four different products."""
+
+
 
 
 
