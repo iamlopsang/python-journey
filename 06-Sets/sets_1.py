@@ -835,6 +835,43 @@ print(characters)
 - Repeated characters are automatically removed.
 - Therefore, each character appears only once."""
 
+"""e. Difference Between Set Comprehension and a For Loop:
+
+    Both approaches can create sets, but set comprehension provides a shorter syntax."""
+
+##  Example: Using a For Loop 
+
+# Creating a list
+numbers = [1, 2, 3, 4, 5]
+
+# Creating an empty set
+squares = set()
+
+# Using a for loop
+for num in numbers:
+    squares.add(num ** 2)
+
+print(squares)
+
+##  Example: Using set comprehension
+
+# Creating a list
+numbers = [1, 2, 3, 4, 5]
+
+# Creating a set using comprehension
+squares = {num ** 2 for num in numbers}
+
+print(squares)
+
+## output for both
+
+{1, 4, 9, 16, 25}
+
+"""Explanation:
+- The for loop requires an empty set and an add() method.
+- Set comprehension performs the same operation in a single expression.
+- Both produce the same result."""
+
 
 
 
