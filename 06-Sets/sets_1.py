@@ -810,6 +810,31 @@ print(even_numbers)
 - Only numbers satisfying the condition are added to the set.
 - Odd numbers are excluded."""
 
+"""d. Set Comprehension with String:
+
+    You can also use set comprehension to process strings."""
+
+##  Example:
+
+# Creating a string
+word = "programming"
+
+# Extracting unique characters
+characters = {char for char in word}
+
+# Displaying the set
+print(characters)
+
+## output:
+
+{'p', 'r', 'o', 'g', 'a', 'm', 'i', 'n'}
+
+"""Explanation:
+- for char in word loops through each character.
+- Each character is added to the set.
+- Repeated characters are automatically removed.
+- Therefore, each character appears only once."""
+
 
 
 
