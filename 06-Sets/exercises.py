@@ -75,8 +75,27 @@ print(info)
 - True is a Boolean value.
 - Python treats 23.490 as 23.49 because trailing zeros after the decimal point do not change the value."""
 
-# 5. Convert the following list into a set and print the result:
-#    numbers = [10, 20, 30, 10, 40, 20, 50]
+""" 5. Convert the following list into a set and print the result:
+    numbers = [10, 20, 30, 10, 40, 20, 50]"""
+
+# Creating a list containing duplicate numbers
+numbers = [10, 20, 30, 10, 40, 20, 50]
+
+# Converting the list into a set
+number = set(numbers)
+
+# Printing the set
+print(number)
+
+# Possible output:
+# {40, 10, 50, 20, 30}
+
+"""Explanation:
+- set() converts an iterable, such as a list, into a set.
+- Duplicate values are automatically removed.
+- The original list remains unchanged.
+- The order of elements is not guaranteed."""
+
 # 6. Create a set of five fruits. Check whether "apple" exists using in and whether "mango" is absent using not in.
 # 7. Explain why the following code produces an error:
 #    fruits = {"apple", "banana", "orange"}print(fruits[0])
