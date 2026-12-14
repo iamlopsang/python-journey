@@ -56,7 +56,25 @@ print(num)
 - Although 3 and 6 appear twice when creating the set, each is stored only once.
 - Sets do not guarantee a particular display order."""
 
-# 4. Create a set containing different data types: string, integer, float, and Boolean.
+""" 4. Create a set containing different data types: string, integer, float, and Boolean."""
+
+# Creating a set with different data types
+info = {"John", 23, 23.490, True}
+
+# Printing the set
+print(info)
+
+# Possible output:
+# {'John', 23, 23.49, True}
+
+"""Explanation:
+- A set can contain different data types.
+- "John" is a string.
+- 23 is an integer.
+- 23.490 is a float.
+- True is a Boolean value.
+- Python treats 23.490 as 23.49 because trailing zeros after the decimal point do not change the value."""
+
 # 5. Convert the following list into a set and print the result:
 #    numbers = [10, 20, 30, 10, 40, 20, 50]
 # 6. Create a set of five fruits. Check whether "apple" exists using in and whether "mango" is absent using not in.
