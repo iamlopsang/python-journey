@@ -17,7 +17,29 @@ print(languages)
 - A set stores unique values, so duplicate items are automatically removed.
 - Sets are unordered, so the output order may be different each time."""
 
-# 2. Create an empty set and add three numbers to it.
+""" 2. Create an empty set and add three numbers to it."""
+
+# Creating an empty set
+numbers = set()
+
+# Adding three numbers to the set
+numbers.add(1)
+numbers.add(2)
+numbers.add(3)
+
+# Printing the set
+print(numbers)
+
+# Possible output:
+# {1, 2, 3}
+
+"""Explanation:
+- set() creates an empty set.
+- {} creates an empty dictionary, not an empty set.
+- add() inserts one item into an existing set.
+- add() modifies the original set and returns None. That is why assigning its result to num1 makes num1 become None.
+- You can also add all three numbers using update({1, 2, 3})."""
+
 # 3. Create a set containing duplicate numbers. Print the set and observe what happens to duplicate values.
 # 4. Create a set containing different data types: string, integer, float, and Boolean.
 # 5. Convert the following list into a set and print the result:
