@@ -117,5 +117,18 @@ print("Mango" not in fruits)
 - Both operators return Boolean values (True or False).
 - Python is case-sensitive, so "Apple" and "apple" are different strings."""
 
-# 7. Explain why the following code produces an error:
-#    fruits = {"apple", "banana", "orange"}print(fruits[0])
+""" 7. Explain why the following code produces an error:
+   fruits = {"apple", "banana", "orange"}print(fruits[0])"""
+
+fruits = {"apple", "banana", "orange"}
+print(fruits[0])
+
+## output:
+
+#   TypeError: 'set' object is not subscriptable
+
+"""Explanation:
+- Sets are unordered collections, meaning they do not maintain a fixed positional order.
+- Sets do not support indexing or slicing.
+- fruits[0] produces a TypeError because sets cannot be accessed using an index.
+- Sets are mutable, meaning we can add or remove elements after creating them. However, their elements must be hashable."""
