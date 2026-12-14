@@ -40,7 +40,22 @@ print(numbers)
 - add() modifies the original set and returns None. That is why assigning its result to num1 makes num1 become None.
 - You can also add all three numbers using update({1, 2, 3})."""
 
-# 3. Create a set containing duplicate numbers. Print the set and observe what happens to duplicate values.
+"""3. Create a set containing duplicate numbers. Print the set and observe what happens to duplicate values."""
+
+# Creating a set with duplicate numbers
+num = {10, 20, 3, 3, 45, 6, 6, 8}
+
+# Printing the set
+print(num)
+
+# Possible output:
+# {3, 6, 8, 10, 45, 20}
+
+"""Explanation:
+- Sets automatically remove duplicate values.
+- Although 3 and 6 appear twice when creating the set, each is stored only once.
+- Sets do not guarantee a particular display order."""
+
 # 4. Create a set containing different data types: string, integer, float, and Boolean.
 # 5. Convert the following list into a set and print the result:
 #    numbers = [10, 20, 30, 10, 40, 20, 50]
