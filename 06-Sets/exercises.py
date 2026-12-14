@@ -96,6 +96,26 @@ print(number)
 - The original list remains unchanged.
 - The order of elements is not guaranteed."""
 
-# 6. Create a set of five fruits. Check whether "apple" exists using in and whether "mango" is absent using not in.
+""" 6. Create a set of five fruits. Check whether "apple" exists using in and whether "mango" is absent using not in."""
+
+# Creating a set of five fruits
+fruits = {"Apple", "Banana", "Mango", "Orange", "Grapes"}
+
+# Checking whether Apple exists
+print("Apple" in fruits)
+
+# Checking whether Mango is absent
+print("Mango" not in fruits)
+
+# Output:
+# True
+# False
+
+"""Explanation:
+- in checks whether an item exists in a set.
+- not in checks whether an item does not exist in a set.
+- Both operators return Boolean values (True or False).
+- Python is case-sensitive, so "Apple" and "apple" are different strings."""
+
 # 7. Explain why the following code produces an error:
 #    fruits = {"apple", "banana", "orange"}print(fruits[0])
