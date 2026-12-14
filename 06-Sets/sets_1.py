@@ -1027,6 +1027,31 @@ print("Missing items:", missing_items)
 - required_items - available_items finds items that are missing.
 - Keyboard is the only missing item."""
 
+"""f. Checking Whether All Required Skills Are Available:
+
+    You can use issubset() to check whether a person has all the required skills for a particular task or job."""
+
+##  Example:
+
+# Creating sets of skills
+required_skills = {"Python", "SQL", "Excel"}
+my_skills = {"Python", "SQL", "Excel", "Git", "HTML"}
+
+# Checking required skills
+if required_skills.issubset(my_skills):
+    print("All required skills are available.")
+else:
+    print("Some required skills are missing.")
+
+##  output:
+
+#   All required skills are available.
+
+"""Explanation:
+- required_skills contains the skills needed.
+- my_skills contains the skills currently available.
+- issubset() checks whether every required skill exists in my_skills.
+- Since all three skills are present, the condition returns True."""
 
 
 
