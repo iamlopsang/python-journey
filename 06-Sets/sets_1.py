@@ -1001,6 +1001,32 @@ print("Total unique products:", len(unique_products))
 - len(unique_products) counts the remaining unique elements.
 - There are four different products."""
 
+"""e. Finding Items That Are Not Available in Another Collection:
+
+    Sets can help compare two collections and identify missing items."""
+
+##  Example:
+
+# Creating two sets
+required_items = {"Laptop", "Mouse", "Keyboard", "Monitor"}
+available_items = {"Laptop", "Mouse", "Monitor"}
+
+# Finding missing items
+missing_items = required_items - available_items
+
+# Displaying the result
+print("Missing items:", missing_items)
+
+##  output:
+
+# Missing items: {'Keyboard'}
+
+"""Explanation:
+- required_items contains everything needed.
+- available_items contains everything currently available.
+- required_items - available_items finds items that are missing.
+- Keyboard is the only missing item."""
+
 
 
 
