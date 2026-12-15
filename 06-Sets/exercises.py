@@ -201,15 +201,25 @@ print(animals)
 - The original set is modified.
 - If "Lion" does not exist, Python raises a KeyError."""
 
-# 11. Create a set of numbers. Try removing an element that does not exist using both remove() and discard(). Observe the difference.
+"""11. Create a set of numbers. Try removing an element that does not exist using both remove() and discard(). Observe the difference."""
 
-# num = {1,2,3,4,5}
-# num.remove(6)
+# Creating a set of numbers
+num = {1, 2, 3, 4, 5}
 
-# print(num)
+# Removing a non-existing element using discard()
+num.discard(6)
 
-# num.discard(6)
-# print(num)
+# Printing the set
+print(num)
+
+# Output:
+# {1, 2, 3, 4, 5}
+
+"""Explanation:
+    Method	    |   If element exists	|   If element does not exist
+    ----------------------------------------------------------------
+    remove()	|   Removes it	        |   Raises KeyError
+    discard()	|   Removes it	        |   Does nothing                """
 
 # 12. Create a set of ten numbers and use a for loop to display only numbers greater than 5.
 
