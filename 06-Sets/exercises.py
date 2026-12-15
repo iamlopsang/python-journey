@@ -182,12 +182,24 @@ print(languages)
     - add() → Adds one element.
     - update() → Adds multiple elements from an iterable."""
 
-# 10. Create a set of five animals. Remove "lion" using remove() and display the updated set.
+"""10. Create a set of five animals. Remove "lion" using remove() and display the updated set."""
 
-# animals = {"Lion", "Tiger", "Elephant", "Giraffe", "Zebra"}
+# Creating a set of five animals
+animals = {"Lion", "Tiger", "Elephant", "Giraffe", "Zebra"}
 
-# animals.remove("Lion")
-# print(animals)
+# Removing Lion from the set
+animals.remove("Lion")
+
+# Printing the updated set
+print(animals)
+
+# Possible output:
+# {'Tiger', 'Elephant', 'Giraffe', 'Zebra'}
+
+"""Explanation:
+- remove("Lion") removes the specified element from the set.
+- The original set is modified.
+- If "Lion" does not exist, Python raises a KeyError."""
 
 # 11. Create a set of numbers. Try removing an element that does not exist using both remove() and discard(). Observe the difference.
 
