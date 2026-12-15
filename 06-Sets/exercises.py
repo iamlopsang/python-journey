@@ -221,12 +221,30 @@ print(num)
     remove()	|   Removes it	        |   Raises KeyError
     discard()	|   Removes it	        |   Does nothing                """
 
-# 12. Create a set of ten numbers and use a for loop to display only numbers greater than 5.
+""" 12. Create a set of ten numbers and use a for loop to display only numbers greater than 5."""
 
-# num={1,2,3,4,5,6,7,8,9,10}
+# Creating a set of ten numbers
+num = {1, 2, 3, 4, 5, 6, 7, 8, 9, 10}
 
-# for nums>5 in num:
-# 	print(nums)
+# Looping through the set
+for nums in num:
+
+    # Checking whether the number is greater than 5
+    if nums > 5:
+        print(nums)
+
+# Possible output:
+# 6
+# 7
+# 8
+# 9
+# 10
+
+"""Explanation:
+- for nums in num takes each element from the set one by one.
+- if nums > 5 checks whether the current number is greater than 5.
+- print(nums) displays only the numbers that satisfy the condition.
+- The output order is not guaranteed because sets are unordered."""
 
 # 13. Create a set of numbers, convert it into a list, and use a while loop to display every element.
 
