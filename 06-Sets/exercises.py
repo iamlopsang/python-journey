@@ -178,6 +178,10 @@ print(languages)
 - Both "C" and "Go" are added to the original set.
 - Unlike add(), update() can accept multiple elements through an iterable."""
 
+"""Note: 
+    - add() → Adds one element.
+    - update() → Adds multiple elements from an iterable."""
+
 # 10. Create a set of five animals. Remove "lion" using remove() and display the updated set.
 
 # animals = {"Lion", "Tiger", "Elephant", "Giraffe", "Zebra"}
