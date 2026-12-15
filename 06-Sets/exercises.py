@@ -155,12 +155,28 @@ print(num)
 - It modifies the original set.
 - If the element already exists, it will not be added again."""
 
-# 9. Create a set of programming languages and add multiple languages from a list using update().
+""" 9. Create a set of programming languages and add multiple languages from a list using update()."""
 
-# languages = {"Python", "Java", "C++", "JavaScript", "C#"}
-# languages.add("c")
-# languages.add("Go")
-# print(languages)
+# Creating a set of programming languages
+languages = {"Python", "Java", "C++", "JavaScript", "C#"}
+
+# Creating a list of additional languages
+new_languages = ["C", "Go"]
+
+# Adding multiple languages using update()
+languages.update(new_languages)
+
+# Printing the updated set
+print(languages)
+
+# Possible output:
+# {'Python', 'Java', 'C++', 'JavaScript', 'C#', 'C', 'Go'}
+
+"""Explanation:
+- update() adds multiple elements from an iterable to a set.
+- Here, new_languages is a list containing two languages.
+- Both "C" and "Go" are added to the original set.
+- Unlike add(), update() can accept multiple elements through an iterable."""
 
 # 10. Create a set of five animals. Remove "lion" using remove() and display the updated set.
 
