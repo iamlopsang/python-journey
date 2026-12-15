@@ -246,11 +246,37 @@ for nums in num:
 - print(nums) displays only the numbers that satisfy the condition.
 - The output order is not guaranteed because sets are unordered."""
 
-# 13. Create a set of numbers, convert it into a list, and use a while loop to display every element.
+""" 13. Create a set of numbers, convert it into a list, and use a while loop to display every element."""
 
-# num = {1,2,3,4,5}
+# Creating a set of numbers
+num = {1, 2, 3, 4, 5}
 
-# nums= list(num)
+# Converting the set into a list
+nums = list(num)
 
-# while i in nums:
-# 	print(i)
+# Creating an index variable
+i = 0
+
+# Looping through the list
+while i < len(nums):
+
+    # Printing each element
+    print(nums[i])
+
+    # Increasing the index
+    i += 1
+
+# Possible output:
+# 1
+# 2
+# 3
+# 4
+# 5
+
+"""Explanation:
+- list(num) converts the set into a list.
+- i = 0 starts the index from the first position.
+- while i < len(nums) continues the loop while the index is smaller than the list length.
+- nums[i] accesses the element at the current index.
+- i += 1 increases the index by one so the loop moves to the next element.
+- The list order comes from the set's iteration order, which is not guaranteed."""
