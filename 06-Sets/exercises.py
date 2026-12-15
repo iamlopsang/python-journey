@@ -132,3 +132,65 @@ print(fruits[0])
 - Sets do not support indexing or slicing.
 - fruits[0] produces a TypeError because sets cannot be accessed using an index.
 - Sets are mutable, meaning we can add or remove elements after creating them. However, their elements must be hashable."""
+
+""" Section 2: Adding, Removing and Looping
+         Beginner
+"""
+""" 8. Create a set of five numbers. Add one new number using add()."""
+
+# Creating a set of five numbers
+num = {1, 2, 3, 4, 5}
+
+# Adding a new number
+num.add(6)
+
+# Printing the updated set
+print(num)
+
+# Possible output:
+# {1, 2, 3, 4, 5, 6}
+
+"""Explanation:
+- add() inserts one new element into a set.
+- It modifies the original set.
+- If the element already exists, it will not be added again."""
+
+# 9. Create a set of programming languages and add multiple languages from a list using update().
+
+# languages = {"Python", "Java", "C++", "JavaScript", "C#"}
+# languages.add("c")
+# languages.add("Go")
+# print(languages)
+
+# 10. Create a set of five animals. Remove "lion" using remove() and display the updated set.
+
+# animals = {"Lion", "Tiger", "Elephant", "Giraffe", "Zebra"}
+
+# animals.remove("Lion")
+# print(animals)
+
+# 11. Create a set of numbers. Try removing an element that does not exist using both remove() and discard(). Observe the difference.
+
+# num = {1,2,3,4,5}
+# num.remove(6)
+
+# print(num)
+
+# num.discard(6)
+# print(num)
+
+# 12. Create a set of ten numbers and use a for loop to display only numbers greater than 5.
+
+# num={1,2,3,4,5,6,7,8,9,10}
+
+# for nums>5 in num:
+# 	print(nums)
+
+# 13. Create a set of numbers, convert it into a list, and use a while loop to display every element.
+
+# num = {1,2,3,4,5}
+
+# nums= list(num)
+
+# while i in nums:
+# 	print(i)
