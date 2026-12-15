@@ -280,3 +280,35 @@ while i < len(nums):
 - nums[i] accesses the element at the current index.
 - i += 1 increases the index by one so the loop moves to the next element.
 - The list order comes from the set's iteration order, which is not guaranteed."""
+
+""" Section 3: Set Operations and Relationships
+         Intermediate       """
+
+""" 14. Create two sets of numbers and combine them using union()."""
+
+# Creating two sets of numbers
+num1 = {1, 2, 3}
+num2 = {2, 3, 4}
+
+# Combining both sets using union()
+num = num1.union(num2)
+
+# Printing the combined set
+print(num)
+
+# Possible output:
+# {1, 2, 3, 4}
+
+"""Explanation:
+- union() combines elements from two or more sets.
+- Duplicate elements are automatically removed.
+- It returns a new set without modifying the original sets.
+- Here, 2 and 3 appear in both sets, so they are included only once."""
+
+# 15. Create two sets of fruits and find their common elements using intersection().
+
+# fruits1 = {"Apple", "Banana"}
+# fruits2 = {"Mango", "Orange", "Banana"}
+
+# fruit= fruits1.intersection(fruits2)
+# print(fruit)
