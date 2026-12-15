@@ -305,10 +305,23 @@ print(num)
 - It returns a new set without modifying the original sets.
 - Here, 2 and 3 appear in both sets, so they are included only once."""
 
-# 15. Create two sets of fruits and find their common elements using intersection().
+"""15. Create two sets of fruits and find their common elements using intersection()."""
 
-# fruits1 = {"Apple", "Banana"}
-# fruits2 = {"Mango", "Orange", "Banana"}
+# Creating two sets of fruits
+fruits1 = {"Apple", "Banana"}
+fruits2 = {"Mango", "Orange", "Banana"}
 
-# fruit= fruits1.intersection(fruits2)
-# print(fruit)
+# Finding common fruits using intersection()
+fruit = fruits1.intersection(fruits2)
+
+# Printing the common fruits
+print(fruit)
+
+# Output:
+# {'Banana'}
+
+"""Explanation:
+- intersection() finds elements that exist in both sets.
+- "Banana" is present in both sets.
+- "Apple", "Mango", and "Orange" are not common to both sets.
+- It returns a new set without modifying the original sets."""
