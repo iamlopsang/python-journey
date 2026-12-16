@@ -500,17 +500,35 @@ print(50 not in numbers)
 - 20 in numbers returns True because 20 exists.
 - 50 not in numbers returns True because 50 does not exist."""
 
-# 23.
-# A = {1, 2, 3, 4}
-# B = {3, 4, 5, 6}
-# print(A - B)
-# print(B - A)
-# print(A & B)
+""" 23.
+ A = {1, 2, 3, 4}
+ B = {3, 4, 5, 6}
+ print(A - B)
+ print(B - A)
+ print(A & B)"""
 
-# {1,2}
-# {5,6}
-# {3,4}
+# Creating two sets
+A = {1, 2, 3, 4}
+B = {3, 4, 5, 6}
 
+# Finding elements only in A
+print(A - B)
+
+# Finding elements only in B
+print(B - A)
+
+# Finding common elements
+print(A & B)
+
+# Output:
+# {1, 2}
+# {5, 6}
+# {3, 4}
+
+"""Explanation:
+- A - B finds elements only in A.
+- B - A finds elements only in B.
+- A & B finds common elements between both sets."""
 
 # 24.
 # fruits = {"apple", "banana", "orange"}
