@@ -474,42 +474,31 @@ print("Symmetric Difference:", res4)
 Points to note:
  Symmetric difference does not mean the intersection of both sets. It means the opposite: it excludes the common elements."""
 
+""" Section 4: Output-Based Questions
+    # Intermediate
+    # Predict the output before running each code."""
 
-# set1 = {10, 20, 30, 40, 50}
-# set2 = {60, 70, 80, 90, 100}
+""" 22.
+ numbers = {10, 20, 30, 20, 40, 10}
+ print(len(numbers))
+ print(20 in numbers)
+ print(50 not in numbers)"""
 
-# res1= set1.union(set2)
-# it joint two sets
+numbers = {10, 20, 30, 20, 40, 10}
 
-# res2=set1.intersection(set2)
-# it gives common of two sets
+print(len(numbers))
+print(20 in numbers)
+print(50 not in numbers)
 
-# res3= set1.difference(set2)
-# it gives values of that exist in set1 only and vice versa
+# Output:
+# 4
+# True
+# True
 
-# res4=set1.symmetric_difference(set2)
-# it gives values of set 1 and intersection of both sets
-
-# print(res1)
-# print(res2)
-# print(res3)
-# print(res4)
-
-# Section 4: Output-Based Questions
-# Intermediate
-# Predict the output before running each code.
-
-# 22.
-# numbers = {10, 20, 30, 20, 40, 10}
-# print(len(numbers))
-# print(20 in numbers)
-# print(50 not in numbers)
-
-# 6
-# true
-# true
-
-
+"""Explanation:
+- len(numbers) returns 4 because duplicate values are removed. The unique elements are 10, 20, 30, and 40.
+- 20 in numbers returns True because 20 exists.
+- 50 not in numbers returns True because 50 does not exist."""
 
 # 23.
 # A = {1, 2, 3, 4}
