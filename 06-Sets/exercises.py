@@ -428,11 +428,51 @@ print(result)
 - Here, both sets contain completely different numbers.
 - Therefore, the result is True."""
 
-# 21. Explain the difference between the following operations using examples:
-# - union()
-# - intersection()
-# - difference()
-# - symmetric_difference()
+""" 21. Explain the difference between the following operations using examples:
+ - union()
+ - intersection()
+ - difference()
+ - symmetric_difference()"""
+
+# Creating two sets
+set1 = {10, 20, 30, 40, 50}
+set2 = {30, 40, 60, 70, 80}
+
+# Combining both sets
+res1 = set1.union(set2)
+
+# Finding common elements
+res2 = set1.intersection(set2)
+
+# Finding elements only in set1
+res3 = set1.difference(set2)
+
+# Finding elements that exist in either set but not both
+res4 = set1.symmetric_difference(set2)
+
+# Printing the results
+print("Union:", res1)
+print("Intersection:", res2)
+print("Difference:", res3)
+print("Symmetric Difference:", res4)
+
+# Possible output:
+# Union: {10, 20, 30, 40, 50, 60, 70, 80}
+# Intersection: {30, 40}
+# Difference: {10, 20, 50}
+# Symmetric Difference: {10, 20, 50, 60, 70, 80}
+
+"""Explanation:
+
+    Method	                |   Meaning
+    -----------------------------------------------------------------------------------------
+    union()	                |   Combines all unique elements from both sets.
+    intersection()	        |   Finds elements common to both sets.
+    difference()	        |   Finds elements that exist in the first set but not the second.
+    symmetric_difference()	|   Finds elements that exist in either set but not both.
+
+Points to note:
+ Symmetric difference does not mean the intersection of both sets. It means the opposite: it excludes the common elements."""
 
 
 # set1 = {10, 20, 30, 40, 50}
