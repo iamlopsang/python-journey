@@ -589,9 +589,25 @@ print(new_numbers)
 - Adding 40 to new_numbers does not affect numbers.
 - Therefore, the original set remains unchanged."""
 
-# 26.
-# numbers = [1, 2, 2, 3, 3, 4, 5, 5]
-# unique_numbers = {num ** 2 for num in numbers}
-# print(unique_numbers)
+"""26.
+ numbers = [1, 2, 2, 3, 3, 4, 5, 5]
+ unique_numbers = {num ** 2 for num in numbers}
+ print(unique_numbers)"""
 
-# {1,2,9,16,25}
+# Creating a list containing duplicate numbers
+numbers = [1, 2, 2, 3, 3, 4, 5, 5]
+
+# Squaring each number using set comprehension
+unique_numbers = {num ** 2 for num in numbers}
+
+# Printing the set
+print(unique_numbers)
+
+# Possible output:
+# {1, 4, 9, 16, 25}
+
+"""Explanation:
+- num ** 2 squares each number.
+- For example, 2 ** 2 = 4 and 3 ** 2 = 9.
+- Set comprehension automatically removes duplicate results.
+- The final set contains five unique squared values."""
