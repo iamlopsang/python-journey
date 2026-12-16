@@ -408,12 +408,25 @@ print(result)
 
 Note: A set is a subset only when all its elements exist in the other set."""
 
-# 20. Create two sets and check whether they are disjoint.
+""" 20. Create two sets and check whether they are disjoint."""
 
-# set1 = {10, 20, 30, 40, 50}
-# set2 = {60, 70, 80, 90, 100}
-# result = set1.isdisjoint(set2)
-# print(result)
+# Creating two sets
+set1 = {10, 20, 30, 40, 50}
+set2 = {60, 70, 80, 90, 100}
+
+# Checking whether the sets are disjoint
+result = set1.isdisjoint(set2)
+
+# Printing the result
+print(result)
+
+# Output:
+# True
+
+"""Explanation:
+- isdisjoint() checks whether two sets have no common elements.
+- Here, both sets contain completely different numbers.
+- Therefore, the result is True."""
 
 # 21. Explain the difference between the following operations using examples:
 # - union()
