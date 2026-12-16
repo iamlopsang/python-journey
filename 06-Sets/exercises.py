@@ -560,15 +560,34 @@ print(new_fruits)
 - When you add "mango" using new_fruits, the original fruits set also changes.
 - Therefore, both print statements display the same elements."""
 
-# 25.
-# numbers = {10, 20, 30}
-# new_numbers = numbers.copy()
-# new_numbers.add(40)
-# print(numbers)
-# print(new_numbers)
+""" 25.
+ numbers = {10, 20, 30}
+ new_numbers = numbers.copy()
+ new_numbers.add(40)
+ print(numbers)
+ print(new_numbers)"""
 
-# numbers = {10, 20, 30}
-# new_numbers = {10, 40, 20, 30}
+# Creating a set of numbers
+numbers = {10, 20, 30}
+
+# Creating an independent copy
+new_numbers = numbers.copy()
+
+# Adding a number to the copied set
+new_numbers.add(40)
+
+# Printing both sets
+print(numbers)
+print(new_numbers)
+
+# Possible output:
+# {10, 20, 30}
+# {10, 20, 30, 40}
+
+"""Explanation:
+- copy() creates an independent copy of the original set.
+- Adding 40 to new_numbers does not affect numbers.
+- Therefore, the original set remains unchanged."""
 
 # 26.
 # numbers = [1, 2, 2, 3, 3, 4, 5, 5]
