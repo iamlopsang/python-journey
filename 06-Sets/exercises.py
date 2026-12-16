@@ -386,12 +386,27 @@ print(result)
 - You can provide multiple sets as arguments.
 - 20 and 30 are the only elements present in all three sets."""
 
-# 19. Create two sets and check whether the first set is a subset of the second set.
+""" 19. Create two sets and check whether the first set is a subset of the second set."""
 
-# set1 = {10, 20, 30, 40, 50}
-# set2 = {20, 30, 50, 60, 70}
-# result = set1.issubset(set2)
-# print(result)
+# Creating two sets
+set1 = {10, 20, 30, 40, 50}
+set2 = {20, 30, 50, 60, 70}
+
+# Checking whether set1 is a subset of set2
+result = set1.issubset(set2)
+
+# Printing the result
+print(result)
+
+# Output:
+# False
+
+"""Explanation:
+- issubset() checks whether every element of the first set exists in the second set.
+- Here, 10 and 40 are missing from set2.
+- Therefore, the result is False.
+
+Note: A set is a subset only when all its elements exist in the other set."""
 
 # 20. Create two sets and check whether they are disjoint.
 
