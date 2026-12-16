@@ -530,15 +530,35 @@ print(A & B)
 - B - A finds elements only in B.
 - A & B finds common elements between both sets."""
 
-# 24.
-# fruits = {"apple", "banana", "orange"}
-# new_fruits = fruitsnew_fruits.add("mango")
-# print(fruits)
-# print(new_fruits)
+""" 24.
+ fruits = {"apple", "banana", "orange"}
+ new_fruits = fruitsnew_fruits.add("mango")
+ print(fruits)
+ print(new_fruits)"""
 
-# fruits = {"apple", "banana", "orange"}
-# new_fruits = {"apple", "banana", "mango", "orange"}
+# Creating a set of fruits
+fruits = {"apple", "banana", "orange"}
 
+# Assigning the same set to another variable
+new_fruits = fruits
+
+# Adding a new fruit
+new_fruits.add("mango")
+
+# Printing both sets
+print(fruits)
+print(new_fruits)
+
+# ouput:
+
+{'apple', 'banana', 'orange', 'mango'}
+{'apple', 'banana', 'orange', 'mango'}
+
+"""Explanation:
+- new_fruits = fruits does not create a new set.
+- Both variables refer to the same set in memory.
+- When you add "mango" using new_fruits, the original fruits set also changes.
+- Therefore, both print statements display the same elements."""
 
 # 25.
 # numbers = {10, 20, 30}
