@@ -349,15 +349,21 @@ print(result)
 - 30 and 40 are excluded because they exist in both sets.
 - A.difference(B) is different from B.difference(A) because the operation is directional."""
 
-# A = {10, 20, 30, 40, 50} 
-# B = {30, 40, 60, 70}
-# result= A.difference(B)
-# print(result)
+""" 17. Using the same sets, find the symmetric difference."""
 
-# 17. Using the same sets, find the symmetric difference.
+# Finding elements that exist in either set but not both
+result = A.symmetric_difference(B)
 
-# result = A.symmetric_difference(B)
-# print(result)
+# Printing the result
+print(result)
+
+# Output:
+# {10, 20, 50, 60, 70}
+
+"""Explanation:
+- symmetric_difference() returns elements that exist in either set but not in both.
+- It excludes common elements.
+- Here, 30 and 40 are excluded because they exist in both sets."""
 
 # 18. Create three sets and find the elements common to all three sets.
 
