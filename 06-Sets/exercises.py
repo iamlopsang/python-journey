@@ -325,3 +325,141 @@ print(fruit)
 - "Banana" is present in both sets.
 - "Apple", "Mango", and "Orange" are not common to both sets.
 - It returns a new set without modifying the original sets."""
+
+"""16. Given the following sets, find the elements that exist only in Set A.
+A = {10, 20, 30, 40, 50}  B = {30, 40, 60, 70}
+"""
+
+# Creating two sets
+A = {10, 20, 30, 40, 50}
+B = {30, 40, 60, 70}
+
+# Finding elements that exist only in Set A
+result = A.difference(B)
+
+# Printing the result
+print(result)
+
+# Output:
+# {10, 20, 50}
+
+"""Explanation:
+- difference() finds elements that exist in the first set but not in the second set.
+- Here, 10, 20, and 50 exist only in Set A.
+- 30 and 40 are excluded because they exist in both sets.
+- A.difference(B) is different from B.difference(A) because the operation is directional."""
+
+# A = {10, 20, 30, 40, 50} 
+# B = {30, 40, 60, 70}
+# result= A.difference(B)
+# print(result)
+
+# 17. Using the same sets, find the symmetric difference.
+
+# result = A.symmetric_difference(B)
+# print(result)
+
+# 18. Create three sets and find the elements common to all three sets.
+
+# set1 = {10, 20, 30, 40, 50}
+# set2 = {20, 30, 50, 60, 70}
+# set3 = {10, 20, 30, 80, 90}
+
+# result= set1.intersection(set2, set3)
+# print(result)
+
+# 19. Create two sets and check whether the first set is a subset of the second set.
+
+# set1 = {10, 20, 30, 40, 50}
+# set2 = {20, 30, 50, 60, 70}
+# result = set1.issubset(set2)
+# print(result)
+
+# 20. Create two sets and check whether they are disjoint.
+
+# set1 = {10, 20, 30, 40, 50}
+# set2 = {60, 70, 80, 90, 100}
+# result = set1.isdisjoint(set2)
+# print(result)
+
+# 21. Explain the difference between the following operations using examples:
+# - union()
+# - intersection()
+# - difference()
+# - symmetric_difference()
+
+
+# set1 = {10, 20, 30, 40, 50}
+# set2 = {60, 70, 80, 90, 100}
+
+# res1= set1.union(set2)
+# it joint two sets
+
+# res2=set1.intersection(set2)
+# it gives common of two sets
+
+# res3= set1.difference(set2)
+# it gives values of that exist in set1 only and vice versa
+
+# res4=set1.symmetric_difference(set2)
+# it gives values of set 1 and intersection of both sets
+
+# print(res1)
+# print(res2)
+# print(res3)
+# print(res4)
+
+# Section 4: Output-Based Questions
+# Intermediate
+# Predict the output before running each code.
+
+# 22.
+# numbers = {10, 20, 30, 20, 40, 10}
+# print(len(numbers))
+# print(20 in numbers)
+# print(50 not in numbers)
+
+# 6
+# true
+# true
+
+
+
+# 23.
+# A = {1, 2, 3, 4}
+# B = {3, 4, 5, 6}
+# print(A - B)
+# print(B - A)
+# print(A & B)
+
+# {1,2}
+# {5,6}
+# {3,4}
+
+
+# 24.
+# fruits = {"apple", "banana", "orange"}
+# new_fruits = fruitsnew_fruits.add("mango")
+# print(fruits)
+# print(new_fruits)
+
+# fruits = {"apple", "banana", "orange"}
+# new_fruits = {"apple", "banana", "mango", "orange"}
+
+
+# 25.
+# numbers = {10, 20, 30}
+# new_numbers = numbers.copy()
+# new_numbers.add(40)
+# print(numbers)
+# print(new_numbers)
+
+# numbers = {10, 20, 30}
+# new_numbers = {10, 40, 20, 30}
+
+# 26.
+# numbers = [1, 2, 2, 3, 3, 4, 5, 5]
+# unique_numbers = {num ** 2 for num in numbers}
+# print(unique_numbers)
+
+# {1,2,9,16,25}
