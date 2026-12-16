@@ -365,14 +365,26 @@ print(result)
 - It excludes common elements.
 - Here, 30 and 40 are excluded because they exist in both sets."""
 
-# 18. Create three sets and find the elements common to all three sets.
+"""18. Create three sets and find the elements common to all three sets."""
 
-# set1 = {10, 20, 30, 40, 50}
-# set2 = {20, 30, 50, 60, 70}
-# set3 = {10, 20, 30, 80, 90}
+# Creating three sets
+set1 = {10, 20, 30, 40, 50}
+set2 = {20, 30, 50, 60, 70}
+set3 = {10, 20, 30, 80, 90}
 
-# result= set1.intersection(set2, set3)
-# print(result)
+# Finding common elements in all three sets
+result = set1.intersection(set2, set3)
+
+# Printing the result
+print(result)
+
+# Output:
+# {20, 30}
+
+"""Explanation:
+- intersection() finds common elements between sets.
+- You can provide multiple sets as arguments.
+- 20 and 30 are the only elements present in all three sets."""
 
 # 19. Create two sets and check whether the first set is a subset of the second set.
 
