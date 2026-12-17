@@ -743,11 +743,36 @@ print(len(unique_words))
 - len() counts the unique words."""
 
 
-# Section 6: Python Set Interview Questions
-# Interview preparation
-# These are conceptual questions. Try explaining them in your own words as if you were answering an interviewer.
+""" Section 6: Python Set Interview Questions
+ Interview preparation
+ These are conceptual questions. Try explaining them in your own words as if you were answering an interviewer."""
 
-# 32. What is a set in Python? Explain its main characteristics.
+"""32. What is a set in Python? Explain its main characteristics.
+
+Answer:
+
+    A set is a built-in Python data type used to store multiple unique elements in a single variable.
+
+    Main characteristics:
+    1. Unordered: Sets do not maintain a fixed order.
+    2. Unique elements: Sets automatically remove duplicate values.
+    3. Mutable: We can add or remove elements after creating a set.
+    4. No indexing: We cannot access elements using indexes.
+    5. Different data types: Sets can contain strings, integers, floats, and other hashable values.
+    6. Hashable elements: Set elements must be hashable, so lists and dictionaries cannot be stored directly inside a set.
+    
+    ##  Example
+     
+    # Creating a set
+    fruits = {"Apple", "Banana", "Apple", "Mango"}
+
+    # Printing the set
+    print(fruits)
+
+    # Possible output:
+    # {'Apple', 'Banana', 'Mango'}
+    
+    Explanation: The duplicate "Apple" is automatically removed."""
 
 # 33. What is the difference between a list, tuple, and set?
 
