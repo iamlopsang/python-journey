@@ -814,6 +814,41 @@ Answer:
     - Tuple: Used when we need an ordered collection that should not be modified.
     - Set: Used when we need unique elements without maintaining positional order.
     """
-# 34. What is the difference between remove() and discard()?
+
+"""34. What is the difference between remove() and discard()?
+
+    Answer:
+
+    Both remove() and discard() are set methods used to remove elements from a set.
+
+    The main difference is how they behave when an element does not exist.
+
+    Method	    |   Element exists	    |   Element does not exist
+    ==================================================================
+    remove()	|   Removes the element	|   Raises KeyError
+    discard()	|   Removes the element	|   Does nothing
+
+    Example:
+
+    # Creating a set
+    numbers = {10, 20, 30, 40}
+
+    # Removing an existing element
+    numbers.remove(20)
+
+    # Discarding a non-existing element
+    numbers.discard(50)
+
+    # Printing the set
+    print(numbers)
+
+    # Output:
+    # {10, 30, 40}
+
+    Explanation:
+    - remove(20) removes 20 from the set.
+    - discard(50) does nothing because 50 does not exist.
+    - No error occurs when using discard() for a missing element.
+"""
 
 # 35. What is the difference between a regular set and a frozenset? Why would you use a frozenset?
