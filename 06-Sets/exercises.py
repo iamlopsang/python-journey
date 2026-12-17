@@ -716,14 +716,31 @@ print(res)
 - "Sita" and "Hari" are excluded because they study both courses.
 - "Ram", "Gita", "Ravi", and "Mina" study exactly one of the two courses."""
 
-# 31. Unique Word Counter
+""" 31. Unique Word Counter
 
-# Given a sentence:
-# sentence = "python is easy and python is powerful"
-# Convert the sentence into a set of unique words and display the total number of unique words.
+ Given a sentence:
+ sentence = "python is easy and python is powerful"
+ Convert the sentence into a set of unique words and display the total number of unique words. """
 
-# sen= set(sentence)
-# print(len(sen))
+# Creating a sentence
+sentence = "python is easy and python is powerful"
+
+# Splitting the sentence into individual words
+words = sentence.split()
+
+# Converting the words into a set
+unique_words = set(words)
+
+# Counting unique words
+print(len(unique_words))
+
+# Output:
+# 5
+
+"""Explanation:
+- split() separates the sentence into individual words using spaces.
+- set(words) removes duplicate words.
+- len() counts the unique words."""
 
 
 # Section 6: Python Set Interview Questions
