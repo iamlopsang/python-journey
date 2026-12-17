@@ -666,15 +666,32 @@ print(result)
 - Both students are learning "Python" and "SQL".
 - Therefore, these two courses are returned."""
 
-# 29. Find Missing Products
+""" 29. Find Missing Products
 
 # A shop has a list of required products and currently available products.
 # required = {"Laptop", "Mouse", "Keyboard", "Monitor", "Printer"}
 # available = {"Laptop", "Mouse", "Monitor"}
-# Find which products are missing.
+# Find which products are missing. """
 
-# res= required & available
-# print(res)
+# Creating a set of required products
+required = {"Laptop", "Mouse", "Keyboard", "Monitor", "Printer"}
+
+# Creating a set of available products
+available = {"Laptop", "Mouse", "Monitor"}
+
+# Finding products that are required but unavailable
+res = required.difference(available)
+
+# Printing missing products
+print(res)
+
+# Output:
+# {'Keyboard', 'Printer'}
+
+"""Explanation:
+- difference() finds elements that exist in the first set but not in the second.
+- "Keyboard" and "Printer" are required but not available.
+- Therefore, these are the missing products."""
 
 # 30. Find Students Enrolled in Only One Course
 # python_students = {"Ram", "Sita", "Hari", "Gita"}
