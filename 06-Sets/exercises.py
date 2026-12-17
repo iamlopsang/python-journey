@@ -611,3 +611,82 @@ print(unique_numbers)
 - For example, 2 ** 2 = 4 and 3 ** 2 = 9.
 - Set comprehension automatically removes duplicate results.
 - The final set contains five unique squared values."""
+
+
+""" Section 5: Real-World Coding Problems
+ Practical
+ These problems are closer to the type of tasks you may encounter in internships and entry-level Python developer interviews."""
+
+""" 27. Remove Duplicate Student Names
+
+ Given the following list, remove duplicate names and display only unique names.
+ students = ["Ram", "Sita", "Hari", "Ram", "Gita", "Sita"] """
+
+# Creating a list of student names
+students = ["Ram", "Sita", "Hari", "Ram", "Gita", "Sita"]
+
+# Converting the list into a set to remove duplicates
+unique_students = set(students)
+
+# Printing unique student names
+print(unique_students)
+
+# Possible output:
+# {'Ram', 'Sita', 'Hari', 'Gita'}
+
+"""Explanation:
+- set(students) converts the list into a set.
+- Sets automatically remove duplicate values.
+- Each student name appears only once.
+- The order of names is not guaranteed because sets are unordered."""
+
+
+# 28. Find Common Courses
+
+# Two students are enrolled in different courses.
+# student1 = {"Python", "SQL", "Excel", "Django"}
+# student2 = {"Python", "JavaScript", "SQL", "HTML"}
+
+# Find the courses both students are learning.
+
+# result=student1.intersection(student2)
+# print(result)
+
+# 29. Find Missing Products
+
+# A shop has a list of required products and currently available products.
+# required = {"Laptop", "Mouse", "Keyboard", "Monitor", "Printer"}
+# available = {"Laptop", "Mouse", "Monitor"}
+# Find which products are missing.
+
+# res= required & available
+# print(res)
+
+# 30. Find Students Enrolled in Only One Course
+# python_students = {"Ram", "Sita", "Hari", "Gita"}
+# sql_students = {"Sita", "Hari", "Ravi", "Mina"}
+# Find students who are enrolled in exactly one of these two courses.
+
+# res= python_students.symmetric_difference(sql_students)
+# print(res)
+# 31. Unique Word Counter
+
+# Given a sentence:
+# sentence = "python is easy and python is powerful"
+# Convert the sentence into a set of unique words and display the total number of unique words.
+
+# sen= set(sentence)
+# print(len(sen))
+
+
+# Section 6: Python Set Interview Questions
+# Interview preparation
+# These are conceptual questions. Try explaining them in your own words as if you were answering an interviewer.
+
+# 32. What is a set in Python? Explain its main characteristics.
+
+# 33. What is the difference between a list, tuple, and set?
+
+# 34. What is the difference between remove() and discard()?
+
+# 35. What is the difference between a regular set and a frozenset? Why would you use a frozenset?
