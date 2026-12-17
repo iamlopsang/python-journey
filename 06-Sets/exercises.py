@@ -693,13 +693,29 @@ print(res)
 - "Keyboard" and "Printer" are required but not available.
 - Therefore, these are the missing products."""
 
-# 30. Find Students Enrolled in Only One Course
-# python_students = {"Ram", "Sita", "Hari", "Gita"}
-# sql_students = {"Sita", "Hari", "Ravi", "Mina"}
-# Find students who are enrolled in exactly one of these two courses.
+""" 30. Find Students Enrolled in Only One Course
+ python_students = {"Ram", "Sita", "Hari", "Gita"}
+ sql_students = {"Sita", "Hari", "Ravi", "Mina"}
+ Find students who are enrolled in exactly one of these two courses. """
 
-# res= python_students.symmetric_difference(sql_students)
-# print(res)
+# Creating sets of students enrolled in each course
+python_students = {"Ram", "Sita", "Hari", "Gita"}
+sql_students = {"Sita", "Hari", "Ravi", "Mina"}
+
+# Finding students enrolled in exactly one course
+res = python_students.symmetric_difference(sql_students)
+
+# Printing the result
+print(res)
+
+# Possible output:
+# {'Ram', 'Gita', 'Ravi', 'Mina'}
+
+"""Explanation:
+- symmetric_difference() returns elements that exist in either set but not both.
+- "Sita" and "Hari" are excluded because they study both courses.
+- "Ram", "Gita", "Ravi", and "Mina" study exactly one of the two courses."""
+
 # 31. Unique Word Counter
 
 # Given a sentence:
