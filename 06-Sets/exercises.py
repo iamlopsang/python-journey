@@ -851,4 +851,44 @@ Answer:
     - No error occurs when using discard() for a missing element.
 """
 
-# 35. What is the difference between a regular set and a frozenset? Why would you use a frozenset?
+"""35. What is the difference between a regular set and a frozenset? Why would you use a frozenset?
+    Answer:
+
+    A regular set is mutable, meaning we can add or remove elements. A frozenset is immutable, meaning we cannot modify it after creation.
+
+    Characteristics	    |   Set	    |   Frozenset
+    ====================================================
+    Mutable	            |   Yes	    |   No
+    Add elements	    |   Yes	    |   No
+    Remove elements	    |   Yes	    |   No
+    Duplicates	        |Not allowed|	Not allowed
+    Hashable	        |No	        |   Yes
+    Example:
+
+    # Creating a regular set
+    numbers = {10, 20, 30}
+
+    # Adding an element
+    numbers.add(40)
+
+    # Creating a frozenset
+    fixed_numbers = frozenset([10, 20, 30])
+
+    # Printing both
+    print(numbers)
+    print(fixed_numbers)
+
+    # Possible output:
+    # {10, 20, 30, 40}
+    # frozenset({10, 20, 30})
+
+    Explanation:
+    - set() creates a mutable set.
+    - frozenset() creates an immutable set.
+    - A frozenset cannot use methods such as add() or remove().
+    - Frozensets are hashable, so they can be used as dictionary keys or as elements inside another set.
+
+    #   Why use frozenset?
+
+    We use frozenset when we want to store unique elements but prevent accidental modifications.
+    """
