@@ -771,11 +771,49 @@ Answer:
 
     # Possible output:
     # {'Apple', 'Banana', 'Mango'}
-    
+
     Explanation: The duplicate "Apple" is automatically removed."""
 
-# 33. What is the difference between a list, tuple, and set?
+"""
+    33. What is the difference between a list, tuple, and set?
 
+    Answer:
+
+    A list, tuple, and set are Python data types used to store multiple elements, but they have different characteristics.
+    
+    Characteristics	|   List	|   Tuple	|   Set
+    ========================================================
+    Syntax	        |   []	    |   ()	    |   {}
+    Ordered	        |   Yes	    |   Yes	    |   No
+    Mutable	        |   Yes	    |   No	    |   Yes
+    Duplicates	    |   Allowed	|   Allowed	|   Not allowed
+    Indexing	    |   Yes	    |   Yes	    |   No
+    
+    Example:
+    
+    # List
+    fruits = ["Apple", "Banana", "Apple"]
+
+    # Tuple
+    colors = ("Red", "Blue", "Red")
+
+    # Set
+    numbers = {10, 20, 10}
+
+    print(fruits)
+    print(colors)
+    print(numbers)
+
+    # Output:
+    # ['Apple', 'Banana', 'Apple']
+    # ('Red', 'Blue', 'Red')
+    # {10, 20}
+    
+    Explanation:
+    - List: Used when we need an ordered collection that can be modified.
+    - Tuple: Used when we need an ordered collection that should not be modified.
+    - Set: Used when we need unique elements without maintaining positional order.
+    """
 # 34. What is the difference between remove() and discard()?
 
 # 35. What is the difference between a regular set and a frozenset? Why would you use a frozenset?
