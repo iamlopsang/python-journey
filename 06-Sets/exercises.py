@@ -640,17 +640,31 @@ print(unique_students)
 - Each student name appears only once.
 - The order of names is not guaranteed because sets are unordered."""
 
+""" 28. Find Common Courses
 
-# 28. Find Common Courses
+ Two students are enrolled in different courses.
+ student1 = {"Python", "SQL", "Excel", "Django"}
+ student2 = {"Python", "JavaScript", "SQL", "HTML"}
 
-# Two students are enrolled in different courses.
-# student1 = {"Python", "SQL", "Excel", "Django"}
-# student2 = {"Python", "JavaScript", "SQL", "HTML"}
+  Find the courses both students are learning.
+"""
+# Creating sets of courses for two students
+student1 = {"Python", "SQL", "Excel", "Django"}
+student2 = {"Python", "JavaScript", "SQL", "HTML"}
 
-# Find the courses both students are learning.
+# Finding common courses
+result = student1.intersection(student2)
 
-# result=student1.intersection(student2)
-# print(result)
+# Printing common courses
+print(result)
+
+# Output:
+# {'Python', 'SQL'}
+
+"""Explanation:
+- intersection() finds elements that exist in both sets.
+- Both students are learning "Python" and "SQL".
+- Therefore, these two courses are returned."""
 
 # 29. Find Missing Products
 
