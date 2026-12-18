@@ -89,3 +89,19 @@
     > Checking whether two sets are disjoint using isdisjoint(),
     > Understanding relationships between different sets,
     > Working with Boolean results of set relationship methods.
+
+    12. Copying Sets:
+
+    > Creating an independent copy using copy(),
+    > Understanding the difference between copying and assignment,
+    > Understanding how changes affect original and copied sets,
+    > Working with independent set copies.
+
+    13. Frozensets:
+
+    > Understanding frozensets and their characteristics,
+    > Creating immutable sets using frozenset(),
+    > Understanding the difference between set and frozenset,
+    > Exploring supported frozenset operations,
+    > Understanding why frozensets cannot be modified,
+    > Using frozensets as dictionary keys and set elements.
