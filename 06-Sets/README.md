@@ -16,4 +16,16 @@
     > Understanding unordered, mutable, and unique elements,
     > Understanding how sets automatically remove duplicate values.
 
-    
+    2. Accessing Set Items:
+
+    > Understanding why sets do not support indexing,
+    > Understanding why sets do not support slicing,
+    > Accessing set elements using for loops,
+    > Understanding how to work with unordered elements.
+
+    3. Checking Items in Sets:
+
+    > Checking whether an item exists using the in operator,
+    > Checking whether an item does not exist using not in,
+    > Using membership operators in if statements,
+    > Understanding Boolean results of membership checks.
