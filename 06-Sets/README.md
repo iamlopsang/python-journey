@@ -73,3 +73,19 @@
     > Using the - operator to perform set difference,
     > Understanding the difference between A - B and B - A,
     > Finding missing elements between two sets.
+
+    10. Symmetric Difference:
+
+    > Understanding symmetric difference,
+    > Finding elements that exist in either set but not both,
+    > Using symmetric_difference(),
+    > Using the ^ operator,
+    > Understanding the difference between difference() and symmetric_difference().
+
+    11. Set Relationships:
+
+    > Checking whether a set is a subset using issubset(),
+    > Checking whether a set is a superset using issuperset(),
+    > Checking whether two sets are disjoint using isdisjoint(),
+    > Understanding relationships between different sets,
+    > Working with Boolean results of set relationship methods.
