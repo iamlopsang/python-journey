@@ -45,3 +45,17 @@
     > Removing arbitrary elements using pop(),
     > Removing all elements using clear(),
     > Deleting an entire set using del.
+
+    6. Looping Through Sets:
+
+    > Iterating through set elements using a for loop,
+    > Understanding how to perform operations inside loops,
+    > Using conditions to filter set elements,
+    > Converting sets into lists to access elements using a while loop.
+
+    7. Joining Sets:
+
+    > Combining two or more sets using union(),
+    > Combining sets using the | operator,
+    > Adding elements from another set using update(),
+    > Understanding the difference between union() and update().
