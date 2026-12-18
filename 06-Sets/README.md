@@ -105,3 +105,21 @@
     > Exploring supported frozenset operations,
     > Understanding why frozensets cannot be modified,
     > Using frozensets as dictionary keys and set elements.
+
+    14. Set Comprehensions:
+
+    > Understanding set comprehensions,
+    > Creating sets using comprehension syntax,
+    > Performing operations on elements using expressions,
+    > Using conditions inside set comprehensions,
+    > Removing duplicate results automatically through set comprehensions.
+
+    15. Practical Applications of Sets:
+
+    > Removing duplicate elements from lists,
+    > Finding common courses between students,
+    > Identifying missing products from collections,
+    > Finding students enrolled in exactly one course,
+    > Extracting unique words from sentences,
+    > Counting unique elements using len(),
+    > Applying set operations to solve real-world problems.
