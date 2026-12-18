@@ -29,3 +29,19 @@
     > Checking whether an item does not exist using not in,
     > Using membership operators in if statements,
     > Understanding Boolean results of membership checks.
+
+    4. Adding Set Items:
+
+    > Adding a single element using add(),
+    > Adding multiple elements using update(),
+    > Adding elements from lists, tuples, and other sets,
+    > Understanding the difference between add() and update().
+
+    5. Removing Set Items:
+
+    > Removing elements using remove(),
+    > Removing elements using discard(),
+    > Understanding the difference between remove() and discard(),
+    > Removing arbitrary elements using pop(),
+    > Removing all elements using clear(),
+    > Deleting an entire set using del.
