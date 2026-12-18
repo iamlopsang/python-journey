@@ -59,3 +59,17 @@
     > Combining sets using the | operator,
     > Adding elements from another set using update(),
     > Understanding the difference between union() and update().
+
+    8. Set Intersection:
+
+    > Finding common elements using intersection(),
+    > Finding common elements using the & operator,
+    > Finding common elements among multiple sets,
+    > Understanding how intersection works with different sets.
+
+    9. Set Difference:
+
+    > Finding elements that exist only in the first set using difference(),
+    > Using the - operator to perform set difference,
+    > Understanding the difference between A - B and B - A,
+    > Finding missing elements between two sets.
