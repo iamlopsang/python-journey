@@ -49,3 +49,24 @@ student = {
     4. Key-value pairs: Every item contains a key and a value.
     5. Different data types: Values can contain strings, integers, floats, lists, tuples, and even other dictionaries.
     6. Keys must be hashable: Strings, numbers, and tuples containing hashable elements can be keys. Lists and dictionaries cannot be keys."""
+
+##  Duplicate Keys:
+
+""" If you create a dictionary with duplicate keys, Python keeps the last assigned value. """
+
+student = {
+    "name": "Ram",
+    "age": 23,
+    "name": "Hari"
+}
+
+print(student)
+
+## output:
+
+{'name': 'Hari', 'age': 23}
+
+"""Explanation:
+- The key "name" appears twice.
+- Initially, its value is "Ram".
+- The second occurrence replaces "Ram" with "Hari"."""
