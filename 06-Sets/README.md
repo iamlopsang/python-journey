@@ -143,3 +143,17 @@
     > Creating sets using set comprehensions,
     > Solving practical problems involving students, courses, products, and unique words,
     > Preparing for Python set-related interview questions.
+
+##  What I Have Learned?
+
+    > Creating sets and understanding their characteristics, including unordered, mutable, and unique elements.
+    > Accessing and checking set elements using loops and membership operators.
+    > Adding and removing elements using built-in set methods.
+    > Understanding the differences between add(), update(), remove(), and discard().
+    > Combining sets and finding common elements using union() and intersection().
+    > Finding unique and uncommon elements using difference() and symmetric_difference().
+    > Understanding set relationships using issubset(), issuperset(), and isdisjoint().
+    > Copying sets and understanding the difference between assignment and independent copies.
+    > Creating immutable collections using frozenset().
+    > Using set comprehensions to create sets with expressions and conditions.
+    > Applying set operations to solve practical problems involving duplicate removal, course comparisons, missing products, and unique word counting.
