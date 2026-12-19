@@ -124,3 +124,22 @@
     > Counting unique elements using len(),
     > Applying set operations to solve real-world problems.
 
+##  Exercises (exercises.py):
+
+    > Practising set creation with different data types,
+    > Creating empty sets and adding elements,
+    > Removing duplicate values from collections,
+    > Converting lists into sets,
+    > Checking membership using in and not in,
+    > Adding and removing elements using set methods,
+    > Looping through sets using for and while loops,
+    > Combining sets using union(),
+    > Finding common elements using intersection(),
+    > Finding unique elements using difference(),
+    > Applying symmetric difference to compare sets,
+    > Checking subset, superset, and disjoint relationships,
+    > Understanding set copying and assignment,
+    > Working with immutable frozensets,
+    > Creating sets using set comprehensions,
+    > Solving practical problems involving students, courses, products, and unique words,
+    > Preparing for Python set-related interview questions.
