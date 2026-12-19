@@ -22,3 +22,21 @@ print(student)
 ## output:
 
 {'name': 'Ram', 'age': 23, 'GPA': 3.45}
+
+##  Understanding Key-Value Pairs:
+
+student = {
+    "name": "Ram",
+    "age": 23,
+    "GPA": 3.45
+}
+
+"""Explanation:
+
+    Key	       |    Value
+   =========================
+    name	   |    Ram
+    age        |    23
+    GPA        |    3.45
+
+    For example, "name" is the key, and "Ram" is its value."""
