@@ -70,3 +70,21 @@ print(student)
 - The key "name" appears twice.
 - Initially, its value is "Ram".
 - The second occurrence replaces "Ram" with "Hari"."""
+
+##   Dictionary Syntax:
+
+dictionary_name = {
+    "key1": "value1",
+    "key2": "value2",
+    "key3": "value3"
+}
+
+"""
+Explanation:
+
+- Dictionaries use curly braces {}.
+- Keys and values are separated by a colon :.
+- Each key-value pair is separated by a comma ,.
+
+## Note:
+    A dictionary stores data in key-value pairs, making it useful when you want to identify and retrieve information using meaningful keys."""
