@@ -40,3 +40,12 @@ student = {
     GPA        |    3.45
 
     For example, "name" is the key, and "Ram" is its value."""
+
+"""Important Characteristics of Dictionaries:
+
+    1. Ordered: Dictionaries maintain the order in which items are inserted.
+    2. Changeable: You can add, update, and remove items.
+    3. No duplicate keys: Each key must be unique. If you use the same key again, its value is replaced.
+    4. Key-value pairs: Every item contains a key and a value.
+    5. Different data types: Values can contain strings, integers, floats, lists, tuples, and even other dictionaries.
+    6. Keys must be hashable: Strings, numbers, and tuples containing hashable elements can be keys. Lists and dictionaries cannot be keys."""
