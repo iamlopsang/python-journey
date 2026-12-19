@@ -157,3 +157,7 @@
     > Creating immutable collections using frozenset().
     > Using set comprehensions to create sets with expressions and conditions.
     > Applying set operations to solve practical problems involving duplicate removal, course comparisons, missing products, and unique word counting.
+
+##  Purpose:
+
+    To develop a strong foundation in Python set operations by understanding set characteristics, practising built-in methods, and applying different techniques to store unique elements, compare collections, remove duplicates, and solve real-world problems.
