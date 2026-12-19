@@ -161,3 +161,12 @@
 ##  Purpose:
 
     To develop a strong foundation in Python set operations by understanding set characteristics, practising built-in methods, and applying different techniques to store unique elements, compare collections, remove duplicates, and solve real-world problems.
+
+##  Folder Structure:
+
+    06-sets/
+    │
+    ├── README.md
+    ├── sets.py
+    ├── sets_1.py
+    └── exercises.py
