@@ -175,3 +175,33 @@ print(new_student)
 - The first element becomes the key.
 - The second element becomes the value.
 - dict() converts the list of tuples into a dictionary."""
+
+"""e. Creating a Dictionary with Different Data Types:
+
+    Dictionary values can contain different data types."""
+
+student = {
+    "name": "Ram",
+    "age": 23,
+    "GPA": 3.45,
+    "subjects": ["Python", "SQL", "Excel"],
+    "passed": True
+}
+
+print(student)
+
+## output:
+
+{'name': 'Ram', 'age': 23, 'GPA': 3.45, 'subjects': ['Python', 'SQL', 'Excel'], 'passed': True}
+
+"""Explanation:
+
+A dictionary can store:
+- Strings
+- Integers
+- Floats
+- Lists
+- Tuples
+- Boolean values
+- Other dictionaries
+This makes dictionaries useful for storing different types of related information together."""
