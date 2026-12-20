@@ -114,3 +114,23 @@ print(student)
 - "name", "age", and "GPA" are keys.
 - "Ram", 23, and 3.45 are their corresponding values.
 - Each key-value pair is separated by a comma."""
+
+"""b. Creating an Empty Dictionary:
+
+    You can create an empty dictionary using {}."""
+
+student = {}
+
+print(student)
+print(type(student))
+
+## output:
+
+# {}
+# <class 'dict'>
+
+"""Explanation:
+- {} creates an empty dictionary.
+- type() confirms that the variable is a dictionary.
+
+Note: {} creates an empty dictionary, not an empty set. To create an empty set, use set()."""
