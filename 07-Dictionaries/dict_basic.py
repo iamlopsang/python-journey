@@ -90,7 +90,7 @@ Explanation:
     A dictionary stores data in key-value pairs, making it useful when you want to identify and retrieve information using meaningful keys."""
 
 
-"""Creating Dictionaries:
+"""2. Creating Dictionaries:
 
     In Python, there are several ways to create a dictionary. Let's learn them one by one."""
 
@@ -205,3 +205,33 @@ A dictionary can store:
 - Boolean values
 - Other dictionaries
 This makes dictionaries useful for storing different types of related information together."""
+
+"""3. Accessing Dictionary Items:
+    In Python, you can access dictionary values using their keys.
+
+    Unlike lists and tuples, dictionaries do not use numerical indexes to access their items. Instead, you use the key associated with the value."""
+
+"""a. Accessing Values Using Square Brackets []:
+
+    You can access a dictionary value by placing its key inside square brackets."""
+
+student = {
+    "name": "Ram",
+    "age": 23,
+    "GPA": 3.45
+}
+
+print(student["name"])
+print(student["age"])
+print(student["GPA"])
+
+## output:
+
+# Ram
+# 23
+# 3.45
+
+"""Explanation:
+- student["name"] retrieves the value associated with "name".
+- student["age"] retrieves the value associated with "age".
+- student["GPA"] retrieves the value associated with "GPA"."""
