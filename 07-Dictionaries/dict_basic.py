@@ -235,3 +235,27 @@ print(student["GPA"])
 - student["name"] retrieves the value associated with "name".
 - student["age"] retrieves the value associated with "age".
 - student["GPA"] retrieves the value associated with "GPA"."""
+
+"""b. Accessing Values Using Different Data Types:
+
+    Dictionary values can contain lists, tuples, and other dictionaries. You can access them using their keys."""
+
+student = {
+    "name": "Ram",
+    "subjects": ["Python", "SQL", "Excel"],
+    "marks": (85, 90, 88)
+}
+
+print(student["subjects"])
+print(student["marks"])
+
+## output:
+
+['Python', 'SQL', 'Excel']
+(85, 90, 88)
+
+"""Explanation:
+- student["subjects"] retrieves the entire list.
+- student["marks"] retrieves the entire tuple.
+
+You can also access individual elements inside these values using their indexes."""
