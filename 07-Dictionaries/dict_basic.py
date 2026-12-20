@@ -134,3 +134,20 @@ print(type(student))
 - type() confirms that the variable is a dictionary.
 
 Note: {} creates an empty dictionary, not an empty set. To create an empty set, use set()."""
+
+"""c. Creating a Dictionary Using dict():
+
+    Python provides the built-in dict() constructor to create dictionaries."""
+
+student = dict(name="Ram", age=23, GPA=3.45)
+
+print(student)
+
+## output:
+
+{'name': 'Ram', 'age': 23, 'GPA': 3.45}
+
+"""Explanation:
+- dict() creates a dictionary.
+- We provide the keys as keyword arguments.
+- Python automatically converts them into string keys."""
