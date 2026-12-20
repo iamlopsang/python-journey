@@ -88,3 +88,29 @@ Explanation:
 
 ## Note:
     A dictionary stores data in key-value pairs, making it useful when you want to identify and retrieve information using meaningful keys."""
+
+
+"""Creating Dictionaries:
+
+    In Python, there are several ways to create a dictionary. Let's learn them one by one."""
+
+"""a. Creating a Dictionary Using Curly Braces {}:
+
+    The most common way to create a dictionary is by using curly braces {} with key-value pairs."""
+
+student = {
+    "name": "Ram",
+    "age": 23,
+    "GPA": 3.45
+}
+
+print(student)
+
+## output:
+
+{'name': 'Ram', 'age': 23, 'GPA': 3.45}
+
+"""Explanation:
+- "name", "age", and "GPA" are keys.
+- "Ram", 23, and 3.45 are their corresponding values.
+- Each key-value pair is separated by a comma."""
