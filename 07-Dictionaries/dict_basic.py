@@ -151,3 +151,27 @@ print(student)
 - dict() creates a dictionary.
 - We provide the keys as keyword arguments.
 - Python automatically converts them into string keys."""
+
+"""d. Creating a Dictionary Using a List of Tuples:
+
+    You can create a dictionary from a list of tuples using dict()."""
+
+student = [
+    ("name", "Ram"),
+    ("age", 23),
+    ("GPA", 3.45)
+]
+
+new_student = dict(student)
+
+print(new_student)
+
+## output:
+
+{'name': 'Ram', 'age': 23, 'GPA': 3.45}
+
+"""Explanation:
+- Each tuple contains two elements.
+- The first element becomes the key.
+- The second element becomes the value.
+- dict() converts the list of tuples into a dictionary."""
