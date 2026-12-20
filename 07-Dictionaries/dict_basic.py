@@ -259,3 +259,15 @@ print(student["marks"])
 - student["marks"] retrieves the entire tuple.
 
 You can also access individual elements inside these values using their indexes."""
+
+print(student["subjects"][0])
+print(student["marks"][1])
+
+## output:
+
+# Python
+# 90
+
+"""Explanation:
+- student["subjects"][0] accesses the first element of the list.
+- student["marks"][1] accesses the second element of the tuple."""
