@@ -271,3 +271,45 @@ print(student["marks"][1])
 """Explanation:
 - student["subjects"][0] accesses the first element of the list.
 - student["marks"][1] accesses the second element of the tuple."""
+
+"""c. Accessing a Dictionary Value Using a Variable:
+
+    You can also store a key inside a variable and use that variable to access its corresponding value."""
+
+student = {
+    "name": "Ram",
+    "age": 23,
+    "GPA": 3.45
+}
+
+key = "name"
+
+print(student[key])
+
+## output:
+
+# Ram
+
+"""Explanation:
+- The variable key stores the string "name".
+- student[key] uses the value stored in key to find the corresponding dictionary value."""
+
+"""Accessing a Non-Existing Key:
+
+    What happens if you try to access a key that does not exist?"""
+
+student = {
+    "name": "Ram",
+    "age": 23
+}
+
+print(student["GPA"])
+
+## output:
+
+# KeyError: 'GPA'
+
+"""Explanation:
+- The dictionary does not contain the key "GPA".
+- Python raises a KeyError.
+- This means the requested key cannot be found in the dictionary."""
