@@ -294,7 +294,7 @@ print(student[key])
 - The variable key stores the string "name".
 - student[key] uses the value stored in key to find the corresponding dictionary value."""
 
-"""Accessing a Non-Existing Key:
+"""d. Accessing a Non-Existing Key:
 
     What happens if you try to access a key that does not exist?"""
 
@@ -313,3 +313,15 @@ print(student["GPA"])
 - The dictionary does not contain the key "GPA".
 - Python raises a KeyError.
 - This means the requested key cannot be found in the dictionary."""
+
+"""
+    3.Accessing Items Using get():
+
+    In Python, the get() method is used to access a value from a dictionary using its key.
+    It works similarly to square brackets [], but there is one important difference: get() does not raise a KeyError when the key does not exist 
+    
+    Basic syntax:
+
+        dictionary.get(key, default_value)
+    """
+
