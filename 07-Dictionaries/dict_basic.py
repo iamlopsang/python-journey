@@ -422,5 +422,31 @@ print(student["GPA"])
 ===============================================================================
 Accesses a value using its key.	        |   Accesses a value using its key.
 Raises KeyError if the key is missing.	|   Returns None if the key is missing.
-Cannot provide a default value.	        |   Allows a custom default value."""
+Cannot provide a default value.	        |   Allows a custom default value.
+"""
 
+"""e. Practical Example: Student Information:
+
+    Imagine you are creating a student information system. Some students may not have all their information available."""
+
+student = {
+    "name": "Ram",
+    "age": 23,
+    "course": "BCA"
+}
+
+print("Name:", student.get("name"))
+print("Age:", student.get("age"))
+print("GPA:", student.get("GPA", "Not Available"))
+
+## output:
+
+"""
+Name: Ram
+Age: 23
+GPA: Not Available"""
+
+"""Explanation:
+- The name and age are available in the dictionary.
+- The GPA key does not exist.
+- Therefore, Python displays "Not Available" instead of raising an error."""
