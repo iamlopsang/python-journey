@@ -327,9 +327,9 @@ print(student["GPA"])
     - key: The key whose value you want to access.
     - default_value: An optional value returned if the key does not exist
     """
-    """a. Using get() to Access Dictionary Values:"""
+"""a. Using get() to Access Dictionary Values:"""
 
-    student = {
+student = {
     "name": "Ram",
     "age": 23,
     "GPA": 3.45
@@ -341,14 +341,34 @@ print(student.get("GPA"))
 
 ## output:
 
-Ram
-23
-3.45
+# Ram
+# 23
+# 3.45
 
 """Explanation:
 - student.get("name") returns "Ram".
 - student.get("age") returns 23.
 - student.get("GPA") returns 3.45."""
+
+"""b. Accessing a Non-Existing Key Using get():
+
+    If the requested key does not exist, get() returns None by default."""
+
+student = {
+    "name": "Ram",
+    "age": 23
+}
+
+print(student.get("GPA"))
+
+## output:
+
+#   None
+
+"""Explanation:
+- The dictionary does not contain the "GPA" key.
+- Instead of raising a KeyError, get() returns None.
+- None represents the absence of a value."""
 
 
 
