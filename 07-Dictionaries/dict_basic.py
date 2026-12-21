@@ -390,5 +390,24 @@ print(student.get("GPA", "Not Available"))
 - Since the key does not exist, it returns "Not Available".
 - The default value is returned only when the key is missing."""
 
+"""d. Difference Between [] and get():"""
+
+student = {
+    "name": "Ram",
+    "age": 23
+}
+
+print(student["name"])
+print(student.get("name"))
+
+print(student.get("GPA"))
+print(student.get("GPA", 0))
+
+## output:
+
+# Ram
+# Ram
+# None
+# 0
 
 
