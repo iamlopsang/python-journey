@@ -418,5 +418,9 @@ print(student["GPA"])
 
 # KeyError: 'GPA'
 
-
+"""Square Brackets []	                |   get()
+===============================================================================
+Accesses a value using its key.	        |   Accesses a value using its key.
+Raises KeyError if the key is missing.	|   Returns None if the key is missing.
+Cannot provide a default value.	        |   Allows a custom default value."""
 
