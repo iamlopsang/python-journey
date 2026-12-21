@@ -323,5 +323,32 @@ print(student["GPA"])
     Basic syntax:
 
         dictionary.get(key, default_value)
+
+    - key: The key whose value you want to access.
+    - default_value: An optional value returned if the key does not exist
     """
+    """a. Using get() to Access Dictionary Values:"""
+
+    student = {
+    "name": "Ram",
+    "age": 23,
+    "GPA": 3.45
+}
+
+print(student.get("name"))
+print(student.get("age"))
+print(student.get("GPA"))
+
+## output:
+
+Ram
+23
+3.45
+
+"""Explanation:
+- student.get("name") returns "Ram".
+- student.get("age") returns 23.
+- student.get("GPA") returns 3.45."""
+
+
 
