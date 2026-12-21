@@ -370,5 +370,25 @@ print(student.get("GPA"))
 - Instead of raising a KeyError, get() returns None.
 - None represents the absence of a value."""
 
+"""c. Using a Default Value with get():
+
+    You can provide your own default value if the requested key does not exist."""
+
+student = {
+    "name": "Ram",
+    "age": 23
+}
+
+print(student.get("GPA", "Not Available"))
+
+## output:
+
+#   Not Available
+
+"""Explanation:
+- Python searches for the "GPA" key.
+- Since the key does not exist, it returns "Not Available".
+- The default value is returned only when the key is missing."""
+
 
 
