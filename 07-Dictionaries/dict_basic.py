@@ -410,4 +410,13 @@ print(student.get("GPA", 0))
 # None
 # 0
 
+"""If you try: get()"""
+
+print(student["GPA"])
+
+## output:
+
+# KeyError: 'GPA'
+
+
 
