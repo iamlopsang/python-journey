@@ -132,3 +132,8 @@ print(student)
 
 {'name': 'Ram', 'age': 26}
 
+
+"""5.  Changing Dictionary Items:
+
+    In Python, dictionaries are mutable, which means you can change their values after creating them.
+    You can change an existing dictionary value using square brackets [] or the update() method."""
