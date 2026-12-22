@@ -50,3 +50,25 @@ print(student)
 - update() receives another dictionary containing new key-value pairs.
 - Python adds those pairs to the original dictionary.
 - Both "GPA" and "course" are added."""
+
+"""c. Adding Items Using update() with Keyword Arguments:
+
+    You can also use keyword arguments inside update()."""
+
+student = {
+    "name": "Ram",
+    "age": 23
+}
+
+student.update(GPA=3.45, course="BCA")
+
+print(student)
+
+## output:
+
+{'name': 'Ram', 'age': 23, 'GPA': 3.45, 'course': 'BCA'}
+
+"""Explanation:
+- GPA=3.45 adds the GPA key and its value.
+- course="BCA" adds the course key and its value.
+- Python adds both items to the dictionary."""
