@@ -24,3 +24,29 @@ print(student)
 - student["GPA"] creates a new key called "GPA".
 - = 3.45 assigns a value to that key.
 - Python adds the new key-value pair to the dictionary."""
+
+"""b. Adding Multiple Items Using update():
+
+    The update() method allows you to add multiple key-value pairs to an existing dictionary."""
+
+student = {
+    "name": "Ram",
+    "age": 23
+}
+
+# Adding multiple items
+student.update({
+    "GPA": 3.45,
+    "course": "BCA"
+})
+
+print(student)
+
+## output:
+
+{'name': 'Ram', 'age': 23, 'GPA': 3.45, 'course': 'BCA'}
+
+"""Explanation:
+- update() receives another dictionary containing new key-value pairs.
+- Python adds those pairs to the original dictionary.
+- Both "GPA" and "course" are added."""
