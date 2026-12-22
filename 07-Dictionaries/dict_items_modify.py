@@ -98,3 +98,23 @@ print(student)
 """Explanation:
 - Each tuple contains a key and its corresponding value.
 - update() reads the tuples and adds their key-value pairs to the dictionary."""
+
+"""e. Adding an Existing Key:
+
+    What happens if you try to add a key that already exists?
+    Python will update the existing value instead of creating a duplicate key."""
+
+student = {
+    "name": "Ram",
+    "age": 23
+}
+
+student["age"] = 25
+
+print(student)
+
+## output:
+
+{'name': 'Ram', 'age': 25}
+
+""""""
