@@ -136,4 +136,28 @@ print(student)
 """5.  Changing Dictionary Items:
 
     In Python, dictionaries are mutable, which means you can change their values after creating them.
-    You can change an existing dictionary value using square brackets [] or the update() method."""
+    You can change an existing dictionary value using square brackets [] or the update() method.
+    
+    a. Changing a Value Using Square Brackets []:
+
+    You can change an existing value by accessing its key and assigning a new value."""
+
+student = {
+    "name": "Ram",
+    "age": 23,
+    "GPA": 3.20
+}
+
+# Changing the GPA
+student["GPA"] = 3.75
+
+print(student)
+
+## output:
+
+{'name': 'Ram', 'age': 23, 'GPA': 3.75}
+
+"""Explanation:
+- student["GPA"] accesses the existing GPA value.
+- = 3.75 assigns a new value.
+- The old value 3.20 is replaced with 3.75."""
