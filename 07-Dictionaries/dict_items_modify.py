@@ -72,3 +72,29 @@ print(student)
 - GPA=3.45 adds the GPA key and its value.
 - course="BCA" adds the course key and its value.
 - Python adds both items to the dictionary."""
+
+"""d. Adding Items from a List of Tuples Using update():
+
+    You can also add multiple items using a list of key-value tuples."""
+
+student = {
+    "name": "Ram",
+    "age": 23
+}
+
+new_items = [
+    ("GPA", 3.45),
+    ("course", "BCA")
+]
+
+student.update(new_items)
+
+print(student)
+
+## output:
+
+{'name': 'Ram', 'age': 23, 'GPA': 3.45, 'course': 'BCA'}
+
+"""Explanation:
+- Each tuple contains a key and its corresponding value.
+- update() reads the tuples and adds their key-value pairs to the dictionary."""
