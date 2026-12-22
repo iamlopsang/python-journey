@@ -117,4 +117,18 @@ print(student)
 
 {'name': 'Ram', 'age': 25}
 
-""""""
+"""Explanation:
+- The "age" key already exists.
+- Python replaces its old value 23 with 25.
+- Dictionaries do not allow duplicate keys.
+    
+    The same thing happens with update():"""
+
+student.update({"age": 26})
+
+print(student)
+
+## output:
+
+{'name': 'Ram', 'age': 26}
+
