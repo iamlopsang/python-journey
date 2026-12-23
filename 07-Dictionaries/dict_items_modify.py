@@ -132,6 +132,17 @@ print(student)
 
 {'name': 'Ram', 'age': 26}
 
+"""Short note:
+
+    Method	                            |   Purpose
+    ===========================================================================================
+    "student[""GPA""] = 3.45"	        |   Adds one item
+    "student.update({""GPA"": 3.45})"	|   Adds one or multiple items
+    student.update(GPA=3.45)	        |   Adds items using keyword arguments
+    "student.update([(""GPA"", 3.45)])"	|   Adds items using a list of tuples
+    
+    Important: If a key already exists, Python updates its value rather than adding a duplicate."""
+
 
 """5.  Changing Dictionary Items:
 
