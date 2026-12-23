@@ -329,3 +329,30 @@ print(student)
 # {'name': 'Ram', 'age': 23}
 
 #   Here, "GPA" does not exist, so Python returns the default value instead of raising an error.
+
+"""b. Removing the Last Inserted Item Using popitem():
+    
+    The popitem() method removes and returns the last inserted key-value pair."""
+
+student = {
+    "name": "Ram",
+    "age": 23,
+    "GPA": 3.45
+}
+
+removed_item = student.popitem()
+
+print("Removed item:", removed_item)
+print("Updated dictionary:", student)
+
+## output:
+
+# Removed item: ('GPA', 3.45)
+# Updated dictionary: {'name': 'Ram', 'age': 23}
+
+"""Explanation:
+- popitem() removes the last inserted item.
+- It returns the removed key-value pair as a tuple.
+- Here, ("GPA", 3.45) is returned and removed.
+
+Important: If the dictionary is empty, popitem() raises a KeyError."""
