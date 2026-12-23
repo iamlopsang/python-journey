@@ -307,3 +307,25 @@ print("Updated dictionary:", student)
 - It returns the removed value, which is 23.
 - We store that returned value in removed_value.
 - The original dictionary is updated."""
+
+"""Using a default value with pop():
+
+    If the key does not exist, pop() raises a KeyError by default. 
+    You can provide a default value to avoid this error."""
+
+student = {
+    "name": "Ram",
+    "age": 23
+}
+
+result = student.pop("GPA", "Key not found")
+
+print(result)
+print(student)
+
+## output:
+
+# Key not found
+# {'name': 'Ram', 'age': 23}
+
+#   Here, "GPA" does not exist, so Python returns the default value instead of raising an error.
