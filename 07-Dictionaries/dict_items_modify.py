@@ -266,3 +266,13 @@ print(students)
     Important note: Both operations use similar syntax. Python automatically determines
       whether to add a new key or update an existing one.
     """
+
+"""6. Removing Dictionary Items:
+
+    In Python, you can remove items from a dictionary using several methods and keywords.
+
+    The main methods are:
+    1. pop()
+    2. popitem()
+    3. clear()
+    4. del"""
