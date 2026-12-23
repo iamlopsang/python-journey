@@ -276,3 +276,34 @@ print(students)
     2. popitem()
     3. clear()
     4. del"""
+
+"""a. Removing an Item Using pop():
+
+    The pop() method removes an item using its key and returns the value associated with that key.
+
+    Syntax:
+        dictionary.pop(key, default_value)
+    """
+
+student = {
+    "name": "Ram",
+    "age": 23,
+    "GPA": 3.45
+}
+
+# Removing the age item
+removed_value = student.pop("age")
+
+print("Removed value:", removed_value)
+print("Updated dictionary:", student)
+
+## output:
+
+# Removed value: 23
+# Updated dictionary: {'name': 'Ram', 'GPA': 3.45}
+
+"""Explanation:
+- pop("age") removes the "age" key-value pair.
+- It returns the removed value, which is 23.
+- We store that returned value in removed_value.
+- The original dictionary is updated."""
