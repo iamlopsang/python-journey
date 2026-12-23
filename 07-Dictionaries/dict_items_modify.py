@@ -140,7 +140,7 @@ print(student)
     "student.update({""GPA"": 3.45})"	|   Adds one or multiple items
     student.update(GPA=3.45)	        |   Adds items using keyword arguments
     "student.update([(""GPA"", 3.45)])"	|   Adds items using a list of tuples
-    
+
     Important: If a key already exists, Python updates its value rather than adding a duplicate."""
 
 
@@ -172,3 +172,32 @@ print(student)
 - student["GPA"] accesses the existing GPA value.
 - = 3.75 assigns a new value.
 - The old value 3.20 is replaced with 3.75."""
+
+"""b. Changing Multiple Values Using update():
+
+    The update() method allows you to change multiple dictionary values at once."""
+
+student = {
+    "name": "Ram",
+    "age": 23,
+    "GPA": 3.20,
+    "course": "BCA"
+}
+
+# Changing multiple values
+student.update({
+    "age": 24,
+    "GPA": 3.80,
+    "course": "BIT"
+})
+
+print(student)
+
+## output:
+
+{'name': 'Ram', 'age': 24, 'GPA': 3.8, 'course': 'BIT'}
+
+"""Explanation:
+- update() checks the provided keys.
+- If a key already exists, its value is replaced.
+- Here, the age, GPA, and course values are updated."""
