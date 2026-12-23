@@ -224,3 +224,33 @@ print(student)
 - age=25 changes the existing age.
 - course="Computer Science" changes the existing course.
 - Both values are updated in the original dictionary."""
+
+"""d. Changing Values Inside a Nested Dictionary:
+    
+    A nested dictionary is a dictionary stored inside another dictionary.
+    You can change its values by accessing the outer key and then the inner key."""
+
+students = {
+    "student1": {
+        "name": "Ram",
+        "age": 23
+    },
+    "student2": {
+        "name": "Sita",
+        "age": 22
+    }
+}
+
+# Changing the age of student1
+students["student1"]["age"] = 24
+
+print(students)
+
+## output:
+
+{'student1': {'name': 'Ram', 'age': 24}, 'student2': {'name': 'Sita', 'age': 22}}
+
+"""Explanation:
+- students["student1"] accesses the first student's dictionary.
+- ["age"] accesses the age inside that dictionary.
+- = 24 changes the age from 23 to 24."""
