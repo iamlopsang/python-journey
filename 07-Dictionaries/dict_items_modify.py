@@ -254,3 +254,15 @@ print(students)
 - students["student1"] accesses the first student's dictionary.
 - ["age"] accesses the age inside that dictionary.
 - = 24 changes the age from 23 to 24."""
+
+"""Difference Between Adding and Changing Dictionary Items:
+
+    Adding	                        |   Changing
+    ====================================================================
+    Creates a new key-value pair.	|   Updates an existing key's value.
+    The key does not already exist.	|   The key already exists.
+    "student[""GPA""] = 3.5"	    |   "student[""GPA""] = 3.8
+    
+    Important note: Both operations use similar syntax. Python automatically determines
+      whether to add a new key or update an existing one.
+    """
