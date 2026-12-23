@@ -356,3 +356,26 @@ print("Updated dictionary:", student)
 - Here, ("GPA", 3.45) is returned and removed.
 
 Important: If the dictionary is empty, popitem() raises a KeyError."""
+
+"""c. Removing All Items Using clear():
+
+    The clear() method removes all key-value pairs from a dictionary."""
+
+student = {
+    "name": "Ram",
+    "age": 23,
+    "GPA": 3.45
+}
+
+student.clear()
+
+print(student)
+
+## output:
+
+{}
+
+"""Explanation:
+- clear() removes every item.
+- The dictionary still exists, but it becomes empty.
+- Its data type remains dict."""
