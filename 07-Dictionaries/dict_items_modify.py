@@ -201,3 +201,26 @@ print(student)
 - update() checks the provided keys.
 - If a key already exists, its value is replaced.
 - Here, the age, GPA, and course values are updated."""
+
+"""c. Changing Values Using Keyword Arguments:
+    
+    You can also use keyword arguments with update()."""
+
+student = {
+    "name": "Ram",
+    "age": 23,
+    "course": "BCA"
+}
+
+student.update(age=25, course="Computer Science")
+
+print(student)
+
+## output:
+
+{'name': 'Ram', 'age': 25, 'course': 'Computer Science'}
+
+"""Explanation:
+- age=25 changes the existing age.
+- course="Computer Science" changes the existing course.
+- Both values are updated in the original dictionary."""
