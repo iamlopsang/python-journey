@@ -379,3 +379,25 @@ print(student)
 - clear() removes every item.
 - The dictionary still exists, but it becomes empty.
 - Its data type remains dict."""
+
+"""d. Removing an Item Using del:
+    
+    The del keyword removes a specific key-value pair using its key."""
+
+student = {
+    "name": "Ram",
+    "age": 23,
+    "GPA": 3.45
+}
+
+del student["age"]
+
+print(student)
+
+## output:
+
+{'name': 'Ram', 'GPA': 3.45}
+
+"""Explanation:
+- del student["age"] removes the "age" key and its value.
+- The remaining items stay in the dictionary."""
