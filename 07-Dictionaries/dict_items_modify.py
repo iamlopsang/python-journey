@@ -485,3 +485,28 @@ False
 """Explanation:
 - "course" not in student returns True because the key does not exist.
 - "name" not in student returns False because the key already exists."""
+
+"""c. Checking Keys Using an if-else Statement:
+
+    You can combine the in operator with conditional statements to perform different actions depending on 
+    whether a key exists."""
+
+student = {
+    "name": "Ram",
+    "age": 23,
+    "GPA": 3.45
+}
+
+if "GPA" in student:
+    print("GPA is available.")
+else:
+    print("GPA is not available.")
+
+## output:
+
+# GPA is available.
+
+"""Explanation:
+- Python checks whether "GPA" exists in the dictionary.
+- Since it exists, the condition becomes True.
+- Therefore, Python executes the if block."""
