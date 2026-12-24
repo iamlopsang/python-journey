@@ -433,3 +433,8 @@ print(student)
     "del dictionary[""age""]"	|   Deletes a specific key-value pair.
     del dictionary	            |   Deletes the dictionary variable.
     """
+
+"""7. Checking if a Key Exists in a Dictionary:
+
+    In Python, you can check whether a particular key exists in a dictionary using the in and not in operators.
+    These operators return a Boolean value: True or False."""
