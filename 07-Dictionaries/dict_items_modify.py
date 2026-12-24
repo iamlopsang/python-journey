@@ -422,3 +422,14 @@ print(student)
 """Explanation:
 - del student deletes the variable itself.
 - The dictionary can no longer be accessed using student."""
+
+"""Easy to remember:
+
+    Method	                    |   Purpose
+    =======================================================================================
+    "pop(""age"")"	            |   Removes an item using its key and returns its value.
+    popitem()	                |   Removes and returns the last inserted key-value pair.
+    clear()	                    |   Removes all items but keeps the dictionary.
+    "del dictionary[""age""]"	|   Deletes a specific key-value pair.
+    del dictionary	            |   Deletes the dictionary variable.
+    """
