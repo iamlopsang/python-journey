@@ -510,3 +510,26 @@ else:
 - Python checks whether "GPA" exists in the dictionary.
 - Since it exists, the condition becomes True.
 - Therefore, Python executes the if block."""
+
+"""d. Checking Whether a Value Exists:
+
+    By default, the in operator checks dictionary keys, not values.
+    To check whether a particular value exists, use the values() method."""
+
+student = {
+    "name": "Ram",
+    "age": 23,
+    "GPA": 3.45
+}
+
+print("Ram" in student)
+print("Ram" in student.values())
+
+## output:
+
+False
+True
+
+"""Explanation:
+- "Ram" in student searches for "Ram" among the dictionary keys. It returns False.
+- "Ram" in student.values() searches among the dictionary values. It returns True."""
