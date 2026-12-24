@@ -438,3 +438,28 @@ print(student)
 
     In Python, you can check whether a particular key exists in a dictionary using the in and not in operators.
     These operators return a Boolean value: True or False."""
+
+"""a. Using the in Operator:
+
+    The in operator checks whether a specified key exists in a dictionary."""
+
+student = {
+    "name": "Ram",
+    "age": 23,
+    "GPA": 3.45
+}
+
+print("name" in student)
+print("age" in student)
+print("course" in student)
+
+## output:
+
+True
+True
+False
+
+"""Explanation:
+- "name" in student checks whether the "name" key exists. It returns True.
+- "age" in student checks whether the "age" key exists. It returns True.
+- "course" in student checks whether the "course" key exists. It returns False."""
