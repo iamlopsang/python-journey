@@ -463,3 +463,25 @@ False
 - "name" in student checks whether the "name" key exists. It returns True.
 - "age" in student checks whether the "age" key exists. It returns True.
 - "course" in student checks whether the "course" key exists. It returns False."""
+
+"""b. Using the not in Operator:
+
+    The not in operator checks whether a specified key does not exist in a dictionary."""
+
+student = {
+    "name": "Ram",
+    "age": 23,
+    "GPA": 3.45
+}
+
+print("course" not in student)
+print("name" not in student)
+
+## output:
+
+True
+False
+
+"""Explanation:
+- "course" not in student returns True because the key does not exist.
+- "name" not in student returns False because the key already exists."""
