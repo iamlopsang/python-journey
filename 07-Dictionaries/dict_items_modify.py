@@ -533,3 +533,11 @@ True
 """Explanation:
 - "Ram" in student searches for "Ram" among the dictionary keys. It returns False.
 - "Ram" in student.values() searches among the dictionary values. It returns True."""
+
+"""Easy to remember:
+
+    Operator	                    |   Purpose
+    ========================================================================
+    key in dictionary	            |   Checks whether a key exists.
+    key not in dictionary	        |   Checks whether a key does not exist.
+    value in dictionary.values()	|   Checks whether a value exists."""
