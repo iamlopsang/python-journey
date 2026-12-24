@@ -401,3 +401,24 @@ print(student)
 """Explanation:
 - del student["age"] removes the "age" key and its value.
 - The remaining items stay in the dictionary."""
+
+"""Removing the Entire Dictionary:
+
+    You can also use del to delete the dictionary variable completely."""
+
+student = {
+    "name": "Ram",
+    "age": 23
+}
+
+del student
+
+print(student)
+
+## output:
+
+#   NameError: name 'student' is not defined
+
+"""Explanation:
+- del student deletes the variable itself.
+- The dictionary can no longer be accessed using student."""
