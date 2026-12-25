@@ -113,3 +113,26 @@ print(values)
 - Adding "GPA" adds 3.45 to the view.
 - Changing the age from 23 to 25 is also reflected.
 - The view always reflects the current values of the original dictionary."""
+
+"""e. Checking Whether a Value Exists:
+
+    You can combine values() with the in operator to check whether a particular value exists."""
+
+student = {
+    "name": "Ram",
+    "age": 23,
+    "GPA": 3.45
+}
+
+print("Ram" in student.values())
+print("Sita" in student.values())
+
+## output:
+
+True
+False
+
+"""Explanation:
+- "Ram" in student.values() checks whether "Ram" exists among the values.
+- "Sita" in student.values() checks whether "Sita" exists.
+- Python returns True or False depending on the result."""
