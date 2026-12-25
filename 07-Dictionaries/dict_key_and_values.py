@@ -192,5 +192,36 @@ for key, value in student.items():
 - value stores its corresponding value.
 - Python automatically unpacks each tuple into these two variables."""
 
+"""c. Accessing Keys and Values Separately:
+
+    You can use items() to display keys and values with descriptive labels."""
+
+student = {
+    "name": "Ram",
+    "age": 23,
+    "GPA": 3.45
+}
+
+for key, value in student.items():
+    print("Key:", key)
+    print("Value:", value)
+    print()
+
+## output:
+
+# Key: name
+# Value: Ram
+
+# Key: age
+# Value: 23
+
+# Key: GPA
+# Value: 3.45
+
+"""Explanation:
+- The loop retrieves one key-value pair at a time.
+- key contains the dictionary key.
+- value contains the corresponding value.
+- print() displays them separately."""
 
 
