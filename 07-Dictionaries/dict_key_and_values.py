@@ -167,3 +167,30 @@ print(student.items())
 - Each key-value pair is represented as a tuple.
 - The first element is the key, and the second element is its value."""
 
+"""b. Looping Through Dictionary Items:
+
+    You can use a for loop to access both keys and values simultaneously."""
+
+student = {
+    "name": "Ram",
+    "age": 23,
+    "GPA": 3.45
+}
+
+for key, value in student.items():
+    print(key, value)
+
+## output:
+
+# name Ram
+# age 23
+# GPA 3.45
+
+"""Explanation:
+- student.items() provides all key-value pairs.
+- key stores the current key.
+- value stores its corresponding value.
+- Python automatically unpacks each tuple into these two variables."""
+
+
+
