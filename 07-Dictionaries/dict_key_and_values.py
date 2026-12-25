@@ -27,7 +27,7 @@ print(student.values())
 - Python returns them inside a dict_values object.
 - It retrieves values, not keys."""
 
-""" Looping Through Dictionary Values:
+""" b. Looping Through Dictionary Values:
 
     You can use a for loop to access each value individually."""
 
@@ -52,3 +52,28 @@ for value in student.values():
 - student.values() provides all dictionary values.
 - The for loop visits each value.
 - The print() statement displays each value separately."""
+
+"""c. Converting Dictionary Values into a List:
+
+    You can convert the dict_values object into a list using list()."""
+
+student = {
+    "name": "Ram",
+    "age": 23,
+    "GPA": 3.45
+}
+
+values_list = list(student.values())
+
+print(values_list)
+print(type(values_list))
+
+## output:
+
+# ['Ram', 23, 3.45]
+# <class 'list'>
+
+"""Explanation:
+- student.values() retrieves all dictionary values.
+- list() converts the returned view object into a list.
+- type() confirms that the result is a list."""
