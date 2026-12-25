@@ -136,3 +136,13 @@ False
 - "Ram" in student.values() checks whether "Ram" exists among the values.
 - "Sita" in student.values() checks whether "Sita" exists.
 - Python returns True or False depending on the result."""
+
+"""10. Getting Key-Value Pairs — items():
+
+    In Python, the items() method is used to retrieve all the key-value pairs from a dictionary.
+
+    It returns a special dictionary view object containing each key and its corresponding value as a tuple.
+    
+      Basic Syntax
+            dictionary.items()"""
+
