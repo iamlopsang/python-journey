@@ -77,3 +77,39 @@ print(type(values_list))
 - student.values() retrieves all dictionary values.
 - list() converts the returned view object into a list.
 - type() confirms that the result is a list."""
+
+"""d. Dictionary Values View Is Dynamic:
+
+    The values() method returns a dynamic view.
+    This means the view automatically reflects changes made to the original dictionary."""
+
+student = {
+    "name": "Ram",
+    "age": 23
+}
+
+values = student.values()
+
+print(values)
+
+# Adding a new item
+student["GPA"] = 3.45
+
+print(values)
+
+# Changing an existing value
+student["age"] = 25
+
+print(values)
+
+## output:
+
+# dict_values(['Ram', 23])
+# dict_values(['Ram', 23, 3.45])
+# dict_values(['Ram', 25, 3.45])
+
+"""Explanation:
+- Initially, the view contains "Ram" and 23.
+- Adding "GPA" adds 3.45 to the view.
+- Changing the age from 23 to 25 is also reflected.
+- The view always reflects the current values of the original dictionary."""
