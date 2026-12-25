@@ -146,3 +146,24 @@ False
       Basic Syntax
             dictionary.items()"""
 
+"""a. Using items() to Get All Key-Value Pairs:"""
+
+student = {
+    "name": "Ram",
+    "age": 23,
+    "GPA": 3.45,
+    "course": "BCA"
+}
+
+print(student.items())
+
+## output:
+
+# dict_items([('name', 'Ram'), ('age', 23), ('GPA', 3.45), ('course', 'BCA')])
+
+"""Explanation:
+- student.items() retrieves all key-value pairs.
+- Python returns them inside a dict_items object.
+- Each key-value pair is represented as a tuple.
+- The first element is the key, and the second element is its value."""
+
