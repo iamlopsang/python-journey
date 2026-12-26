@@ -285,3 +285,13 @@ print(items)
 - Changing the age updates its corresponding value.
 - The existing items view reflects these changes automatically."""
 
+"""Difference Between keys(), values(), and items():
+
+    These three methods are important when working with dictionaries.
+
+    Method	    |   Returns	                        |   Example
+    ==============================================================================================
+    keys()	    |   All dictionary keys	            |   dict_keys(['name', 'age'])
+    values()	|   All dictionary values	        |   dict_values(['Ram', 23])
+    items()	    |   All key-value pairs as tuples	|   dict_items([('name', 'Ram'), ('age', 23)])"""
+
