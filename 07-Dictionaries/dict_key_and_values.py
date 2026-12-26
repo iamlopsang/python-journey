@@ -249,3 +249,39 @@ print(type(items_list))
 - list() converts the returned view object into a list.
 - Each dictionary item remains a tuple inside the list."""
 
+"""e. Dictionary Items View Is Dynamic:
+
+    Like keys() and values(), the items() method returns a dynamic view.
+    It reflects changes made to the original dictionary."""
+
+student = {
+    "name": "Ram",
+    "age": 23
+}
+
+items = student.items()
+
+print(items)
+
+# Adding a new item
+student["GPA"] = 3.45
+
+print(items)
+
+# Changing an existing value
+student["age"] = 25
+
+print(items)
+
+## output:
+
+# dict_items([('name', 'Ram'), ('age', 23)])
+# dict_items([('name', 'Ram'), ('age', 23), ('GPA', 3.45)])
+# dict_items([('name', 'Ram'), ('age', 25), ('GPA', 3.45)])
+
+"""Explanation:
+- Initially, the view contains two key-value pairs.
+- Adding "GPA" introduces another pair.
+- Changing the age updates its corresponding value.
+- The existing items view reflects these changes automatically."""
+
