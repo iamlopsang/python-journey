@@ -353,3 +353,28 @@ for value in student.values():
 - student.values() retrieves all dictionary values.
 - The for loop accesses each value individually.
 - The print() statement displays each value."""
+
+"""c. Looping Through Both Keys and Values:
+
+    You can use the items() method to access both keys and their corresponding values simultaneously."""
+
+student = {
+    "name": "Ram",
+    "age": 23,
+    "GPA": 3.45
+}
+
+for key, value in student.items():
+    print(key, ":", value)
+
+## output:
+
+# name : Ram
+# age : 23
+# GPA : 3.45
+
+"""Explanation:
+- student.items() retrieves key-value pairs as tuples.
+- key stores the current key.
+- value stores its corresponding value.
+- Python automatically unpacks each tuple into the two variables."""
