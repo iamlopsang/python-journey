@@ -329,3 +329,27 @@ for key in student:
 
 for key in student.keys():
     print(key)
+
+"""b. Looping Through Dictionary Values:
+
+    You can use the values() method to loop through all dictionary values."""
+
+student = {
+    "name": "Ram",
+    "age": 23,
+    "GPA": 3.45
+}
+
+for value in student.values():
+    print(value)
+
+## output:
+
+# Ram
+# 23
+# 3.45
+
+"""Explanation:
+- student.values() retrieves all dictionary values.
+- The for loop accesses each value individually.
+- The print() statement displays each value."""
