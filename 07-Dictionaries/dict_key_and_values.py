@@ -378,3 +378,31 @@ for key, value in student.items():
 - key stores the current key.
 - value stores its corresponding value.
 - Python automatically unpacks each tuple into the two variables."""
+
+"""d. Looping Through a Dictionary Using if-else:
+
+    You can combine dictionary loops with conditional statements to filter information.
+    For example, let's display only students who scored above 80."""
+
+students = {
+    "Ram": 85,
+    "Sita": 75,
+    "Hari": 90,
+    "Gita": 65
+}
+
+for name, marks in students.items():
+    if marks > 80:
+        print(name, marks)
+
+## output:
+
+# Ram 85
+# Hari 90
+
+"""Explanation:
+- students.items() retrieves each student's name and marks.
+- name stores the student's name.
+- marks stores their score.
+- if marks > 80 checks whether the score is greater than 80.
+- Only students satisfying the condition are displayed."""
