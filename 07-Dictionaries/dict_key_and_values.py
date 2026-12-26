@@ -324,3 +324,8 @@ for key in student:
 - for key in student: loops through the dictionary.
 - Python automatically retrieves each key.
 - The print() statement displays each key separately."""
+
+"""You can also write the same code using keys():"""
+
+for key in student.keys():
+    print(key)
