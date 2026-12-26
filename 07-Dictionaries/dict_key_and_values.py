@@ -224,4 +224,28 @@ for key, value in student.items():
 - value contains the corresponding value.
 - print() displays them separately."""
 
+"""d. Converting Dictionary Items into a List:
+
+    You can convert the dict_items object into a list using list()."""
+
+student = {
+    "name": "Ram",
+    "age": 23,
+    "GPA": 3.45
+}
+
+items_list = list(student.items())
+
+print(items_list)
+print(type(items_list))
+
+## output:
+
+# [('name', 'Ram'), ('age', 23), ('GPA', 3.45)]
+# <class 'list'>
+
+"""Explanation:
+- student.items() retrieves all key-value pairs.
+- list() converts the returned view object into a list.
+- Each dictionary item remains a tuple inside the list."""
 
