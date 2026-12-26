@@ -299,6 +299,28 @@ print(items)
 
     In Python, you can use loops to access dictionary keys, values, or both key-value pairs.
     The for loop is commonly used when working with dictionaries.
-
     """
 
+"""a. Looping Through Dictionary Keys:
+
+    When you use a for loop directly on a dictionary, Python automatically retrieves its keys."""
+
+student = {
+    "name": "Ram",
+    "age": 23,
+    "GPA": 3.45
+}
+
+for key in student:
+    print(key)
+
+## output:
+
+# name
+# age
+# GPA
+
+"""Explanation:
+- for key in student: loops through the dictionary.
+- Python automatically retrieves each key.
+- The print() statement displays each key separately."""
