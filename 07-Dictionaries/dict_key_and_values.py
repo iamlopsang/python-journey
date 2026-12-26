@@ -295,3 +295,10 @@ print(items)
     values()	|   All dictionary values	        |   dict_values(['Ram', 23])
     items()	    |   All key-value pairs as tuples	|   dict_items([('name', 'Ram'), ('age', 23)])"""
 
+"""11. Looping Through Dictionaries:
+
+    In Python, you can use loops to access dictionary keys, values, or both key-value pairs.
+    The for loop is commonly used when working with dictionaries.
+
+    """
+
