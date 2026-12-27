@@ -90,7 +90,7 @@ print("Copied:", new_student)
 - dict(student) creates a new dictionary containing the same items.
 - Changes to its top-level values do not affect the original dictionary."""
 
-"""d. 4. Understanding Shallow Copy:
+"""d. Understanding Shallow Copy:
 
     Both copy() and dict() create shallow copies.
     A shallow copy creates a new outer dictionary, but nested mutable objects, 
@@ -118,4 +118,7 @@ print("Copied:", new_student)
 """Explanation:
 - student.copy() creates a new outer dictionary.
 - However, both dictionaries refer to the same nested subjects list.
-- When we add "Excel" through new_student, the original dictionary also reflects that change."""
+- When we add "Excel" through new_student, the original dictionary also reflects that change.
+
+Note to remember:
+    This happens because the nested list is shared."""
