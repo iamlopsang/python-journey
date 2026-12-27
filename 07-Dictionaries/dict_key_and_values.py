@@ -406,3 +406,41 @@ for name, marks in students.items():
 - marks stores their score.
 - if marks > 80 checks whether the score is greater than 80.
 - Only students satisfying the condition are displayed."""
+
+"""e. Looping Through a Nested Dictionary:
+
+    A nested dictionary contains another dictionary as its value.
+    You can use nested for loops to access its information."""
+
+students = {
+    "student1": {
+        "name": "Ram",
+        "age": 23
+    },
+    "student2": {
+        "name": "Sita",
+        "age": 22
+    }
+}
+
+for student_id, details in students.items():
+    print(student_id)
+
+    for key, value in details.items():
+        print(key, ":", value)
+
+## output:
+
+# student1
+# name : Ram
+# age : 23
+# student2
+# name : Sita
+# age : 22
+
+"""Explanation:
+- The outer loop accesses each student ID and its nested dictionary.
+- student_id stores "student1" or "student2".
+- details stores the corresponding inner dictionary.
+- The inner loop accesses the keys and values inside that dictionary.
+- Both loops work together to display all student information."""
