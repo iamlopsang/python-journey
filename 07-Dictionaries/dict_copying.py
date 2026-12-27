@@ -2,3 +2,34 @@
 
     In Python, copying a dictionary means creating another dictionary with the same key-value pairs.
     There are different ways to copy dictionaries, but it is important to understand the difference between assignment and copying."""
+
+"""a. Assigning a Dictionary to Another Variable:
+
+    You might think assigning an existing dictionary to another variable creates a copy. However, it does not."""
+
+student = {
+    "name": "Ram",
+    "age": 23,
+    "GPA": 3.45
+}
+
+# Assigning the dictionary
+new_student = student
+
+# Changing the new dictionary
+new_student["age"] = 25
+
+print("Original:", student)
+print("New:", new_student)
+
+## output:
+
+# Original: {'name': 'Ram', 'age': 25, 'GPA': 3.45}
+# New: {'name': 'Ram', 'age': 25, 'GPA': 3.45}
+
+"""Explanation:
+- new_student = student does not create a new dictionary.
+- Both variables refer to the same dictionary in memory.
+- Changing the dictionary through new_student also affects student.
+
+    Important: Assignment creates another reference to the same dictionary, not an independent copy."""
