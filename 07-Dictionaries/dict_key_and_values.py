@@ -444,3 +444,33 @@ for student_id, details in students.items():
 - details stores the corresponding inner dictionary.
 - The inner loop accesses the keys and values inside that dictionary.
 - Both loops work together to display all student information."""
+
+"""f. Looping Through a Dictionary Using for and range():
+
+    You can also use range() and len() to loop through dictionary items by converting them into a list."""
+
+student = {
+    "name": "Ram",
+    "age": 23,
+    "GPA": 3.45
+}
+
+keys = list(student.keys())
+
+for i in range(len(keys)):
+    print(keys[i], ":", student[keys[i]])
+
+## output:
+
+# name : Ram
+# age : 23
+# GPA : 3.45
+
+"""Explanation:
+- student.keys() retrieves all dictionary keys.
+- list() converts those keys into a list.
+- len(keys) calculates the number of keys.
+- range() generates index numbers.
+- keys[i] accesses each key using its index.
+- student[keys[i]] retrieves the corresponding value.
+This approach works, but items() is generally simpler when you need both keys and values."""
