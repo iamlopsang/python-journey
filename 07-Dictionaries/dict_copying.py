@@ -62,3 +62,30 @@ print("Copied:", new_student)
 - student.copy() creates a separate dictionary.
 - new_student contains the same key-value pairs initially.
 - Changing the copied dictionary does not change the original dictionary's top-level values."""
+
+"""c. Copying a Dictionary Using dict():
+
+    You can also create a shallow copy using the built-in dict() constructor."""
+
+student = {
+    "name": "Ram",
+    "age": 23,
+    "GPA": 3.45
+}
+
+# Creating a copy using dict()
+new_student = dict(student)
+
+new_student["age"] = 25
+
+print("Original:", student)
+print("Copied:", new_student)
+
+## output:
+
+# Original: {'name': 'Ram', 'age': 23, 'GPA': 3.45}
+# Copied: {'name': 'Ram', 'age': 25, 'GPA': 3.45}
+
+"""Explanation:
+- dict(student) creates a new dictionary containing the same items.
+- Changes to its top-level values do not affect the original dictionary."""
