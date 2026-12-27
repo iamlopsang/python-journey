@@ -153,3 +153,14 @@ print("Copied:", new_student)
 - import copy imports Python's copy module.
 - copy.deepcopy(student) creates an independent copy, including the nested list.
 - Adding "Excel" to the copied list does not affect the original list."""
+
+"""f. Difference Between Assignment, Shallow Copy, and Deep Copy:
+
+    Method	        |  Creates a new outer dictionary?	|   Copies nested mutable objects independently?
+    ====================================================================================================
+    Assignment =    |	No	                            |   No
+    copy()	        |  Yes	                            |   No
+    dict()	        |  Yes	                            |   No
+    copy.deepcopy()	|   Yes	                            |   Yes
+    
+    """
