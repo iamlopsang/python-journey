@@ -33,3 +33,32 @@ print("New:", new_student)
 - Changing the dictionary through new_student also affects student.
 
     Important: Assignment creates another reference to the same dictionary, not an independent copy."""
+
+"""b. Copying a Dictionary Using copy():
+
+    The copy() method creates a separate, shallow copy of an existing dictionary."""
+
+student = {
+    "name": "Ram",
+    "age": 23,
+    "GPA": 3.45
+}
+
+# Creating a copy
+new_student = student.copy()
+
+# Changing the copied dictionary
+new_student["age"] = 25
+
+print("Original:", student)
+print("Copied:", new_student)
+
+## output:
+
+# Original: {'name': 'Ram', 'age': 23, 'GPA': 3.45}
+# Copied: {'name': 'Ram', 'age': 25, 'GPA': 3.45}
+
+"""Explanation:
+- student.copy() creates a separate dictionary.
+- new_student contains the same key-value pairs initially.
+- Changing the copied dictionary does not change the original dictionary's top-level values."""
