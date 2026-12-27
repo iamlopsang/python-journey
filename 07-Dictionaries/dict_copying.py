@@ -164,3 +164,10 @@ print("Copied:", new_student)
     copy.deepcopy()	|   Yes	                            |   Yes
     
     """
+
+"""Easy to remeber:
+
+- Assignment (=): Creates another reference to the same dictionary.
+- copy(): Creates a shallow copy.
+- dict(): Also creates a shallow copy.
+- copy.deepcopy(): Creates an independent copy, including nested mutable objects."""
