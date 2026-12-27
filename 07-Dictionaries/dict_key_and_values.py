@@ -474,3 +474,14 @@ for i in range(len(keys)):
 - keys[i] accesses each key using its index.
 - student[keys[i]] retrieves the corresponding value.
 This approach works, but items() is generally simpler when you need both keys and values."""
+
+"""Easy to remember:
+
+    Method	                                |   What it accesses
+    =====================================================================
+    for key in dictionary:	                |   Keys
+    for key in dictionary.keys():	        |   Keys
+    for value in dictionary.values():	    |   Values
+    for key, value in dictionary.items():	|   Keys and values
+    Nested for loops	                    |   Nested dictionary data"""
+
