@@ -122,3 +122,34 @@ print("Copied:", new_student)
 
 Note to remember:
     This happens because the nested list is shared."""
+
+"""e. Understanding Deep Copy:
+
+    A deep copy creates an independent copy of the dictionary, including its nested mutable objects.
+    Python provides the deepcopy() function through the copy module."""
+
+import copy
+
+student = {
+    "name": "Ram",
+    "subjects": ["Python", "SQL"]
+}
+
+# Creating a deep copy
+new_student = copy.deepcopy(student)
+
+# Changing the nested list
+new_student["subjects"].append("Excel")
+
+print("Original:", student)
+print("Copied:", new_student)
+
+## output:
+
+# Original: {'name': 'Ram', 'subjects': ['Python', 'SQL']}
+# Copied: {'name': 'Ram', 'subjects': ['Python', 'SQL', 'Excel']}
+
+"""Explanation:
+- import copy imports Python's copy module.
+- copy.deepcopy(student) creates an independent copy, including the nested list.
+- Adding "Excel" to the copied list does not affect the original list."""
