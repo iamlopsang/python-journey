@@ -98,3 +98,32 @@ print(students["student1"])
 - students["student1"] accesses Ram's dictionary.
 - ["GPA"] accesses his GPA.
 - = 3.75 replaces the previous value of 3.45."""
+
+"""d. Adding Items to a Nested Dictionary:
+
+    You can add new key-value pairs inside an existing inner dictionary."""
+
+students = {
+    "student1": {
+        "name": "Ram",
+        "age": 23
+    },
+    "student2": {
+        "name": "Sita",
+        "age": 22
+    }
+}
+
+# Adding a GPA to Ram's record
+students["student1"]["GPA"] = 3.45
+
+print(students["student1"])
+
+## output:
+
+{'name': 'Ram', 'age': 23, 'GPA': 3.45}
+
+"""Explanation:
+- students["student1"] accesses Ram's inner dictionary.
+- ["GPA"] creates a new key.
+- 3.45 becomes its value."""
