@@ -37,3 +37,33 @@ print(students)
 - "student1", "student2", and "student3" are the outer keys.
 - Each outer key contains another dictionary.
 - The inner dictionaries store each student's information."""
+
+"""b. Accessing Items in a Nested Dictionary:
+
+    You can access an item inside a nested dictionary by using the outer key first, followed by the inner key"""
+
+students = {
+    "student1": {
+        "name": "Ram",
+        "age": 23,
+        "GPA": 3.45
+    },
+    "student2": {
+        "name": "Sita",
+        "age": 22,
+        "GPA": 3.80
+    }
+}
+
+print(students["student1"]["name"])
+print(students["student2"]["GPA"])
+
+## output:
+
+# Ram
+# 3.8
+
+"""Explanation:
+- students["student1"] accesses the first student's dictionary.
+- ["name"] accesses the name inside that dictionary.
+- students["student2"]["GPA"] accesses Sita's GPA."""
