@@ -142,3 +142,28 @@ print(students)
 
 {'student1': {'name': 'Ram', 'age': 23, 'GPA': 3.45}, 'student2': {'name': 'Sita', 'age': 22}, 'student3': {'name': 'Hari', 'age': 24, 'GPA': 3.6}}
 
+"""e. Removing Items from a Nested Dictionary:
+
+    You can remove an item from an inner dictionary using pop() or del."""
+
+students = {
+    "student1": {
+        "name": "Ram",
+        "age": 23,
+        "GPA": 3.45
+    }
+}
+
+# Removing GPA
+students["student1"].pop("GPA")
+
+print(students)
+
+## output:
+
+{'student1': {'name': 'Ram', 'age': 23}}
+
+"""Explanation:
+- students["student1"] accesses the inner dictionary.
+- .pop("GPA") removes the GPA key-value pair.
+- The remaining student information stays unchanged."""
