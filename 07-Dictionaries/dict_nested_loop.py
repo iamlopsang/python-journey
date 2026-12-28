@@ -127,3 +127,18 @@ print(students["student1"])
 - students["student1"] accesses Ram's inner dictionary.
 - ["GPA"] creates a new key.
 - 3.45 becomes its value."""
+
+"""You can also add an entirely new student:"""
+
+students["student3"] = {
+    "name": "Hari",
+    "age": 24,
+    "GPA": 3.60
+}
+
+print(students)
+
+## output:
+
+{'student1': {'name': 'Ram', 'age': 23, 'GPA': 3.45}, 'student2': {'name': 'Sita', 'age': 22}, 'student3': {'name': 'Hari', 'age': 24, 'GPA': 3.6}}
+
