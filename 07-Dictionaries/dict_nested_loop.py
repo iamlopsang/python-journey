@@ -243,3 +243,15 @@ Python accesses each level from the outside to the inside:
 3. ["employee"]
 4. ["name"] or ["salary"]
 Each key takes you one level deeper into the dictionary."""
+
+"""Quick easy revision:
+
+    Operation	                    |   Example
+    ====================================================================================
+    Create nested dictionary	    |   "students = {""student1"": {""name"": ""Ram""}}"
+    Access inner value	            |   "students[""student1""][""name""]"
+    Change inner value	            |   "students[""student1""][""name""] = ""Hari""
+    Add inner item	                |   "students[""student1""][""GPA""] = 3.45"
+    Remove inner item	            |   "students[""student1""].pop(""GPA"")"
+    Loop through nested dictionary	|   for key, value in students.items():
+    """
