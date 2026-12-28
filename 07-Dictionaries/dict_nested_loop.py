@@ -4,3 +4,36 @@
     It allows you to store related information in a structured way, especially when working with multiple records.
     For example, you can store information about multiple students, where each student has their own name, age, GPA, and course."""
 
+"""a. Creating a Nested Dictionary:
+
+    You can create a nested dictionary by placing dictionaries inside another dictionary."""
+
+students = {
+    "student1": {
+        "name": "Ram",
+        "age": 23,
+        "GPA": 3.45
+    },
+    "student2": {
+        "name": "Sita",
+        "age": 22,
+        "GPA": 3.80
+    },
+    "student3": {
+        "name": "Hari",
+        "age": 24,
+        "GPA": 3.60
+    }
+}
+
+print(students)
+
+## output:
+
+{'student1': {'name': 'Ram', 'age': 23, 'GPA': 3.45}, 'student2': {'name': 'Sita', 'age': 22, 'GPA': 3.8}, 'student3': {'name': 'Hari', 'age': 24, 'GPA': 3.6}}
+
+"""Explanation:
+- students is the outer dictionary.
+- "student1", "student2", and "student3" are the outer keys.
+- Each outer key contains another dictionary.
+- The inner dictionaries store each student's information."""
