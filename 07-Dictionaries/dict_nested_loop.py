@@ -67,3 +67,34 @@ print(students["student2"]["GPA"])
 - students["student1"] accesses the first student's dictionary.
 - ["name"] accesses the name inside that dictionary.
 - students["student2"]["GPA"] accesses Sita's GPA."""
+
+"""c. Changing Items in a Nested Dictionary:
+
+    You can change an existing value inside a nested dictionary using its outer and inner keys."""
+
+students = {
+    "student1": {
+        "name": "Ram",
+        "age": 23,
+        "GPA": 3.45
+    },
+    "student2": {
+        "name": "Sita",
+        "age": 22,
+        "GPA": 3.80
+    }
+}
+
+# Changing Ram's GPA
+students["student1"]["GPA"] = 3.75
+
+print(students["student1"])
+
+## output:
+
+{'name': 'Ram', 'age': 23, 'GPA': 3.75}
+
+"""Explanation:
+- students["student1"] accesses Ram's dictionary.
+- ["GPA"] accesses his GPA.
+- = 3.75 replaces the previous value of 3.45."""
