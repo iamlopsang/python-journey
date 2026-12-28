@@ -167,3 +167,47 @@ print(students)
 - students["student1"] accesses the inner dictionary.
 - .pop("GPA") removes the GPA key-value pair.
 - The remaining student information stays unchanged."""
+
+"""f. Looping Through a Nested Dictionary:
+
+    You can use nested for loops to access all the information inside a nested dictionary."""
+
+students = {
+    "student1": {
+        "name": "Ram",
+        "age": 23,
+        "GPA": 3.45
+    },
+    "student2": {
+        "name": "Sita",
+        "age": 22,
+        "GPA": 3.80
+    }
+}
+
+for student_id, details in students.items():
+    print(student_id)
+
+    for key, value in details.items():
+        print(key, ":", value)
+
+    print()
+
+## output:
+
+"""student1
+name : Ram
+age : 23
+GPA : 3.45
+
+student2
+name : Sita
+age : 22
+GPA : 3.8"""
+
+"""Explanation:
+- The outer loop accesses each student's ID and inner dictionary.
+- student_id stores the outer key.
+- details stores the inner dictionary.
+- The inner loop accesses each key-value pair inside that dictionary.
+- print() adds a blank line between student records."""
