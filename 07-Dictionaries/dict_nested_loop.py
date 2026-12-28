@@ -211,3 +211,35 @@ GPA : 3.8"""
 - details stores the inner dictionary.
 - The inner loop accesses each key-value pair inside that dictionary.
 - print() adds a blank line between student records."""
+
+"""g. Nested Dictionaries with Multiple Levels:
+
+    A dictionary can contain another dictionary, which can contain yet another dictionary."""
+
+company = {
+    "department": {
+        "IT": {
+            "employee": {
+                "name": "Ram",
+                "salary": 50000
+            }
+        }
+    }
+}
+
+print(company["department"]["IT"]["employee"]["name"])
+print(company["department"]["IT"]["employee"]["salary"])
+
+## output:
+
+# Ram
+# 50000
+
+"""Explanation:
+
+Python accesses each level from the outside to the inside:
+1. company["department"]
+2. ["IT"]
+3. ["employee"]
+4. ["name"] or ["salary"]
+Each key takes you one level deeper into the dictionary."""
