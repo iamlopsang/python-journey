@@ -142,3 +142,13 @@ print(student)
 
 """Explanation:
 The key "GPA" does not exist, so Python adds it with the default value 3.45 and returns that value."""
+
+"""Quick Revision of topic:
+
+    Method	        |   Purpose
+    =======================================================================================
+    update()	    |   Adds or updates items
+    pop()	        |   Removes an item using its key
+    popitem()	    |   Removes the last inserted item
+    clear()	        |   Removes all items
+    setdefault()	|   Returns an existing value or adds a missing key with a default value"""
