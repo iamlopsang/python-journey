@@ -55,3 +55,26 @@ print(student)
     You can also provide a default value to avoid an error if the key doesn't exist:"""
 
 student.pop("address", "Key not found")
+
+"""c. popitem():
+
+    The popitem() method removes and returns the last inserted key-value pair."""
+
+student = {
+    "name": "Ram",
+    "age": 23,
+    "GPA": 3.45
+}
+
+removed_item = student.popitem()
+
+print("Removed:", removed_item)
+print(student)
+
+## output:
+
+# Removed: ('GPA', 3.45)
+# {'name': 'Ram', 'age': 23}
+
+"""Explanation: 
+Since "GPA": 3.45 was the last inserted item, popitem() removes it and returns it as a tuple."""
