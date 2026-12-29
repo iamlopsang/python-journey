@@ -26,3 +26,32 @@ print(student)
 """Explanation:
 - "GPA": 3.45 is added because the key does not exist.
 - "age": 24 replaces the previous age because the key already exists."""
+
+"""b. pop():
+
+    The pop() method removes an item using its key and returns the removed value."""
+
+student = {
+    "name": "Ram",
+    "age": 23,
+    "GPA": 3.45
+}
+
+# Removing the age item
+removed_value = student.pop("age")
+
+print("Removed:", removed_value)
+print(student)
+
+## output:
+
+# Removed: 23
+# {'name': 'Ram', 'GPA': 3.45}
+
+"""Explanation: 
+
+    pop("age") removes the key "age" and its value 23. It also returns the removed value, which is stored in removed_value.
+
+    You can also provide a default value to avoid an error if the key doesn't exist:"""
+
+student.pop("address", "Key not found")
