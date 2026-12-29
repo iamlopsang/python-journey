@@ -122,3 +122,23 @@ print(student)
 
 """Explanation:
 The key "name" already exists, so Python returns its existing value "Ram". It does not replace it with "Sita"."""
+
+## Example 2: Key does not exist:
+
+student = {
+    "name": "Ram",
+    "age": 23
+}
+
+result = student.setdefault("GPA", 3.45)
+
+print(result)
+print(student)
+
+## output:
+
+3.45
+{'name': 'Ram', 'age': 23, 'GPA': 3.45}
+
+"""Explanation:
+The key "GPA" does not exist, so Python adds it with the default value 3.45 and returns that value."""
