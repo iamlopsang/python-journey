@@ -78,3 +78,24 @@ print(student)
 
 """Explanation: 
 Since "GPA": 3.45 was the last inserted item, popitem() removes it and returns it as a tuple."""
+
+"""d. clear():
+
+    The clear() method removes all key-value pairs from a dictionary."""
+
+student = {
+    "name": "Ram",
+    "age": 23,
+    "GPA": 3.45
+}
+
+student.clear()
+
+print(student)
+
+## output:
+
+{}
+
+"""Explanation: 
+The dictionary still exists, but all its items have been removed."""
