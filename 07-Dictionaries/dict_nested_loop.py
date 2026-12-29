@@ -30,7 +30,21 @@ print(students)
 
 ## output:
 
-{'student1': {'name': 'Ram', 'age': 23, 'GPA': 3.45}, 'student2': {'name': 'Sita', 'age': 22, 'GPA': 3.8}, 'student3': {'name': 'Hari', 'age': 24, 'GPA': 3.6}}
+{
+    'student1': 
+    {'name': 'Ram', 
+     'age': 23, 'GPA': 3.45}, 
+     
+     'student2': 
+     {'name': 'Sita', 
+      'age': 22, 'GPA': 3.8}, 
+      
+      'student3': 
+      {'name': 'Hari', 
+       'age': 24, 
+       'GPA': 3.6
+       }
+       }
 
 """Explanation:
 - students is the outer dictionary.
@@ -140,7 +154,22 @@ print(students)
 
 ## output:
 
-{'student1': {'name': 'Ram', 'age': 23, 'GPA': 3.45}, 'student2': {'name': 'Sita', 'age': 22}, 'student3': {'name': 'Hari', 'age': 24, 'GPA': 3.6}}
+{
+    'student1': 
+    {'name': 'Ram', 
+     'age': 23, 
+     'GPA': 3.45}, 
+     
+     'student2': 
+     {'name': 'Sita', 
+      'age': 22}, 
+      
+      'student3': 
+      {'name': 'Hari', 
+       'age': 24, 
+       'GPA': 3.6
+       }
+       }
 
 """e. Removing Items from a Nested Dictionary:
 
