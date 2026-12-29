@@ -99,3 +99,26 @@ print(student)
 
 """Explanation: 
 The dictionary still exists, but all its items have been removed."""
+
+"""e. setdefault():
+
+The setdefault() method returns the value of a key if it exists. If the key does not exist,
+it adds the key with a default value and returns that value."""
+
+student = {
+    "name": "Ram",
+    "age": 23
+}
+
+result = student.setdefault("name", "Sita")
+
+print(result)
+print(student)
+
+## output:
+
+# Ram
+# {'name': 'Ram', 'age': 23}
+
+"""Explanation:
+The key "name" already exists, so Python returns its existing value "Ram". It does not replace it with "Sita"."""
