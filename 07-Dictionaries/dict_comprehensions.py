@@ -38,3 +38,24 @@ print(squares)
 
     Syntax:
         {key: value for item in iterable if condition}"""
+
+## Example:
+
+numbers = [1, 2, 3, 4, 5, 6, 7, 8]
+
+even_numbers = {
+    num: num ** 2
+    for num in numbers
+    if num % 2 == 0
+}
+
+print(even_numbers)
+
+## output:
+
+{2: 4, 4: 16, 6: 36, 8: 64}
+
+"""Explanation:
+- num % 2 == 0 checks whether the number is even.
+- If the condition is True, Python includes that number in the dictionary.
+- If the condition is False, Python skips it."""
