@@ -111,3 +111,29 @@ print(result)
 - Every number becomes a dictionary key.
 
 Important: Notice that the if-else expression comes before the for loop, unlike the filtering if condition we learned earlier."""
+
+"""e. Dictionary Comprehension from Two Lists:
+
+    We can use zip() to combine two lists and create a dictionary."""
+
+## Example:
+
+names = ["Ram", "Sita", "Hari"]
+ages = [23, 22, 24]
+
+students = {
+    name: age
+    for name, age in zip(names, ages)
+}
+
+print(students)
+
+## output:
+
+{'Ram': 23, 'Sita': 22, 'Hari': 24}
+
+"""Explanation:
+- zip(names, ages) combines corresponding elements.
+- name receives an element from the names list.
+- age receives the corresponding element from the ages list.
+- Each name becomes a key, and each age becomes its value."""
