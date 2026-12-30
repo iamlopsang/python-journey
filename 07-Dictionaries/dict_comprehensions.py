@@ -80,3 +80,12 @@ print(letters)
 - enumerate(name) provides both the index and character.
 - index becomes the key.
 - letter becomes the value."""
+
+"""d. Dictionary Comprehension with if-else:
+
+    We can use if-else to assign different values depending on a condition.
+    
+    Syntax:
+        {key: value_if_true if condition else value_if_false for item in iterable}
+
+    """
