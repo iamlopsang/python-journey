@@ -59,3 +59,24 @@ print(even_numbers)
 - num % 2 == 0 checks whether the number is even.
 - If the condition is True, Python includes that number in the dictionary.
 - If the condition is False, Python skips it."""
+
+"""c. Dictionary Comprehension with Strings:
+
+    We can also use dictionary comprehension to create dictionaries from strings."""
+
+## Example:
+
+name = "Python"
+
+letters = {index: letter for index, letter in enumerate(name)}
+
+print(letters)
+
+## output:
+
+{0: 'P', 1: 'y', 2: 't', 3: 'h', 4: 'o', 5: 'n'}
+
+"""Explanation:
+- enumerate(name) provides both the index and character.
+- index becomes the key.
+- letter becomes the value."""
