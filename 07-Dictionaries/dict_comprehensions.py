@@ -87,5 +87,27 @@ print(letters)
     
     Syntax:
         {key: value_if_true if condition else value_if_false for item in iterable}
-
     """
+
+## Example:
+
+numbers = [1, 2, 3, 4, 5, 6]
+
+result = {
+    num: "Even" if num % 2 == 0 else "Odd"
+    for num in numbers
+}
+
+print(result)
+
+## output:
+
+{1: 'Odd', 2: 'Even', 3: 'Odd', 4: 'Even', 5: 'Odd', 6: 'Even'}
+
+"""Explanation:
+- Python checks whether each number is even.
+- If true, it assigns "Even".
+- Otherwise, it assigns "Odd".
+- Every number becomes a dictionary key.
+
+Important: Notice that the if-else expression comes before the for loop, unlike the filtering if condition we learned earlier."""
