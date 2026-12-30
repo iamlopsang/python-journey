@@ -166,3 +166,16 @@ print(squares)
 {1: 1, 2: 4, 3: 9, 4: 16, 5: 25}
 
 """The main difference is that dictionary comprehension lets us write the same logic in a shorter form."""
+
+"""Quick revision:
+
+    Concept	                |   Purpose
+ ================================================================================ 
+    Basic comprehension	    |   Creates a dictionary using a loop
+    With if	                |   Includes items that satisfy a condition
+    With strings	        |   Creates dictionaries from characters
+    With if-else	        |   Assigns different values based on a condition
+    With zip()	            |   Creates dictionaries from two lists
+
+Remember: Dictionary comprehension is useful when you want to create a new dictionary from existing 
+data using a loop or condition."""
