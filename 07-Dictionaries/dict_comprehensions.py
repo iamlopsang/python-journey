@@ -137,3 +137,18 @@ print(students)
 - name receives an element from the names list.
 - age receives the corresponding element from the ages list.
 - Each name becomes a key, and each age becomes its value."""
+
+"""f. Traditional Loop vs Dictionary Comprehension:
+
+    Both approaches produce the same dictionary.
+
+    Traditional for loop:"""
+
+numbers = [1, 2, 3, 4, 5]
+
+squares = {}
+
+for num in numbers:
+    squares[num] = num ** 2
+
+print(squares)
