@@ -152,3 +152,17 @@ for num in numbers:
     squares[num] = num ** 2
 
 print(squares)
+
+"""Dictionary comprehension:"""
+
+numbers = [1, 2, 3, 4, 5]
+
+squares = {num: num ** 2 for num in numbers}
+
+print(squares)
+
+## output for both:
+
+{1: 1, 2: 4, 3: 9, 4: 16, 5: 25}
+
+"""The main difference is that dictionary comprehension lets us write the same logic in a shorter form."""
