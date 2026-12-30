@@ -13,3 +13,21 @@
     - item: Each item taken from the iterable.
     - iterable: A sequence such as a list, tuple, or range.
 """
+## Example:
+
+numbers = [1, 2, 3, 4, 5]
+
+squares = {num: num ** 2 for num in numbers}
+
+print(squares)
+
+## output:
+
+{1: 1, 2: 4, 3: 9, 4: 16, 5: 25}
+
+"""Explanation:
+1. numbers contains five numbers.
+2. for num in numbers takes each number one by one.
+3. num becomes the dictionary key.
+4. num ** 2 calculates the square and becomes the value.
+5. Python creates the dictionary automatically."""
