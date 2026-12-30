@@ -31,3 +31,10 @@ print(squares)
 3. num becomes the dictionary key.
 4. num ** 2 calculates the square and becomes the value.
 5. Python creates the dictionary automatically."""
+
+"""b. Dictionary Comprehension with Conditions:
+
+    We can use if to include only items that meet a particular condition.
+
+    Syntax:
+        {key: value for item in iterable if condition}"""
