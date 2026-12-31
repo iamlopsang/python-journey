@@ -179,3 +179,8 @@ print(squares)
 
 Remember: Dictionary comprehension is useful when you want to create a new dictionary from existing 
 data using a loop or condition."""
+
+"""16. Practical Applications of Dictionaries:
+
+    This is the final topic of the Dictionaries chapter.
+    In real-world Python programming, dictionaries are commonly used to store and manage structured information."""
