@@ -13,3 +13,38 @@ for index, fruit in enumerate(fruits):
 # 1 Banana
 # 2 Orange
 
+"""Explanation of enumerate:
+
+    Think of a teacher calling attendance. Without roll numbers,
+    she just says the names. With enumerate, she says each name with its roll number.
+
+    You can do the same by hand with a counter:"""
+
+## Traditional or lengthy code:
+
+fruits = ["apple", "mango", "banana"]
+
+i = 0
+for fruit in fruits:
+    print(i, fruit)
+    i = i + 1
+
+## enumerate version:
+
+for i, fruit in enumerate(fruits):
+    print(i, fruit)
+
+## output of both code:
+
+# 0 apple
+# 1 mango
+# 2 banana
+
+"""How it works:
+
+1. enumerate() gives two values for each item: the index and the value.
+2. for i, fruit in ... unpacks each pair into two variables.
+3. i stores the index, and fruit stores the actual item.
+4. Round 1: i = 0 and fruit = "apple".
+5. Round 2: i = 1 and fruit = "mango".
+6. Round 3: i = 2 and fruit = "orange"."""
