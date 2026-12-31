@@ -237,3 +237,31 @@ print("Total stock value:", total_price)
 - product["price"] retrieves the product price.
 - product["quantity"] retrieves the available quantity.
 - Multiplying them calculates the total stock value."""
+
+"""c. Counting Items Using Dictionaries:
+
+    Dictionaries can count how many times each item appears in a list."""
+
+fruits = ["apple", "banana", "apple", "orange", "banana", "apple"]
+
+fruit_count = {}
+
+for fruit in fruits:
+    fruit_count[fruit] = fruit_count.get(fruit, 0) + 1
+
+print(fruit_count)
+
+## output:
+
+{'apple': 3, 'banana': 2, 'orange': 1}
+
+## Example:
+
+fruit_count[fruit] = fruit_count.get(fruit, 0) + 1
+
+"""
+- fruit_count.get(fruit, 0) checks whether the fruit already exists.
+- If it exists, Python gets its current count.
+- If it doesn't exist, Python returns 0.
+- + 1 increases the count.
+- The updated count is stored in the dictionary."""
