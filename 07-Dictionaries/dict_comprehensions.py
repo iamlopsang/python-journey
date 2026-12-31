@@ -184,3 +184,30 @@ data using a loop or condition."""
 
     This is the final topic of the Dictionaries chapter.
     In real-world Python programming, dictionaries are commonly used to store and manage structured information."""
+
+"""a. Storing Student Information:
+
+    A dictionary can store information about a student using key-value pairs."""
+
+student = {
+    "name": "Ram",
+    "age": 23,
+    "GPA": 3.45,
+    "course": "BCA"
+}
+
+print("Name:", student["name"])
+print("Age:", student["age"])
+print("GPA:", student["GPA"])
+print("Course:", student["course"])
+
+## output:
+
+# Name: Ram
+# Age: 23
+# GPA: 3.45
+# Course: BCA
+
+"""Explanation:
+
+Each key represents a type of information, and its value stores the corresponding data."""
