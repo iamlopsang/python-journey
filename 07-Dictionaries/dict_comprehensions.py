@@ -265,3 +265,45 @@ fruit_count[fruit] = fruit_count.get(fruit, 0) + 1
 - If it doesn't exist, Python returns 0.
 - + 1 increases the count.
 - The updated count is stored in the dictionary."""
+
+"""d. Managing Employee Records:
+
+    Nested dictionaries can store information about multiple employees."""
+
+employees = {
+    "emp101": {
+        "name": "Ram",
+        "position": "Developer",
+        "salary": 50000
+    },
+    "emp102": {
+        "name": "Sita",
+        "position": "Data Analyst",
+        "salary": 45000
+    }
+}
+
+for employee_id, details in employees.items():
+    print("Employee ID:", employee_id)
+    print("Name:", details["name"])
+    print("Position:", details["position"])
+    print("Salary:", details["salary"])
+    print()
+
+## output:
+
+# Employee ID: emp101
+# Name: Ram
+# Position: Developer
+# Salary: 50000
+
+# Employee ID: emp102
+# Name: Sita
+# Position: Data Analyst
+# Salary: 45000
+
+"""Explanation:
+- The outer dictionary stores employee IDs.
+- Each employee ID contains another dictionary.
+- The inner dictionaries store employee information.
+- The loop retrieves each employee's information."""
