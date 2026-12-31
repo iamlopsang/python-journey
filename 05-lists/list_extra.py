@@ -1,4 +1,4 @@
-"""enumerate() — Loop with Index and Value:
+"""1. enumerate() — Loop with Index and Value:
 
 The enumerate() function allows us to loop through a list while getting both the index and the value of each item."""
 
@@ -48,3 +48,22 @@ for i, fruit in enumerate(fruits):
 4. Round 1: i = 0 and fruit = "apple".
 5. Round 2: i = 1 and fruit = "mango".
 6. Round 3: i = 2 and fruit = "orange"."""
+
+"""2. zip() — Combine Multiple Iterables:
+
+    The zip() function combines corresponding items from two or more iterables."""
+
+## Example:
+
+names = ["Ram", "Sita", "Hari"]
+ages = [23, 22, 24]
+
+for name, age in zip(names, ages):
+    print(name, age)
+
+## output:
+
+# Ram 23
+# Sita 22
+# Hari 24
+
