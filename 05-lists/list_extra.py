@@ -67,3 +67,33 @@ for name, age in zip(names, ages):
 # Sita 22
 # Hari 24
 
+"""Explanation of zip():
+
+    zip just walks two lists side by side. You can do the same with a position number.
+"""
+
+## Example:
+
+names = ["Asha", "Ram", "Sita"]
+scores = [80, 90, 70]
+
+for i in range(len(names)):
+    print(names[i], scores[i])
+
+## output:
+
+# Asha 80
+# Ram 90
+# Sita 70
+
+"""
+Explanation:
+
+1. names contains three students' names.
+2. scores contains their corresponding scores.
+3. len(names) returns 3 because the names list has three items.
+4. range(3) generates the numbers 0, 1, 2.
+5. The for loop uses these numbers as indexes.
+6. names[i] accesses the name at the current index.
+7. scores[i] accesses the score at the same index.
+8. print() displays the name and its corresponding score."""
