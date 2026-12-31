@@ -211,3 +211,29 @@ print("Course:", student["course"])
 """Explanation:
 
 Each key represents a type of information, and its value stores the corresponding data."""
+
+"""b. Storing Product Information:
+
+    Dictionaries are useful for managing product details in shopping and inventory applications."""
+
+product = {
+    "product_id": 101,
+    "name": "Laptop",
+    "price": 85000,
+    "quantity": 5
+}
+
+total_price = product["price"] * product["quantity"]
+
+print("Product:", product["name"])
+print("Total stock value:", total_price)
+
+## output:
+
+# Product: Laptop
+# Total stock value: 425000
+
+"""Explanation:
+- product["price"] retrieves the product price.
+- product["quantity"] retrieves the available quantity.
+- Multiplying them calculates the total stock value."""
