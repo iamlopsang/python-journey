@@ -307,3 +307,31 @@ for employee_id, details in employees.items():
 - Each employee ID contains another dictionary.
 - The inner dictionaries store employee information.
 - The loop retrieves each employee's information."""
+
+"""e. Creating a Simple Login System:
+
+    Dictionaries can store usernames and passwords in a basic practice application."""
+
+users = {
+    "ram123": "ram@123",
+    "sita456": "sita@456"
+}
+
+username = input("Enter username: ")
+password = input("Enter password: ")
+
+if username in users and users[username] == password:
+    print("Login successful!")
+else:
+    print("Invalid username or password.")
+
+## output:
+
+# Enter username: ram123
+# Enter password: ram@123
+# Login successful!
+
+"""Explanation:
+- username in users checks whether the username exists.
+- users[username] == password checks whether the password matches.
+- Both conditions must be true for successful login."""
