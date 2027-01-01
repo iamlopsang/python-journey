@@ -55,3 +55,20 @@ This chapter covers Python dictionaries, one of the built-in data types used to 
 > Changing multiple values using update(),
 > Modifying values inside nested dictionaries,
 > Understanding the difference between adding and changing dictionary items.
+
+# 7.Removing Dictionary Items:
+
+> Removing specific items using pop(),
+> Removing the last inserted item using popitem(),
+> Removing all dictionary items using clear(),
+> Deleting specific keys using del,
+> Deleting an entire dictionary using del,
+> Understanding the differences between dictionary removal methods.
+
+# 8.Checking if a Key Exists:
+
+> Checking whether a key exists using the in operator,
+> Checking whether a key does not exist using not in,
+> Using membership operators in if statements,
+> Checking whether a value exists using values(),
+> Understanding Boolean results of membership checks.
