@@ -39,3 +39,19 @@ This chapter covers Python dictionaries, one of the built-in data types used to 
 > Returning None when a key does not exist,
 > Providing default values when accessing missing keys,
 > Understanding how get() helps avoid KeyError.
+
+# 5.Adding Dictionary Items:
+
+> Adding new key-value pairs using square brackets [],
+> Adding multiple items using update(),
+> Adding items using the dict.update() method,
+> Adding items using keyword arguments,
+> Understanding how update() adds new items and updates existing ones.
+
+# 6.Changing Dictionary Items:
+
+> Modifying existing dictionary values using keys,
+> Updating dictionary values using square brackets [],
+> Changing multiple values using update(),
+> Modifying values inside nested dictionaries,
+> Understanding the difference between adding and changing dictionary items.
