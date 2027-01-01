@@ -128,3 +128,23 @@ This chapter covers Python dictionaries, one of the built-in data types used to 
 > Looping through nested dictionaries,
 > Using nested loops to access keys and values,
 > Working with multiple levels of nested dictionaries.
+
+# 15.Dictionary Methods:
+
+> Adding and updating items using update(),
+> Removing items using pop(),
+> Removing the last inserted item using popitem(),
+> Removing all items using clear(),
+> Accessing existing values using setdefault(),
+> Adding missing keys with default values using setdefault(),
+> Understanding the differences between dictionary methods.
+
+# 16.Dictionary Comprehensions:
+
+> Understanding dictionary comprehensions,
+> Creating dictionaries using comprehension syntax,
+> Performing operations on dictionary keys and values,
+> Using conditions inside dictionary comprehensions,
+> Using if-else expressions in dictionary comprehensions,
+> Creating dictionaries from two lists using zip(),
+> Understanding the difference between traditional for loops and dictionary comprehensions.
