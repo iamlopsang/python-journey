@@ -23,3 +23,19 @@ This chapter covers Python dictionaries, one of the built-in data types used to 
 > Creating dictionaries with different data types,
 > Creating dictionaries using lists of tuples,
 > Understanding dictionary keys and values.
+
+# 3.Accessing Dictionary Items:
+
+> Accessing dictionary values using keys,
+> Using square brackets [] to access values,
+> Understanding KeyError when accessing missing keys,
+> Accessing values from dictionaries containing lists and tuples,
+> Accessing nested dictionary elements.
+
+# 4.Accessing Items Using get():
+
+> Accessing dictionary values using get(),
+> Understanding the difference between get() and square brackets [],
+> Returning None when a key does not exist,
+> Providing default values when accessing missing keys,
+> Understanding how get() helps avoid KeyError.
