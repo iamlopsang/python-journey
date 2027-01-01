@@ -72,3 +72,19 @@ This chapter covers Python dictionaries, one of the built-in data types used to 
 > Using membership operators in if statements,
 > Checking whether a value exists using values(),
 > Understanding Boolean results of membership checks.
+
+# 9.Getting Dictionary Keys — keys():
+
+> Accessing all dictionary keys using keys(),
+> Understanding the dict_keys view object,
+> Converting dictionary keys into a list,
+> Looping through dictionary keys,
+> Understanding how dictionary key views reflect changes.
+
+# 10.Getting Dictionary Values — values():
+
+> Accessing all dictionary values using values(),
+> Understanding the dict_values view object,
+> Converting dictionary values into a list,
+> Looping through dictionary values,
+> Understanding how dictionary value views reflect changes.
