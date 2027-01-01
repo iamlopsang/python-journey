@@ -148,3 +148,30 @@ This chapter covers Python dictionaries, one of the built-in data types used to 
 > Using if-else expressions in dictionary comprehensions,
 > Creating dictionaries from two lists using zip(),
 > Understanding the difference between traditional for loops and dictionary comprehensions.
+
+# 17.Practical Applications of Dictionaries:
+
+> Storing and managing student information,
+> Managing product information and inventory records,
+> Counting items using dictionaries,
+> Managing employee records using nested dictionaries,
+> Creating basic login systems,
+> Organizing structured information using key-value pairs,
+> Applying dictionary methods to solve real-world problems.
+
+## Exercises (exercises.py):
+
+> Practising dictionary creation with different data types,
+> Accessing dictionary values using keys and get(),
+> Adding and modifying dictionary items,
+> Removing dictionary items using built-in methods,
+> Checking key and value membership,
+> Accessing dictionary keys, values, and key-value pairs,
+> Looping through dictionaries using for loops,
+> Working with dictionary conditions and nested loops,
+> Understanding dictionary assignment and independent copies,
+> Creating and accessing nested dictionaries,
+> Practising built-in dictionary methods,
+> Creating dictionaries using dictionary comprehensions,
+> Solving practical problems involving students, employees, products, and inventory records,
+> Preparing for Python dictionary-related interview questions.
