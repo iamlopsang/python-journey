@@ -106,3 +106,25 @@ This chapter covers Python dictionaries, one of the built-in data types used to 
 > Using conditions to filter dictionary items,
 > Looping through dictionary keys and accessing corresponding values,
 > Working with nested loops in dictionaries.
+
+# 13.Copying Dictionaries:
+
+> Understanding dictionary assignment and references,
+> Creating independent copies using copy(),
+> Creating copies using the dict() constructor,
+> Understanding the difference between assignment and copying,
+> Understanding shallow copies and their limitations,
+> Creating deep copies using copy.deepcopy(),
+> Understanding how changes affect original and copied dictionaries.
+
+# 14.Nested Dictionaries:
+
+> Understanding nested dictionaries,
+> Creating dictionaries inside dictionaries,
+> Accessing items from nested dictionaries,
+> Modifying values inside nested dictionaries,
+> Adding new items to nested dictionaries,
+> Removing items from nested dictionaries,
+> Looping through nested dictionaries,
+> Using nested loops to access keys and values,
+> Working with multiple levels of nested dictionaries.
