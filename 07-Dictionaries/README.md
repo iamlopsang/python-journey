@@ -88,3 +88,21 @@ This chapter covers Python dictionaries, one of the built-in data types used to 
 > Converting dictionary values into a list,
 > Looping through dictionary values,
 > Understanding how dictionary value views reflect changes.
+
+# 11.Getting Key-Value Pairs — items():
+
+> Accessing key-value pairs using items(),
+> Understanding the dict_items view object,
+> Converting dictionary items into a list of tuples,
+> Accessing keys and values together,
+> Understanding how dictionary item views reflect changes.
+
+# 12.Looping Through Dictionaries:
+
+> Iterating through dictionary keys using for loops,
+> Looping through dictionary values using values(),
+> Looping through key-value pairs using items(),
+> Unpacking dictionary key-value pairs inside loops,
+> Using conditions to filter dictionary items,
+> Looping through dictionary keys and accessing corresponding values,
+> Working with nested loops in dictionaries.
