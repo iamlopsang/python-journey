@@ -194,3 +194,17 @@ This chapter covers Python dictionaries, one of the built-in data types used to 
 ## Purpose:
 
 To develop a strong foundation in Python dictionaries by understanding key-value pairs, practising dictionary operations and built-in methods, working with nested structures, and applying different techniques to store, manage, access, and organize structured data in real-world applications.
+
+## Folder Structure:
+
+07-dictionaries/
+│
+├── README.md
+├── dict_basic.py
+├── dict_comprehensions.py
+├── dict_copying.py
+├── dict_items_modify.py
+├── dict_key_and_values.py
+├── dict_methods.py
+├── dict_nested_loop.py
+└── exercises.py
