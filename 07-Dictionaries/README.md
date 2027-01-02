@@ -190,3 +190,7 @@ This chapter covers Python dictionaries, one of the built-in data types used to 
 > Using dictionary methods such as update(), pop(), popitem(), clear(), and setdefault().
 > Creating dictionaries using comprehensions, expressions, and conditions.
 > Applying dictionaries to solve practical problems involving student records, employee information, product    management, and item counting.
+
+## Purpose:
+
+To develop a strong foundation in Python dictionaries by understanding key-value pairs, practising dictionary operations and built-in methods, working with nested structures, and applying different techniques to store, manage, access, and organize structured data in real-world applications.
